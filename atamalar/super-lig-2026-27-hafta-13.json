@@ -2,7 +2,7 @@
   "lig": "super-lig",
   "sezon": "2026-27",
   "hafta": 13,
-  "guncelleme": "2026-11-29T12:07:00+03:00",
+  "guncelleme": "2026-11-30T12:05:00+03:00",
   "maclar": [
     {
       "tarih": "2026-11-27",
@@ -155,12 +155,14 @@
         "Suat Güz"
       ],
       "dorduncu": "Ömer Tolga Güldibi",
-      "var": null,
-      "avar": null,
+      "var": "Daniele Paterna",
+      "avar": "Çağdaş Altay",
       "kaynaklar": {
         "hakem": "https://x.com/MHK_Resmi/status/2125885147707043935",
         "yardimcilar": "https://x.com/MHK_Resmi/status/2125885147707043935",
-        "dorduncu": "https://x.com/MHK_Resmi/status/2125885147707043935"
+        "dorduncu": "https://x.com/MHK_Resmi/status/2125885147707043935",
+        "var": "https://x.com/MHK_Resmi/status/2127326318513520922",
+        "avar": "https://x.com/MHK_Resmi/status/2127326318513520922"
       }
     },
     {
@@ -174,12 +176,14 @@
         "Bersan Duran"
       ],
       "dorduncu": "Alper Akarsu",
-      "var": null,
-      "avar": null,
+      "var": "Alejandro Muniz Ruiz",
+      "avar": "Kerem Ersoy",
       "kaynaklar": {
         "hakem": "https://x.com/MHK_Resmi/status/2125885147707043935",
         "yardimcilar": "https://x.com/MHK_Resmi/status/2125885147707043935",
-        "dorduncu": "https://x.com/MHK_Resmi/status/2125885147707043935"
+        "dorduncu": "https://x.com/MHK_Resmi/status/2125885147707043935",
+        "var": "https://x.com/MHK_Resmi/status/2127326318513520922",
+        "avar": "https://x.com/MHK_Resmi/status/2127326318513520922"
       }
     }
   ]
