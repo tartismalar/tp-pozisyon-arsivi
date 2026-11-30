@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:00:00+03:00",
+  "updated_at": "2026-11-30T10:00:00+03:00",
   "matches": [
     {
       "id": "2026-10-30-konyaspor-galatasaray",
@@ -102,6 +102,12 @@
       "date": "2026-11-22",
       "title": "Konyaspor – Beşiktaş (22 Kas) 2-4",
       "file": "matches/2026-11-22-konyaspor-besiktas.json"
+    },
+    {
+      "id": "2026-11-29-fenerbahce-erzurumspor",
+      "date": "2026-11-29",
+      "title": "Fenerbahçe – Erzurumspor (29 Kas)",
+      "file": "matches/2026-11-29-fenerbahce-erzurumspor.json"
     }
   ],
   "commentators": {
