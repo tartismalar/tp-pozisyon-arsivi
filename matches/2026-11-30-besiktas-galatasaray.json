@@ -1,0 +1,67 @@
+{
+  "id": "2026-11-30-besiktas-galatasaray",
+  "date": "2026-11-30",
+  "home": "Beşiktaş",
+  "away": "Galatasaray",
+  "title": "Beşiktaş – Galatasaray (30 Kas)",
+  "items": [
+    {
+      "minute": "10'",
+      "desc": "Batrakov'un Salih Özcan'a kayarak müdahalesi",
+      "dab": "sarı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2127466052334256324"
+      }
+    },
+    {
+      "minute": "23'",
+      "desc": "Barış Alper – Salih Özcan pozisyonu",
+      "dab": "kaçınılmaz temas, ihlal yok, sarı kart olmaz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2127469290102124934"
+      }
+    },
+    {
+      "minute": "~25'",
+      "desc": "Singo'ya gösterilen sarı kart",
+      "dab": "hatalı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2127468588143685901"
+      }
+    },
+    {
+      "minute": "Gol öncesi",
+      "desc": "Vlahovic'in golü öncesi Orkun – Lemina pozisyonu",
+      "dab": "ihlal yok, gol kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2127471056160260230"
+      }
+    },
+    {
+      "minute": "İlk yarı",
+      "desc": "Salih Özcan'ın Lemina'nın ayağına basması",
+      "dab": "pozisyonun kendisi sarı kart",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2127473732621050025"
+      }
+    },
+    {
+      "minute": "54'",
+      "desc": "Penaltı beklenen pozisyon, top Jakobs'un karnından sekiyor",
+      "dab": "eline temas yok, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2127481868337774767",
+        "fa": "https://x.com/firataydinus/status/2127513376746328475"
+      },
+      "fa": "devam kararı doğru (Orkun – Jakobs, top karnına çarptı) [RT özetinden]"
+    },
+    {
+      "minute": "2. yarı",
+      "desc": "Davinson Sanchez'in Orkun Kökçü'ye müdahalesi",
+      "dab": "sarı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2127485485023158283"
+      }
+    }
+  ]
+}
