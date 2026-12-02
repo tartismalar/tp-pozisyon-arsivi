@@ -10,7 +10,12 @@
       "desc": "Fenerbahçe'nin penaltı beklediği pozisyon (Diabate'nin kafayla uzaklaştırdığı top kendi eline temas etti)",
       "dab": "ihlal yok, devam kararı doğru",
       "sources": {
-        "dab": "https://x.com/dabitnel/status/2127078808058577356"
+        "dab": "https://x.com/dabitnel/status/2127078808058577356",
+        "bg": "https://www.instagram.com/reel/DgVrAgFoTMX/"
+      },
+      "bg": "kendi kafasından gelen top kendi eline çarparsa kural gereği penaltı olmaz",
+      "source_dates": {
+        "bg": "2026-11-29"
       }
     },
     {
@@ -18,7 +23,23 @@
       "desc": "Kerem Aktürkoğlu'nun yerde kaldığı pozisyon",
       "dab": "ihlal yok, devam kararı doğru",
       "sources": {
-        "dab": "https://x.com/dabitnel/status/2127083127281418372"
+        "dab": "https://x.com/dabitnel/status/2127083127281418372",
+        "bg": "https://www.instagram.com/reel/DgVrAgFoTMX/"
+      },
+      "bg": "küçük bir temas var ama penaltı gerektirecek müdahale değil (45+3')",
+      "source_dates": {
+        "bg": "2026-11-29"
+      }
+    },
+    {
+      "minute": "48'",
+      "desc": "İsmail'in kafasından Mustafa Yumlu'nun eline gelen top (isimler ses kaydından) [A]",
+      "sources": {
+        "bg": "https://www.instagram.com/reel/DgVrAgFoTMX/"
+      },
+      "bg": "top kapalı koluna geliyor, açık olan eline değil; penaltı verilmemesi doğruydu",
+      "source_dates": {
+        "bg": "2026-11-29"
       }
     }
   ]

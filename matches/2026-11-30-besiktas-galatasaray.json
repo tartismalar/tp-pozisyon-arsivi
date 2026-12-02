@@ -51,9 +51,14 @@
       "dab": "eline temas yok, devam kararı doğru",
       "sources": {
         "dab": "https://x.com/dabitnel/status/2127481868337774767",
-        "fa": "https://x.com/firataydinus/status/2127513376746328475"
+        "fa": "https://x.com/firataydinus/status/2127513376746328475",
+        "bg": "https://www.instagram.com/reel/DgYdJ8Foifb/"
       },
-      "fa": "devam kararı doğru (Orkun – Jakobs, top karnına çarptı) [RT özetinden]"
+      "fa": "devam kararı doğru (Orkun – Jakobs, top karnına çarptı) [RT özetinden]",
+      "bg": "eline gelmediği için penaltı yok (Orkun'un ortasında Jakobs, 55' olarak anlatıyor)",
+      "source_dates": {
+        "bg": "2026-12-01"
+      }
     },
     {
       "minute": "2. yarı",
@@ -61,6 +66,50 @@
       "dab": "sarı kart olmalıydı",
       "sources": {
         "dab": "https://x.com/dabitnel/status/2127485485023158283"
+      }
+    },
+    {
+      "minute": "29'",
+      "desc": "Vlahovic'in penaltı beklentisi (Abdülkerim'in ayağı)",
+      "sources": {
+        "bg": "https://www.instagram.com/reel/DgYdJ8Foifb/"
+      },
+      "bg": "vuruşu etkileyen temas yok; temas var ama penaltı gerektirecek müdahale değil, penaltı yok",
+      "source_dates": {
+        "bg": "2026-12-01"
+      }
+    },
+    {
+      "minute": "83'",
+      "desc": "Orkun Kökçü'nün rakibin ayağına basması (ikinci sarı kart sorusu; rakip adı ses kaydında net değil) [A]",
+      "sources": {
+        "bg": "https://www.instagram.com/reel/DgYdJ8Foifb/"
+      },
+      "bg": "öncesinde bir itme var, hakem faul vermeliydi; ama ikinci sarı kartı gerektirecek bir basma değil",
+      "source_dates": {
+        "bg": "2026-12-01"
+      }
+    },
+    {
+      "minute": "84'",
+      "desc": "Singo'nun mücadelesi sonrası ceza sahasına girerken oyuncunun penaltı beklentisi (oyuncu adı ses kaydında net değil) [A]",
+      "sources": {
+        "bg": "https://www.instagram.com/reel/DgYdJ8Foifb/"
+      },
+      "bg": "penaltı yok",
+      "source_dates": {
+        "bg": "2026-12-01"
+      }
+    },
+    {
+      "minute": "88'",
+      "desc": "Niang – Salih Özcan mücadelesinde verilen faul (mutlak gol şansı sorusu) [A isimler]",
+      "sources": {
+        "bg": "https://www.instagram.com/reel/DgYdJ8Foifb/"
+      },
+      "bg": "faul kararı son derece yanlış; Salih kendini kolay bırakıyor",
+      "source_dates": {
+        "bg": "2026-12-01"
       }
     }
   ]
