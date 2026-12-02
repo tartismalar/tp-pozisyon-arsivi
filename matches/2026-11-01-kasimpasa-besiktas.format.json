@@ -1,0 +1,151 @@
+{
+  "matches": [
+    {
+      "title": "Kasımpaşa – Beşiktaş (1 Kas)",
+      "items": [
+        {
+          "minute": "5'",
+          "desc": "Agbadou–Hajradinovic çekme (bariz gol şansı)",
+          "trio": "kırmızı (DOGSO); VAR müdahalesi gerekir",
+          "fa": "kırmızı (DOGSO)",
+          "dab": "kırmızı",
+          "bg": "kırmızı (bariz gol şansı)",
+          "mc": "kırmızı olmalıydı; hakem/VAR vermedi [A: altyazı panel/Mustafa hoca]",
+          "dc": "kırmızı (bariz gol şansı engeli)",
+          "sources": {
+            "trio": "https://x.com/Tartismalar/status/2116958672316244309",
+            "fa": "https://x.com/Tartismalar/status/2117287123011211378",
+            "dab": "https://x.com/dabitnel/status/2116930312991383794",
+            "bg": "https://x.com/Tartismalar/status/2116992983811621247",
+            "mc": {
+              "url": "https://youtu.be/POgVY5dZnd8",
+              "t": "0:48:48",
+              "note": "auto-sub"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/3-kirmizi-karti-atladi-2643086",
+            "hak": "https://x.com/Tartismalar/status/2117312716834795963"
+          },
+          "hak": "Bülent Yıldırım: kırmızı",
+          "source_dates": {
+            "bg": "2026-11-01"
+          }
+        },
+        {
+          "minute": "40'",
+          "desc": "Murillo–Ayberk kırmızı tartışması (ayak)",
+          "trio": "kırmızı (şiddetli hareket)",
+          "fa": "kırmızı",
+          "dab": "kırmızı",
+          "bg": "kırmızı; VAR gerekir",
+          "mc": "kırmızı doğru olurdu (oyuncu adı altyazıda net değil) [A]",
+          "dc": "kırmızı (ekstra sert hareket)",
+          "sources": {
+            "trio": "https://x.com/Tartismalar/status/2116959116480377123",
+            "fa": "https://x.com/Tartismalar/status/2117287123011211378",
+            "dab": "https://x.com/dabitnel/status/2116939684081504765",
+            "bg": "https://x.com/Tartismalar/status/2117002761308897517",
+            "mc": {
+              "url": "https://youtu.be/POgVY5dZnd8",
+              "t": "1:17:22"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/3-kirmizi-karti-atladi-2643086",
+            "hak": "https://x.com/Tartismalar/status/2117312716834795963"
+          },
+          "hak": "Bülent Yıldırım: kırmızı",
+          "source_dates": {
+            "bg": "2026-11-02"
+          }
+        },
+        {
+          "minute": "57'",
+          "desc": "İlhan Fakılı yerde / penaltı beklentisi",
+          "trio": "",
+          "fa": "penaltı değil [özet alıntı]",
+          "dab": "",
+          "bg": "penaltı değil [özet alıntı]",
+          "mc": "penaltı yok (eller bedende eyleme dönüşmüyor) [A]",
+          "dc": "",
+          "sources": {
+            "mc": {
+              "url": "https://youtu.be/POgVY5dZnd8",
+              "t": "1:19:02"
+            },
+            "fa": "https://x.com/Tartismalar/status/2117312716834795963",
+            "bg": "https://x.com/Tartismalar/status/2117312716834795963",
+            "hak": "https://x.com/Tartismalar/status/2117312716834795963"
+          },
+          "hak": "Bülent Yıldırım: penaltı değil",
+          "source_dates": {
+            "bg": "2026-11-02"
+          }
+        },
+        {
+          "minute": "~",
+          "desc": "Agbadou ceza sahası topa müdahale",
+          "trio": "",
+          "fa": "",
+          "dab": "",
+          "bg": "",
+          "mc": "penaltı/faul yok; temiz hamle [A]",
+          "dc": "",
+          "sources": {
+            "mc": {
+              "url": "https://youtu.be/POgVY5dZnd8",
+              "t": "1:21:21"
+            }
+          }
+        },
+        {
+          "minute": "78'",
+          "desc": "Kasımpaşa gol iptali (Winck–Salih müdahalesi / Nübel’e faul tartışması)",
+          "trio": "",
+          "fa": "gol iptali doğru [özet alıntı]",
+          "dab": "",
+          "bg": "gol iptali doğru [özet alıntı]",
+          "mc": "kaleciye faul yok; Salih’e faul çalınmış [A]",
+          "dc": "gol iptali doğru (Winck’in Salih’in yüz/kafasına dikkatsiz müdahalesi); ancak düdük top girmeden çalındı, VAR devre dışı kaldı",
+          "sources": {
+            "mc": {
+              "url": "https://youtu.be/POgVY5dZnd8",
+              "t": "1:22:54"
+            },
+            "fa": "https://x.com/Tartismalar/status/2117312716834795963",
+            "bg": "https://x.com/Tartismalar/status/2117312716834795963",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/3-kirmizi-karti-atladi-2643086",
+            "hak": "https://x.com/Tartismalar/status/2117312716834795963"
+          },
+          "hak": "Bülent Yıldırım: gol iptali doğru",
+          "source_dates": {
+            "bg": "2026-11-02"
+          }
+        },
+        {
+          "minute": "79'",
+          "desc": "Topsuz alanda tokat (Arous / Vlahović)",
+          "trio": "kırmızı (şiddetli hareket); VAR gerekir",
+          "fa": "kırmızı",
+          "dab": "kırmızı",
+          "bg": "kırmızı",
+          "mc": "kırmızı (şiddetli hareket); hakem sarı, VAR yok [A]",
+          "dc": "kırmızı (Winck erken düdük bağlamı da)",
+          "sources": {
+            "trio": "https://x.com/Tartismalar/status/2116959480143294541",
+            "fa": "https://x.com/Tartismalar/status/2117287123011211378",
+            "dab": "https://x.com/dabitnel/status/2116948954021777659",
+            "bg": "https://x.com/Tartismalar/status/2117003636433641651",
+            "mc": {
+              "url": "https://youtu.be/POgVY5dZnd8",
+              "t": "1:26:12"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/3-kirmizi-karti-atladi-2643086",
+            "hak": "https://x.com/Tartismalar/status/2117312716834795963"
+          },
+          "hak": "Bülent Yıldırım: kırmızı",
+          "source_dates": {
+            "bg": "2026-11-02"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -40,6 +40,9 @@
           "t": 65
         },
         "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kontrollu-yonetim-2643775"
+      },
+      "source_dates": {
+        "bg": "2026-11-08"
       }
     },
     {
@@ -144,7 +147,12 @@
         "mc": {
           "url": "https://www.youtube.com/watch?v=2WhYCKxMgK0",
           "t": 197
-        }
+        },
+        "bg": "https://www.instagram.com/reel/Dfc_tksMJ4w/"
+      },
+      "bg": "Torreira'nın kayarak müdahalesi faul (gerideki ayakla temas); kart gerekmezdi (Orban'ın sarısı hakkında yorum yok) [A: gol öncesi pozisyon eşleştirmesi]",
+      "source_dates": {
+        "bg": "2026-11-07"
       }
     },
     {
@@ -180,7 +188,23 @@
           "url": "https://www.youtube.com/watch?v=2WhYCKxMgK0",
           "t": 1038
         },
-        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kontrollu-yonetim-2643775"
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kontrollu-yonetim-2643775",
+        "bg": "https://www.instagram.com/reel/Dfc_tksMJ4w/"
+      },
+      "bg": "ikili mücadele, ayakta olan kazandı; penaltı yok (76' olarak anlatıyor)",
+      "source_dates": {
+        "bg": "2026-11-07"
+      }
+    },
+    {
+      "minute": "59'",
+      "desc": "Galatasaray'ın golünden önce Denizgül'ün (adı net değil) elle müdahalesi [A]",
+      "bg": "kollar kapalı, top eline temas ediyor; oyun devam edip hemen gol olmuyor, gol geçerli",
+      "sources": {
+        "bg": "https://www.instagram.com/reel/Dfc_tksMJ4w/"
+      },
+      "source_dates": {
+        "bg": "2026-11-07"
       }
     }
   ]

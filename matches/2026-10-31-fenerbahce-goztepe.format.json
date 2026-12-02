@@ -1,0 +1,57 @@
+{
+  "matches": [
+    {
+      "title": "Fenerbahçe – Göztepe (31 Eki)",
+      "items": [
+        {
+          "minute": "11'",
+          "desc": "Semedo’nun kaval kemiğine müdahalesi",
+          "trio": "sarı kart olmalıydı",
+          "fa": "",
+          "dab": "",
+          "bg": "sarı kartlık faul; hakem faul bile vermedi (Semedo'nun iki pozisyonundan ilki)",
+          "mc": "",
+          "dc": "",
+          "sources": {
+            "trio": "https://x.com/Tartismalar/status/2116630720932458698",
+            "bg": "https://www.instagram.com/reel/DfK6yp9MT9j/"
+          },
+          "source_dates": {
+            "bg": "2026-10-31"
+          }
+        },
+        {
+          "minute": "41'",
+          "desc": "Semedo’nun Miroshi’yi çekmesi (DOGSO?) – hakem sarı",
+          "trio": "",
+          "fa": "sarı doğru; %100 bariz gol şansı denemez, VAR’ın girmemesi doğru",
+          "dab": "",
+          "bg": "bariz gol şansı vardı (kaleye ~30 m, savunmacı 15-20 m geride); VAR müdahalesi zor, sınırda karar ama Semedo kırmızı görmeliydi",
+          "mc": "",
+          "dc": "kırmızı daha doğruydu; öncesindeki faulde de sarı gerekirdi",
+          "sources": {
+            "fa": "https://youtu.be/9KKxuFFqJiQ?t=1148",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/tartismali-iki-karar-2642977",
+            "bg": "https://www.instagram.com/reel/DfK6yp9MT9j/"
+          },
+          "source_dates": {
+            "bg": "2026-10-31"
+          }
+        },
+        {
+          "minute": "47'",
+          "desc": "Akonnor’un Kerem’e faulü – hakem sarı",
+          "trio": "",
+          "fa": "",
+          "dab": "",
+          "bg": "",
+          "mc": "",
+          "dc": "kırmızı olmalıydı (bariz gol şansı)",
+          "sources": {
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/tartismali-iki-karar-2642977"
+          }
+        }
+      ]
+    }
+  ]
+}

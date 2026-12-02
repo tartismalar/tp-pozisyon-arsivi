@@ -19,6 +19,9 @@
             "bg": "https://www.hedefhalk.com/galatasaray-samsunspor-macindaki-tartismali-gol-sonrasi-bunyamin-gezer-var-hakemine-tepki-gosterdi/1836137",
             "mc": "https://www.sabah.com.tr/yazarlar/spor/mustafa-culcu/2026/11/22/torreiranin-golu-iptal-edilmeliydi",
             "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban"
+          },
+          "source_dates": {
+            "bg": "2026-11-22"
           }
         },
         {
@@ -30,7 +33,12 @@
           "sources": {
             "fa": "https://www.hurriyet.com.tr/sporarena/firat-aydinus-galatasaray-ve-fenerbahce-maclarindaki-tartismali-pozisyonlari-degerlendirdi-hakem-ekibi-dogrudan-skora-tesir-etti-43386616",
             "mc": "https://www.sabah.com.tr/yazarlar/spor/mustafa-culcu/2026/11/22/torreiranin-golu-iptal-edilmeliydi",
-            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban"
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban",
+            "bg": "https://www.instagram.com/reel/DgA9b4CMtiQ/"
+          },
+          "bg": "ikinci sarı (kırmızı) olmalıydı; ilk sarısı doğru",
+          "source_dates": {
+            "bg": "2026-11-21"
           }
         },
         {
@@ -38,7 +46,12 @@
           "desc": "Samsunspor'un beklediği penaltı pozisyonları",
           "fa": "devam kararları doğruydu",
           "sources": {
-            "fa": "https://www.hurriyet.com.tr/sporarena/firat-aydinus-galatasaray-ve-fenerbahce-maclarindaki-tartismali-pozisyonlari-degerlendirdi-hakem-ekibi-dogrudan-skora-tesir-etti-43386616"
+            "fa": "https://www.hurriyet.com.tr/sporarena/firat-aydinus-galatasaray-ve-fenerbahce-maclarindaki-tartismali-pozisyonlari-degerlendirdi-hakem-ekibi-dogrudan-skora-tesir-etti-43386616",
+            "bg": "https://www.instagram.com/reel/DgA9b4CMtiQ/"
+          },
+          "bg": "Kolibali–Singo pozisyonu: penaltı yok; düştükten sonra basma olağan, basması gereken yere basıyor",
+          "source_dates": {
+            "bg": "2026-11-21"
           }
         },
         {
@@ -57,6 +70,17 @@
           "fa": "ilk sarı yardımcıya itirazdan; maç sonu olay için hakem raporu/kurum açıklaması gerekir",
           "sources": {
             "fa": "https://x.com/firataydinus/status/2124167785118937458"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Kolibali'nin Eren Elmalı'ya dirsek hareketi (isimler ses kaydından) [A]",
+          "bg": "kart gerekir; bana göre kırmızı (top yok, mücadele yok, durduk yere dirsek)",
+          "sources": {
+            "bg": "https://www.instagram.com/reel/DgA9b4CMtiQ/"
+          },
+          "source_dates": {
+            "bg": "2026-11-21"
           }
         }
       ]

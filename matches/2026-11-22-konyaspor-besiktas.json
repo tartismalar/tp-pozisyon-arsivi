@@ -16,7 +16,12 @@
       "sources": {
         "fa": "https://www.hurriyet.com.tr/sporarena/yazarlar/firat-aydinus/derbi-oncesi-vlahovic-ve-trossarddan-gozdagi-43387478",
         "dab": "https://x.com/dabitnel/status/2124507623223345161",
-        "mc": "https://www.sabah.com.tr/yazarlar/spor/mustafa-culcu/2026/11/23/hakem-basariliydi"
+        "mc": "https://www.sabah.com.tr/yazarlar/spor/mustafa-culcu/2026/11/23/hakem-basariliydi",
+        "bg": "https://www.instagram.com/reel/DgDLBNbsacF/"
+      },
+      "bg": "eller/kollar ofsayt tanımına dahil değil; çok kritik pozisyon ama yarı otomatik ofsayt teknolojisine güvenmek zorundayız",
+      "source_dates": {
+        "bg": "2026-11-22"
       }
     },
     {
@@ -33,6 +38,28 @@
       "mc": "devam kararı doğru",
       "sources": {
         "mc": "https://www.sabah.com.tr/yazarlar/spor/mustafa-culcu/2026/11/23/hakem-basariliydi"
+      }
+    },
+    {
+      "minute": "—",
+      "desc": "Ndidi'nin ceza sahasında Tota'ya (adı net değil) müdahalesi, penaltı sorusu [A]",
+      "bg": "penaltı yok; müdahale topa da oynadıktan sonra",
+      "sources": {
+        "bg": "https://www.instagram.com/reel/DgDLBNbsacF/"
+      },
+      "source_dates": {
+        "bg": "2026-11-22"
+      }
+    },
+    {
+      "minute": "3. gol öncesi",
+      "desc": "Konyaspor'un 3. golünden önceki taç: topun Akbado'dan mı Muleka'dan mı çıktığı [A: isimler]",
+      "bg": "top Muleka'dan çıktı (Muleka vuruyor, Akbado temas ediyor, sonra tekrar Muleka'ya değip çıkıyor); taç kararı doğru",
+      "sources": {
+        "bg": "https://www.instagram.com/reel/DgDLBNbsacF/"
+      },
+      "source_dates": {
+        "bg": "2026-11-22"
       }
     }
   ]

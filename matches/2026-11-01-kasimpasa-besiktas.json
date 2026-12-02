@@ -30,7 +30,10 @@
         "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/3-kirmizi-karti-atladi-2643086",
         "hak": "https://x.com/Tartismalar/status/2117312716834795963"
       },
-      "hak": "Bülent Yıldırım: kırmızı"
+      "hak": "Bülent Yıldırım: kırmızı",
+      "source_dates": {
+        "bg": "2026-11-01"
+      }
     },
     {
       "minute": "40'",
@@ -53,7 +56,10 @@
         "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/3-kirmizi-karti-atladi-2643086",
         "hak": "https://x.com/Tartismalar/status/2117312716834795963"
       },
-      "hak": "Bülent Yıldırım: kırmızı"
+      "hak": "Bülent Yıldırım: kırmızı",
+      "source_dates": {
+        "bg": "2026-11-02"
+      }
     },
     {
       "minute": "57'",
@@ -73,7 +79,10 @@
         "bg": "https://x.com/Tartismalar/status/2117312716834795963",
         "hak": "https://x.com/Tartismalar/status/2117312716834795963"
       },
-      "hak": "Bülent Yıldırım: penaltı değil"
+      "hak": "Bülent Yıldırım: penaltı değil",
+      "source_dates": {
+        "bg": "2026-11-02"
+      }
     },
     {
       "minute": "~",
@@ -110,7 +119,10 @@
         "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/3-kirmizi-karti-atladi-2643086",
         "hak": "https://x.com/Tartismalar/status/2117312716834795963"
       },
-      "hak": "Bülent Yıldırım: gol iptali doğru"
+      "hak": "Bülent Yıldırım: gol iptali doğru",
+      "source_dates": {
+        "bg": "2026-11-02"
+      }
     },
     {
       "minute": "79'",
@@ -133,7 +145,10 @@
         "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/3-kirmizi-karti-atladi-2643086",
         "hak": "https://x.com/Tartismalar/status/2117312716834795963"
       },
-      "hak": "Bülent Yıldırım: kırmızı"
+      "hak": "Bülent Yıldırım: kırmızı",
+      "source_dates": {
+        "bg": "2026-11-02"
+      }
     }
   ],
   "audited_at": "2026-11-03T10:30:00+03:00",

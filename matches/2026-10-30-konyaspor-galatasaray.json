@@ -14,12 +14,16 @@
       "trio": "",
       "fa": "hakem hatası; risk almamalı, maçın en büyük teknik hatası",
       "dab": "",
-      "bg": "",
+      "bg": "hatalı; top oynanırken topun olmadığı bölgeden girmesi gerekirken hakemler izin verdi, Leao çok net gol pozisyonuna girdi (6' olarak anlatıyor)",
       "mc": "",
       "dc": "hata; Leao haksız avantaj kazandı",
       "sources": {
         "fa": "https://youtu.be/9KKxuFFqJiQ?t=1321",
-        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/varin-mudahalesi-yerindeydi-2642886"
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/varin-mudahalesi-yerindeydi-2642886",
+        "bg": "https://www.instagram.com/reel/DfIaPVoMFjm/"
+      },
+      "source_dates": {
+        "bg": "2026-10-30"
       }
     },
     {
@@ -28,11 +32,15 @@
       "trio": "",
       "fa": "",
       "dab": "",
-      "bg": "",
+      "bg": "penaltı yok; Uğurcan yumrukluyor, sonrasında doğal çarpışma",
       "mc": "",
       "dc": "penaltı yok; doğal mücadele",
       "sources": {
-        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/varin-mudahalesi-yerindeydi-2642886"
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/varin-mudahalesi-yerindeydi-2642886",
+        "bg": "https://www.instagram.com/reel/DfIaPVoMFjm/"
+      },
+      "source_dates": {
+        "bg": "2026-10-30"
       }
     },
     {
@@ -41,13 +49,17 @@
       "trio": "penaltı %100 doğru; hakem VAR’a bırakmamalıydı",
       "fa": "penaltı; bu kadar açık pozisyonu VAR’a bırakmamalı",
       "dab": "",
-      "bg": "",
+      "bg": "penaltı; sormaya gerek yok, VAR devreye girmese çok büyük sıkıntı olurdu (51' olarak anlatıyor)",
       "mc": "",
       "dc": "net penaltı; VAR müdahalesi yerinde",
       "sources": {
         "trio": "https://x.com/Tartismalar/status/2116248829024497894",
         "fa": "https://youtu.be/9KKxuFFqJiQ?t=1454",
-        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/varin-mudahalesi-yerindeydi-2642886"
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/varin-mudahalesi-yerindeydi-2642886",
+        "bg": "https://www.instagram.com/reel/DfIaPVoMFjm/"
+      },
+      "source_dates": {
+        "bg": "2026-10-30"
       }
     },
     {
@@ -56,13 +68,17 @@
       "trio": "devam doğru; top kapalı sol kola geldi",
       "fa": "[A] net değil: yalnız sol kolsa değil, sağ (açık) kola sektiyse penaltı",
       "dab": "",
-      "bg": "",
+      "bg": "devam kararı doğru; top kapalı kola geliyor",
       "mc": "",
       "dc": "penaltı yok; kol doğal konumda",
       "sources": {
         "trio": "https://x.com/Tartismalar/status/2116248075815584127",
         "fa": "https://youtu.be/9KKxuFFqJiQ?t=1380",
-        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/varin-mudahalesi-yerindeydi-2642886"
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/varin-mudahalesi-yerindeydi-2642886",
+        "bg": "https://www.instagram.com/reel/DfIaPVoMFjm/"
+      },
+      "source_dates": {
+        "bg": "2026-10-30"
       }
     },
     {
