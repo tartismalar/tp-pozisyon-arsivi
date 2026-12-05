@@ -2,7 +2,7 @@
   "lig": "super-lig",
   "sezon": "2026-27",
   "hafta": 14,
-  "guncelleme": "2026-12-04T11:58:00+03:00",
+  "guncelleme": "2026-12-05T11:58:00+03:00",
   "maclar": [
     {
       "tarih": "2026-12-04",
@@ -36,12 +36,14 @@
         "Candaş Elbil"
       ],
       "dorduncu": "Oğuzhan Aksu",
-      "var": null,
-      "avar": null,
+      "var": "Özgür Yankaya",
+      "avar": "Suat Güz",
       "kaynaklar": {
         "hakem": "https://x.com/MHK_Resmi/status/2128422090181390374",
         "yardimcilar": "https://x.com/MHK_Resmi/status/2128422090181390374",
-        "dorduncu": "https://x.com/MHK_Resmi/status/2128422090181390374"
+        "dorduncu": "https://x.com/MHK_Resmi/status/2128422090181390374",
+        "var": "https://x.com/MHK_Resmi/status/2129138234953187633",
+        "avar": "https://x.com/MHK_Resmi/status/2129138234953187633"
       }
     },
     {
@@ -55,12 +57,14 @@
         "Abdullah Bora Özkara"
       ],
       "dorduncu": "Erdem Mertoğlu",
-      "var": null,
-      "avar": null,
+      "var": "Fabio Melo",
+      "avar": "Anıl Usta",
       "kaynaklar": {
         "hakem": "https://x.com/MHK_Resmi/status/2128422090181390374",
         "yardimcilar": "https://x.com/MHK_Resmi/status/2128422090181390374",
-        "dorduncu": "https://x.com/MHK_Resmi/status/2128422090181390374"
+        "dorduncu": "https://x.com/MHK_Resmi/status/2128422090181390374",
+        "var": "https://x.com/MHK_Resmi/status/2129138234953187633",
+        "avar": "https://x.com/MHK_Resmi/status/2129138234953187633"
       }
     },
     {
@@ -74,12 +78,14 @@
         "Erkan Akbulut"
       ],
       "dorduncu": "Fatih Tokail",
-      "var": null,
-      "avar": null,
+      "var": "Pawel Malec",
+      "avar": "Bersan Duran",
       "kaynaklar": {
         "hakem": "https://x.com/MHK_Resmi/status/2128422090181390374",
         "yardimcilar": "https://x.com/MHK_Resmi/status/2128422090181390374",
-        "dorduncu": "https://x.com/MHK_Resmi/status/2128422090181390374"
+        "dorduncu": "https://x.com/MHK_Resmi/status/2128422090181390374",
+        "var": "https://x.com/MHK_Resmi/status/2129138234953187633",
+        "avar": "https://x.com/MHK_Resmi/status/2129138234953187633"
       }
     },
     {
