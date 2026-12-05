@@ -1,0 +1,137 @@
+{
+  "matches": [
+    {
+      "title": "Galatasaray – Çaykur Rizespor (4 Ara) 3-2",
+      "items": [
+        {
+          "minute": "6'",
+          "desc": "Davinson Sánchez'in koluna çarpan top (ortada elle oynama beklentisi)",
+          "fa": "kol kapalı, devam kararı doğru (Libero TV canlı yayın)",
+          "bg": "kolu kapalıydı, penaltı olmaz",
+          "dc": "penaltı yok, devam doğru; kol vücuda yakın ve doğal konumda",
+          "sources": {
+            "fa": "https://x.com/liberoizle/status/2128919175100019139",
+            "bg": "https://www.instagram.com/reel/DgilKEeoH8G/",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/penaltiyi-atladi-2647004"
+          },
+          "source_dates": {
+            "fa": "2026-12-04",
+            "bg": "2026-12-04",
+            "dc": "2026-12-05"
+          }
+        },
+        {
+          "minute": "13'",
+          "desc": "Abdülkerim Bardakcı'nın kayarak müdahalesinde ayağından seken topun eline çarpması",
+          "bg": "topla oynadıktan sonra destek eline beklenmedik top; penaltı verilmemesi son derece doğru",
+          "dc": "ayaktan seken top doğal pozisyondaki ele çarpıyor, devam kararı doğru",
+          "sources": {
+            "bg": "https://www.instagram.com/reel/DgilKEeoH8G/",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/penaltiyi-atladi-2647004"
+          },
+          "source_dates": {
+            "bg": "2026-12-04",
+            "dc": "2026-12-05"
+          }
+        },
+        {
+          "minute": "25'",
+          "desc": "Ahmed Kutucu'nun elle oynaması (Barış Alper pozisyonu); hakem devam dedi, VAR müdahalesiyle Galatasaray lehine penaltı",
+          "fa": "kol doğal konumda değil, penaltı (Libero TV canlı yayın)",
+          "dab": "penaltı ve VAR müdahalesi doğru; hakem sahada göremedi",
+          "bg": "net penaltı; hakem veremedi, VAR yardım etti",
+          "mc": "net penaltı, kol açık ve topa bariyer; hakem sahada vermeliydi, VAR müdahalesi doğru",
+          "dc": "çok açık penaltı; kol vücuttan açık ve bariyer, hakemin görememesi anlaşılmaz",
+          "sources": {
+            "fa": "https://x.com/liberoizle/status/2128915427728179429",
+            "dab": "https://x.com/dabitnel/status/2128903643114197344",
+            "bg": "https://www.instagram.com/reel/DgilKEeoH8G/",
+            "mc": {
+              "url": "https://youtu.be/9uoTJVkdV6Q",
+              "t": "0:00:00"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/penaltiyi-atladi-2647004"
+          },
+          "source_dates": {
+            "fa": "2026-12-04",
+            "dab": "2026-12-04",
+            "bg": "2026-12-04",
+            "mc": "2026-12-04",
+            "dc": "2026-12-05"
+          }
+        },
+        {
+          "minute": "47'",
+          "desc": "Singo'nun ceza sahasında topsuz alanda Ali Sowe'yi iki eliyle kolundan tutup çekmesi; hakem devam, VAR çağırmadı",
+          "fa": "net penaltı; Sowe gitmek istiyor, gidemiyor (Libero TV; @tartismalar alıntısıyla aynı)",
+          "dab": "sahada penaltı; Ali Sowe pozisyonu penaltı olmalıydı",
+          "bg": "etkisi tartışılır ama hareket affedilir değil; iki elle tutarak yer almasını engelliyor, net penaltı",
+          "mc": "penaltı; haksız güçle çekerek hamlesini yok ediyor, VAR hakemi çağırmalıydı",
+          "dc": "futbolla ilgisi olmayan müdahale, penaltı verilmeliydi",
+          "sources": {
+            "fa": "https://x.com/liberoizle/status/2128943769160413319",
+            "dab": "https://x.com/dabitnel/status/2128914409695424785",
+            "bg": "https://www.instagram.com/reel/DgilKEeoH8G/",
+            "mc": {
+              "url": "https://youtu.be/yYM0K9bywVY",
+              "t": "0:00:00"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/penaltiyi-atladi-2647004"
+          },
+          "source_dates": {
+            "fa": "2026-12-04",
+            "dab": "2026-12-04",
+            "bg": "2026-12-04",
+            "mc": "2026-12-04",
+            "dc": "2026-12-05"
+          }
+        },
+        {
+          "minute": "Gol",
+          "desc": "Deniz Gül'ün golünde kalecinin çarpması (kaleci adı altyazıda net değil) [A]",
+          "dab": "gol olmasaydı penaltı ve sarı kart olurdu",
+          "mc": "gol olmasa penaltı + sarı kart; kırmızı kart yok [A konuşmacı]",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2128918938318709078",
+            "mc": {
+              "url": "https://youtu.be/9uoTJVkdV6Q",
+              "t": "0:08:08"
+            }
+          },
+          "source_dates": {
+            "dab": "2026-12-04",
+            "mc": "2026-12-04"
+          }
+        },
+        {
+          "minute": "3. gol",
+          "desc": "Galatasaray'ın 3. golü öncesi ihlal kontrolü",
+          "dc": "problem yok, gol kararı doğru",
+          "sources": {
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/penaltiyi-atladi-2647004"
+          },
+          "source_dates": {
+            "dc": "2026-12-05"
+          }
+        },
+        {
+          "minute": "Maç geneli",
+          "desc": "Sarı kartlar (Laçi ilk yarı; Lemina ve Sanchez ikinci yarı)",
+          "mc": "sarı kartlara itiraz yok, doğru [A konuşmacı]",
+          "dc": "3 sarı kartın üçü de doğru",
+          "sources": {
+            "mc": {
+              "url": "https://youtu.be/9uoTJVkdV6Q",
+              "t": "0:07:54"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/penaltiyi-atladi-2647004"
+          },
+          "source_dates": {
+            "mc": "2026-12-04",
+            "dc": "2026-12-05"
+          }
+        }
+      ]
+    }
+  ]
+}
