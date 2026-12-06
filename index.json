@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:00:00+03:00",
+  "updated_at": "2026-12-06T10:15:00+03:00",
   "matches": [
     {
       "id": "2026-10-30-konyaspor-galatasaray",
@@ -80,6 +80,12 @@
       "file": "matches/2026-11-08-rizespor-erzurumspor.json"
     },
     {
+      "id": "2026-11-21-amedspor-rizespor",
+      "date": "2026-11-21",
+      "title": "Amedspor – Çaykur Rizespor (21 Kas) 0-2",
+      "file": "matches/2026-11-21-amedspor-rizespor.json"
+    },
+    {
       "id": "2026-11-21-galatasaray-samsunspor",
       "date": "2026-11-21",
       "title": "Galatasaray – Samsunspor (21 Kas) 2-1",
@@ -90,12 +96,6 @@
       "date": "2026-11-21",
       "title": "Kocaelispor – Fenerbahçe (21 Kas) 2-2",
       "file": "matches/2026-11-21-kocaelispor-fenerbahce.json"
-    },
-    {
-      "id": "2026-11-21-amedspor-rizespor",
-      "date": "2026-11-21",
-      "title": "Amedspor – Çaykur Rizespor (21 Kas) 0-2",
-      "file": "matches/2026-11-21-amedspor-rizespor.json"
     },
     {
       "id": "2026-11-22-konyaspor-besiktas",
@@ -120,6 +120,12 @@
       "date": "2026-12-04",
       "title": "Galatasaray – Çaykur Rizespor (4 Ara)",
       "file": "matches/2026-12-04-galatasaray-rizespor.json"
+    },
+    {
+      "id": "2026-12-05-basaksehir-fenerbahce",
+      "date": "2026-12-05",
+      "title": "Başakşehir – Fenerbahçe (5 Ara)",
+      "file": "matches/2026-12-05-basaksehir-fenerbahce.json"
     }
   ],
   "commentators": {

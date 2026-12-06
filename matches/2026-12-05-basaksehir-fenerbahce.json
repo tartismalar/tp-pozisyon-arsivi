@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-05-basaksehir-fenerbahce",
+  "date": "2026-12-05",
+  "home": "Başakşehir",
+  "away": "Fenerbahçe",
+  "referee": "Gürcan Hasova",
+  "var": "Pawel Malec",
+  "title": "Başakşehir – Fenerbahçe (5 Ara) 2-2",
+  "updated_at": "2026-12-06T10:15:00+03:00",
+  "items": [
+    {
+      "minute": "14'",
+      "desc": "Vedat Muriqi'nin kafa vuruşunda topun Olivier Kemen'in yukarı açık koluna çarpması; hakem devam dedi, VAR (Pawel Malec) uyarısı ve monitör incelemesiyle Fenerbahçe lehine penaltı (Muriqi'nin vuruşunu Muhammed kurtardı)",
+      "fa": "net penaltı; sahadaki hakem bu kadar net penaltıda sorumluluk almayıp VAR'a bıraktı",
+      "dab": "net elle oynama, penaltı; hakemin görmemesi kabul edilemez (Kemen'in eli başının üzerinde)",
+      "bg": "resmen blok, net penaltı; hakem görmedi, VAR'ın uyarması doğru — verilmese skandal olurdu",
+      "mc": "sahada verilmesi gereken net penaltı (voleybol bloğu); VAR müdahalesi son derece doğru, hakem görmeliydi",
+      "dc": "net penaltı; VAR müdahalesi yerinde, önü açık ve net görürken devam diyen hakem eleştirilir",
+      "sources": {
+        "fa": "https://x.com/firataydinus/status/2129250362708381911",
+        "dab": "https://x.com/dabitnel/status/2129248447777706367",
+        "bg": "https://www.instagram.com/reel/DglKZpCIZAB/",
+        "mc": {
+          "url": "https://youtu.be/KFfadM0OAl8",
+          "t": "0:00:00"
+        },
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/basaksehirin-golu-verilmeliydi-2647091"
+      },
+      "source_dates": {
+        "fa": "2026-12-05",
+        "dab": "2026-12-05",
+        "bg": "2026-12-05",
+        "mc": "2026-12-06",
+        "dc": "2026-12-06"
+      }
+    },
+    {
+      "minute": "Penaltı sonrası",
+      "desc": "Kaçan penaltı sonrası VAR'ın ceza alanı ihlali (çizgiye basan oyuncu / kaleci) kontrolü için oyunu bekletmesi",
+      "mc": "VAR'ın müdahale edeceği ihlal yok; bu kadar uzun inceleme gereksizdi [A konuşmacı]",
+      "sources": {
+        "mc": {
+          "url": "https://youtu.be/KFfadM0OAl8",
+          "t": "0:02:33"
+        }
+      },
+      "source_dates": {
+        "mc": "2026-12-06"
+      }
+    },
+    {
+      "minute": "36'",
+      "desc": "Skov Olsen'in golü; serbest vuruşta Kemen–Semedo teması gerekçesiyle VAR uyarısı ve monitör incelemesi sonrası faulden iptal (ikinci fazda zıplayan Başakşehirli oyuncunun ofsayt/etki şüphesi)",
+      "fa": "hakem sahada faul verse saygı duyulurdu ama pozisyon VAR'ın müdahale alanında değil; ayrıca ofsayttaki zıplayan oyuncunun rakibe etkisi de değerlendirilmeli",
+      "dab": "tamamen yoruma dayalı; açık bariz tutma/çekme yok, VAR müdahalesi kesinlikle hatalı; hakem sahada faul verseydi desteklenirdi",
+      "bg": "faul yok; Semedo dengesiz, kendini bırakıyor, engelleyen müdahale yok; iptal son derece yanlış, VAR asla müdahale etmemeli",
+      "mc": "Kemen'in Semedo'yu bloklaması faul, hakem görüp vermedi; VAR'ın çağırması ve iptal kararı doğru (akademik pozisyon); ikinci fazda zıplayan oyuncunun ofsaytı da incelenmeliydi",
+      "dc": "açık ve bariz ihlal yok; sahada faul verilse çok eleştirilmezdi ama VAR karışmamalıydı, gol verilmeliydi",
+      "sources": {
+        "fa": "https://x.com/firataydinus/status/2129259272567398568",
+        "dab": "https://x.com/dabitnel/status/2129257277425062199",
+        "bg": "https://www.instagram.com/reel/DglKZpCIZAB/",
+        "mc": {
+          "url": "https://youtu.be/_UtxoSDnw5o",
+          "t": "0:01:00"
+        },
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/basaksehirin-golu-verilmeliydi-2647091"
+      },
+      "source_dates": {
+        "fa": "2026-12-05",
+        "dab": "2026-12-05",
+        "bg": "2026-12-05",
+        "mc": "2026-12-06",
+        "dc": "2026-12-06"
+      }
+    },
+    {
+      "minute": "90+'",
+      "desc": "Opoku'nun Oğuz Aydın'a kayarak yüksek ayakla müdahalesi; kart çıkmadı",
+      "dc": "sınırları zorlayan müdahale; sarı kart bile çıkmadı, kırmızı kart dahi düşünülebilirdi",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/basaksehirin-golu-verilmeliydi-2647091"
+      },
+      "source_dates": {
+        "dc": "2026-12-06"
+      }
+    }
+  ]
+}
