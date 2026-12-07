@@ -1,0 +1,112 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Samsunspor (6 Ara) 6-2",
+      "items": [
+        {
+          "minute": "2-3'",
+          "desc": "Trossard–Coulibaly mücadelesi; Samsunspor'un penaltı beklentisi, hakem devam dedi",
+          "fa": "devam kararı doğru; omzunu koyuyor ama kolunu açarak itmiyor, Samsunsporlu oyuncu teması hissedip kendini kolay bırakıyor",
+          "dab": "fiziksel temas var ama ihlal değil; devam kararı doğru",
+          "mc": "hakemin yorumu; piston gibi itme yok, devam kararına saygı — verse de itiraz edilmezdi ama 'Türkiye penaltısı' olurdu; VAR karışmaz",
+          "dc": "penaltı yok, devam kararı doğru",
+          "sources": {
+            "fa": "https://x.com/firataydinus/status/2129565123220054189",
+            "dab": "https://x.com/dabitnel/status/2129562854881734913",
+            "mc": {
+              "url": "https://youtu.be/m3d96HzVMOE",
+              "t": "0:00:00"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/besiktasin-ilk-golu-iptal-edilmeliydi-2647197"
+          },
+          "source_dates": {
+            "fa": "2026-12-06",
+            "dab": "2026-12-06",
+            "mc": "2026-12-06",
+            "dc": "2026-12-07"
+          }
+        },
+        {
+          "minute": "19'",
+          "desc": "Vlahovic'in kafa golü öncesi Drapinski'yi iki eliyle itmesi iddiası; hakem golü verdi, VAR (Pawel Malec) müdahale etmedi",
+          "fa": "Vlahovic rakibi sıçrama anında iki eliyle iterek dengesini bozuyor, sağlıklı yükselmesini engelliyor; Trossard pozisyonundan farkı kolun açılarak itme olması",
+          "dab": "iki elini piston gibi kullanarak itiyor, rakip etkileniyor; faul, gol iptal edilmeliydi",
+          "bg": "net itme, yer alma mücadelesi değil; kafaya çıkacak rakibi iterek avantaj elde ediyor, gol net iptal edilmeliydi (@tartismalar aktarımı)",
+          "mc": "iki eliyle iterek kendine alan açıyor, faul; sahada faul verip golü iptal ederdim; Malec'in dün girip bugün girmemesi tutarsız",
+          "dc": "faul vardı, gol iptal edilmeliydi; bu tür itmelerde VAR'ın müdahale şansı yok",
+          "sources": {
+            "fa": "https://x.com/firataydinus/status/2129568667604078605",
+            "dab": "https://x.com/dabitnel/status/2129567413624803381",
+            "bg": "https://x.com/Tartismalar/status/2129678833418650056",
+            "mc": {
+              "url": "https://youtu.be/m3d96HzVMOE",
+              "t": "0:05:40"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/besiktasin-ilk-golu-iptal-edilmeliydi-2647197"
+          },
+          "source_dates": {
+            "fa": "2026-12-06",
+            "dab": "2026-12-06",
+            "bg": "2026-12-06",
+            "mc": "2026-12-06",
+            "dc": "2026-12-07"
+          }
+        },
+        {
+          "minute": "44-45'",
+          "desc": "Joe Mendes'in Ouattara'ya kayarak tabanla müdahalesi; direkt kırmızı kart",
+          "fa": "karar net; kırmızı kart doğru, tartışmaya açık değil",
+          "dab": "borderline üstü; ayak tabanıyla kaval kemiğine müdahale, kırmızı kart doğru",
+          "mc": "topun üstünden krampon vidaları kaval kemiğine; ciddi faul, kırmızı kart doğru, hakemin sahada vermesi takdire değer",
+          "dc": "doğru kırmızı; ayak yerden yüksek, topun üzerinden kramponla rakibin kavalına yaralayıcı hamle",
+          "sources": {
+            "fa": "https://x.com/firataydinus/status/2129573390034014564",
+            "dab": "https://x.com/dabitnel/status/2129574752624710009",
+            "mc": {
+              "url": "https://youtu.be/m3d96HzVMOE",
+              "t": "0:25:20"
+            },
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/besiktasin-ilk-golu-iptal-edilmeliydi-2647197"
+          },
+          "source_dates": {
+            "fa": "2026-12-06",
+            "dab": "2026-12-06",
+            "mc": "2026-12-06",
+            "dc": "2026-12-07"
+          }
+        },
+        {
+          "minute": "65'",
+          "desc": "Trossard'ın Coulibaly ile mücadelede kol/dirsek hareketi; sarı kart",
+          "mc": "sarı kart doğru; dirsek yüze gelseydi kesin kırmızı olurdu [A konuşmacı]",
+          "sources": {
+            "mc": {
+              "url": "https://youtu.be/m3d96HzVMOE",
+              "t": "0:27:10"
+            }
+          },
+          "source_dates": {
+            "mc": "2026-12-06"
+          }
+        },
+        {
+          "minute": "2. gol",
+          "desc": "Beşiktaş'ın 2. golü öncesi hava topu mücadelesinde faul iddiası",
+          "dab": "gol öncesi ihlal yok, gol kararı doğru",
+          "mc": "temas var, eylem yok; faul yok, düşen oyuncu süslüyor — gol doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2129585853005746353",
+            "mc": {
+              "url": "https://youtu.be/m3d96HzVMOE",
+              "t": "0:28:10"
+            }
+          },
+          "source_dates": {
+            "dab": "2026-12-06",
+            "mc": "2026-12-06"
+          }
+        }
+      ]
+    }
+  ]
+}

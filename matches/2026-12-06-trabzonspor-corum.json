@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-06-trabzonspor-corum",
+  "date": "2026-12-06",
+  "home": "Trabzonspor",
+  "away": "Çorum FK",
+  "referee": "Batuhan Kolak",
+  "var": "Fabio Melo",
+  "title": "Trabzonspor – Çorum FK (6 Ara) 3-0",
+  "updated_at": "2026-12-07T10:45:00+03:00",
+  "items": [
+    {
+      "minute": "İlk dakikalar",
+      "desc": "Arda'nın Salah'ın ayağına kontrolsüz basması; kart yok",
+      "dc": "sarı kart görmeliydi",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/sonucu-etkileyen-hata-olmadi-2647191"
+      },
+      "source_dates": {
+        "dc": "2026-12-07"
+      }
+    },
+    {
+      "minute": "40'",
+      "desc": "Arda'nın Salah'ı çekmesi; sarı kart",
+      "dc": "sarı kart doğru",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/sonucu-etkileyen-hata-olmadi-2647191"
+      },
+      "source_dates": {
+        "dc": "2026-12-07"
+      }
+    },
+    {
+      "minute": "İlk yarı",
+      "desc": "Penetra'nın Saviolo'yu ısrarla çekmesi; kart yok",
+      "dc": "sarı kart çıkmaması yanlış",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/sonucu-etkileyen-hata-olmadi-2647191"
+      },
+      "source_dates": {
+        "dc": "2026-12-07"
+      }
+    },
+    {
+      "minute": "45+'",
+      "desc": "Saviolo'nun ceza sahasında Çağlar'ın müdahalesiyle düşmesi; penaltı verildi, ardından ofsayt bayrağıyla endirekt serbest vuruşa dönüldü",
+      "dc": "penaltı kararı doğru; ofsayt bayrağını görüp endirekt serbest vuruş uygulaması da doğru",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/sonucu-etkileyen-hata-olmadi-2647191"
+      },
+      "source_dates": {
+        "dc": "2026-12-07"
+      }
+    },
+    {
+      "minute": "69'",
+      "desc": "Mahmic'in avantaj sonrası topsuz alanda Cabral'a müdahalesi; sarı kart",
+      "dc": "sarı kart doğru",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/sonucu-etkileyen-hata-olmadi-2647191"
+      },
+      "source_dates": {
+        "dc": "2026-12-07"
+      }
+    }
+  ]
+}

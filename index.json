@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:15:00+03:00",
+  "updated_at": "2026-12-07T10:45:00+03:00",
   "matches": [
     {
       "id": "2026-10-30-konyaspor-galatasaray",
@@ -126,6 +126,18 @@
       "date": "2026-12-05",
       "title": "Başakşehir – Fenerbahçe (5 Ara)",
       "file": "matches/2026-12-05-basaksehir-fenerbahce.json"
+    },
+    {
+      "id": "2026-12-06-besiktas-samsunspor",
+      "date": "2026-12-06",
+      "title": "Beşiktaş – Samsunspor (6 Ara)",
+      "file": "matches/2026-12-06-besiktas-samsunspor.json"
+    },
+    {
+      "id": "2026-12-06-trabzonspor-corum",
+      "date": "2026-12-06",
+      "title": "Trabzonspor – Çorum FK (6 Ara)",
+      "file": "matches/2026-12-06-trabzonspor-corum.json"
     }
   ],
   "commentators": {
