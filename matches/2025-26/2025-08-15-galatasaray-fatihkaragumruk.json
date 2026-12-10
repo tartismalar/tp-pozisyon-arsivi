@@ -1,0 +1,92 @@
+{
+  "id": "2025-08-15-galatasaray-fatihkaragumruk",
+  "season": "2025-26",
+  "week": 2,
+  "date": "2025-08-15",
+  "kickoff_tr": "21:30",
+  "home": "Galatasaray",
+  "away": "Fatih Karagümrük",
+  "referee": "Ozan Ergün",
+  "var": "Ömer Faruk Turtay, Hakan Yemişken",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Fatih Karagümrük (15 Ağu) 3-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Rakibe müdahale; VAR müdahalesi sonrası kırmızı kart",
+      "dab": "hedef tamamen rakip, gergin ayak, bacakta şekil bozukluğu; VAR müdahalesi ve kırmızı kart doğru karar",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956429366365225348"
+      },
+      "source_dates": {
+        "dab": "2025-08-15"
+      },
+      "note": "Postta takım adı yok; eşleşme: o gün tek maç + maç saati (21:54) + aynı gece GS–FKG video yorumu",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fatih Karagümrük",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "hedef tamamen rakip, gergin ayak, bacakta şekil bozukluğu; VAR müdahalesi ve kırmızı kart doğru",
+      "url": "https://x.com/dabitnel/status/1956429366365225348",
+      "gonderi_tarihi": "2025-08-15 21:54",
+      "mac_tarihi": "2025-08-15",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "35'",
+      "desc": "Ceza alanı içinde topun Berkay'ın eline temas etmesi",
+      "dab": "beklenmeyen top, doğal aksiyon içinde ele temas; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956433352090608126"
+      },
+      "source_dates": {
+        "dab": "2025-08-15"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fatih Karagümrük",
+      "dakika": "35",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": "Berkay",
+      "hukum": "doğru",
+      "hukum_detay": "beklenmeyen top, doğal aksiyon içinde ele temas; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1956433352090608126",
+      "gonderi_tarihi": "2025-08-15 22:10",
+      "mac_tarihi": "2025-08-15",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın golü öncesi Barış Alper Yılmaz'ın rakibinin yüzüne elle müdahalesi",
+      "dab": "faul olmalı, gol iptal edilmeli, Barış Alper sarı kart görmeliydi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956439272577450232"
+      },
+      "source_dates": {
+        "dab": "2025-08-15"
+      },
+      "note": "Hangi gol olduğu postta belirtilmemiş",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fatih Karagümrük",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / faul / sarı kart",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "gol iptal edilmeliydi",
+      "hukum_detay": "faul olmalı; Barış Alper sarı kart görmeliydi (rakibin yüzüne elle müdahale)",
+      "url": "https://x.com/dabitnel/status/1956439272577450232",
+      "gonderi_tarihi": "2025-08-15 22:34",
+      "mac_tarihi": "2025-08-15",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1956474221158084638",
+      "date": "2025-08-16",
+      "note": "Bitnel'in @EfsaneFotospor videosunu alıntıladığı post (GS–FKG tüm maç hakem kararları, 189 sn). Video içeriği bu denemede çıkarılmadı."
+    }
+  ]
+}

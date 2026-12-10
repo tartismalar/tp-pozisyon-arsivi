@@ -1,0 +1,42 @@
+{
+  "matches": [
+    {
+      "title": "Fenerbahçe – Kocaelispor (23 Ağu) 3-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Serbest vuruşta baraj mesafesi; hatadan gelen gol (Mehmet Türkmen, İrfan Can)",
+          "dab": "baraj 8,15 m (yay ile penaltı noktası 9,15); Türkmen barajı açamadı, İrfan Can iyi yer alamadı, hataların sonucu gol",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1959335486805127277"
+          },
+          "source_dates": {
+            "dab": "2025-08-23"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Archie Brown'un rakibine müdahalesi",
+          "dab": "kırmızı kart olmaz; sarı kart olmalıydı ama verilmedi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1959346905072214487"
+          },
+          "source_dates": {
+            "dab": "2025-08-23"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Fenerbahçe'nin iptal edilen 4. golü öncesi rakibe müdahale",
+          "dab": "faul; VAR müdahalesi ve gol iptali doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1959347697061663075"
+          },
+          "source_dates": {
+            "dab": "2025-08-23"
+          }
+        }
+      ]
+    }
+  ]
+}

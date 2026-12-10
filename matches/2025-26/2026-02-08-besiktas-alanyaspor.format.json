@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Alanyaspor (8 Şub) 2-2",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "VAR müdahalesiyle verilen penaltı",
+          "dab": "yanlış; penaltı hiç inandırıcı değil, küçük temas; sahada verilse desteklenirdi ama VAR müdahalesi yanlış",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020554661204250782"
+          },
+          "source_dates": {
+            "dab": "2026-02-08"
+          },
+          "note": "Takım adı yok; maç saati ve önceki postlarla eşleşti"
+        },
+        {
+          "minute": "—",
+          "desc": "Beşiktaş'ın golü; Emirhan Topçu'nun ofsayt pozisyonu",
+          "dab": "gol doğru; ilk ortada ofsayttaki Emirhan Topçu defans oyuncusunu tutuyor mu, etki ediyor mu — yorumun hakeme bırakılması doğru; yorum olmakla birlikte gol kararı daha doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020565778961993947"
+          },
+          "source_dates": {
+            "dab": "2026-02-08"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Ruan'ın Gökhan'a müdahalesi",
+          "dab": "penaltı olmalıydı; Ruan'ın kayarak müdahalesinde topun üzerinden Gökhan'ın ayağına teması",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020571532083212334"
+          },
+          "source_dates": {
+            "dab": "2026-02-08"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-01-31-istanbulbasaksehir-caykurrizespor",
+  "season": "2025-26",
+  "week": 20,
+  "date": "2026-01-31",
+  "kickoff_tr": "17:00",
+  "home": "İstanbul Başakşehir",
+  "away": "Çaykur Rizespor",
+  "referee": "Yiğit Arslan",
+  "var": "Ömer Faruk Turtay, Gökhan Barcın",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "İstanbul Başakşehir – Çaykur Rizespor (31 Oca) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Başakşehir–Rizespor penaltı ve kırmızı kart kararı",
+      "dab": "yanlış; pozisyon faul değil; VAR olmasaydı Rizespor'un canı yanacaktı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2017601916230922386"
+      },
+      "source_dates": {
+        "dab": "2026-01-31"
+      },
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / kırmızı kart",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "pozisyon faul değil; VAR olmasaydı Rizespor'un canı yanacaktı",
+      "url": "https://x.com/dabitnel/status/2017601916230922386",
+      "gonderi_tarihi": "2026-01-31 17:12",
+      "mac_tarihi": "2026-01-31",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

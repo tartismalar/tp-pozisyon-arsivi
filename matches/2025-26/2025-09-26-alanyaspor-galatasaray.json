@@ -1,0 +1,68 @@
+{
+  "id": "2025-09-26-alanyaspor-galatasaray",
+  "season": "2025-26",
+  "week": 7,
+  "date": "2025-09-26",
+  "kickoff_tr": "20:00",
+  "home": "Alanyaspor",
+  "away": "Galatasaray",
+  "referee": "Zorbay Küçük",
+  "var": "Alper Çetin, Anıl Usta, Eren Özyemişcioğlu",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Alanyaspor – Galatasaray (26 Eyl) 0-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Davinson–Ogundu mücadelesi",
+      "dab": "doğru; her iki oyuncu top için mücadele ediyor; kabul edilebilir temas, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1971637188799721489"
+      },
+      "source_dates": {
+        "dab": "2025-09-26"
+      },
+      "ev_sahibi": "Alanyaspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": "Davinson, Ogundu",
+      "hukum": "doğru",
+      "hukum_detay": "her iki oyuncu top için mücadele ediyor; kabul edilebilir temas, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1971637188799721489",
+      "gonderi_tarihi": "2025-09-26 21:05",
+      "mac_tarihi": "2025-09-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "90+1'",
+      "desc": "Alanyaspor'un 90+1'de penaltı beklediği pozisyon",
+      "dab": "doğru; top Lemina'nın omzuna çarpıyor, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1971650217239044560"
+      },
+      "source_dates": {
+        "dab": "2025-09-26"
+      },
+      "ev_sahibi": "Alanyaspor",
+      "deplasman": "Galatasaray",
+      "dakika": "90+1",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Lemina",
+      "hukum": "doğru",
+      "hukum_detay": "top Lemina'nın omzuna çarpıyor, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1971650217239044560",
+      "gonderi_tarihi": "2025-09-26 21:56",
+      "mac_tarihi": "2025-09-26",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1971665064085364749",
+      "date": "2025-09-26",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

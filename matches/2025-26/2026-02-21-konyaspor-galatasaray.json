@@ -1,0 +1,91 @@
+{
+  "id": "2026-02-21-konyaspor-galatasaray",
+  "season": "2025-26",
+  "week": 23,
+  "date": "2026-02-21",
+  "kickoff_tr": "20:00",
+  "home": "Konyaspor",
+  "away": "Galatasaray",
+  "referee": "Atilla Karaoğlan",
+  "var": "Davut Dakul Çelik, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Konyaspor – Galatasaray (21 Şub) 2-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın iptal edilen golü",
+      "dab": "yanlış; defans oyuncusunun şut esnasında topa müdahale edebilme şansı yok; gol iptali yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025274046632345689"
+      },
+      "source_dates": {
+        "dab": "2026-02-21"
+      },
+      "ev_sahibi": "Konyaspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "defans oyuncusunun şut esnasında topa müdahale edebilme şansı yok; gol iptali yanlış",
+      "url": "https://x.com/dabitnel/status/2025274046632345689",
+      "gonderi_tarihi": "2026-02-21 21:18",
+      "mac_tarihi": "2026-02-21",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın iptal edilen golü",
+      "dab": "yanlış; faul değil, ofsayttan yanlış iptal",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025282211025457459"
+      },
+      "source_dates": {
+        "dab": "2026-02-21"
+      },
+      "note": "Video alıntısı; 427 ile aynı pozisyon",
+      "ev_sahibi": "Konyaspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "faul değil, ofsayttan yanlış iptal",
+      "url": "https://x.com/dabitnel/status/2025282211025457459",
+      "gonderi_tarihi": "2026-02-21 21:51",
+      "mac_tarihi": "2026-02-21",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Kaleci–Sacha Boey pozisyonu",
+      "dab": "doğru; gol iptali pozisyonunda kalecinin Sacha Boey'e penaltı gerektiren ihlali yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025299485119721746"
+      },
+      "source_dates": {
+        "dab": "2026-02-21"
+      },
+      "ev_sahibi": "Konyaspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Sacha Boey",
+      "hukum": "doğru",
+      "hukum_detay": "gol iptali pozisyonunda kalecinin Sacha Boey'e penaltı gerektiren ihlali yok",
+      "url": "https://x.com/dabitnel/status/2025299485119721746",
+      "gonderi_tarihi": "2026-02-21 23:00",
+      "mac_tarihi": "2026-02-21",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2025282061146185773",
+      "date": "2026-02-21",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

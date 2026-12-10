@@ -1,0 +1,85 @@
+{
+  "id": "2025-12-20-besiktas-caykurrizespor",
+  "season": "2025-26",
+  "week": 17,
+  "date": "2025-12-20",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Çaykur Rizespor",
+  "referee": "Cihan Aydın",
+  "var": "Ömer Faruk Turtay, Mustafa Savranlar",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Çaykur Rizespor (20 Ara) 1-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Orkun–Hojer mücadelesinde top Hojer'in eline temas ediyor",
+      "dab": "doğru; Hojer'in eline temas eden top için devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2002445301182075074"
+      },
+      "source_dates": {
+        "dab": "2025-12-20"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Orkun, Hojer",
+      "hukum": "doğru",
+      "hukum_detay": "Hojer'in eline temas eden top için devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2002445301182075074",
+      "gonderi_tarihi": "2025-12-20 21:25",
+      "mac_tarihi": "2025-12-20",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Hojer'in eline temas",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2002453656214646938"
+      },
+      "source_dates": {
+        "dab": "2025-12-20"
+      },
+      "note": "Video alıntısı; 231 ile aynı pozisyon",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Hojer",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2002453656214646938",
+      "gonderi_tarihi": "2025-12-20 21:58",
+      "mac_tarihi": "2025-12-20",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Taylan Bulut'un eline temas eden top",
+      "dab": "doğru; ihlal yok, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2002457658063008114"
+      },
+      "source_dates": {
+        "dab": "2025-12-20"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Taylan Bulut",
+      "hukum": "doğru",
+      "hukum_detay": "ihlal yok, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2002457658063008114",
+      "gonderi_tarihi": "2025-12-20 22:14",
+      "mac_tarihi": "2025-12-20",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

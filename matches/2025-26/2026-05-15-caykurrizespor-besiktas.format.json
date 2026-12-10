@@ -1,0 +1,55 @@
+{
+  "matches": [
+    {
+      "title": "Çaykur Rizespor – Beşiktaş (15 May) 2-2",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Çaykur Rizespor'un 2. golü",
+          "dab": "gol iptal edilmeliydi; Çaykur Rizespor'un 2. golü öncesi net faul var",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2055341677422817580"
+          },
+          "source_dates": {
+            "dab": "2026-05-15"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Çaykur Rizespor'un 2. golü",
+          "dab": "gol iptal edilmeliydi; 2. gol öncesi net faul var",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2055349679949308124"
+          },
+          "source_dates": {
+            "dab": "2026-05-15"
+          },
+          "note": "Video alıntısı; 780 ile aynı pozisyon"
+        },
+        {
+          "minute": "son dakika",
+          "desc": "Çaykur Rizespor'un son dakikada iptal edilen golü",
+          "dab": "doğru; yarı otomatik sistemde ofsayt çıkan oyuncu kaleciye temas ediyor ve kalecinin topa hamle zamanını engelliyor; yorum olmakla birlikte iptal doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2055369107822825658"
+          },
+          "source_dates": {
+            "dab": "2026-05-15"
+          }
+        },
+        {
+          "minute": "son dakika",
+          "desc": "Çaykur Rizespor'un iptal edilen golü",
+          "dab": "doğru; oyuncu ofsayt pozisyonunda ise gol iptali doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2055372734415135116"
+          },
+          "source_dates": {
+            "dab": "2026-05-15"
+          },
+          "note": "Video alıntısı; 784 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

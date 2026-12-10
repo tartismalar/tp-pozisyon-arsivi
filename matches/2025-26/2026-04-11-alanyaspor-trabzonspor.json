@@ -1,0 +1,40 @@
+{
+  "id": "2026-04-11-alanyaspor-trabzonspor",
+  "season": "2025-26",
+  "week": 29,
+  "date": "2026-04-11",
+  "kickoff_tr": "17:00",
+  "home": "Alanyaspor",
+  "away": "Trabzonspor",
+  "referee": "Mehmet Türkmen",
+  "var": "Abdullah Buğra Taşkınsoy, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Alanyaspor – Trabzonspor (11 Nis) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "62'",
+      "desc": "Alanyaspor lehine verilen penaltı",
+      "dab": "doğru; Alanyaspor lehine penaltı ve VAR müdahalesi doğru; pozisyonda elle oynama var ve ceza alanı ön çizgisi üzerinde; pozisyon 62', penaltı 66'da kullanıldı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2042991566793384131"
+      },
+      "source_dates": {
+        "dab": "2026-04-11"
+      },
+      "ev_sahibi": "Alanyaspor",
+      "deplasman": "Trabzonspor",
+      "dakika": "62",
+      "pozisyon_turu": "el / penaltı / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Alanyaspor lehine penaltı ve VAR müdahalesi doğru; pozisyonda elle oynama var ve ceza alanı ön çizgisi üzerinde; pozisyon 62', penaltı 66'da kullanıldı",
+      "url": "https://x.com/dabitnel/status/2042991566793384131",
+      "gonderi_tarihi": "2026-04-11 18:42",
+      "mac_tarihi": "2026-04-11",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

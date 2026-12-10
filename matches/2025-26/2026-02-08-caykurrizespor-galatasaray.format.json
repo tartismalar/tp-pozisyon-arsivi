@@ -1,0 +1,67 @@
+{
+  "matches": [
+    {
+      "title": "Çaykur Rizespor – Galatasaray (8 Şub) 0-3",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Torreira'nın koluna temas eden top",
+          "dab": "doğru; kapalı dirseğe çarptıysa devam, açık/bariyer ele çarptıysa penaltı; bence kapalı dirseğe çarptı, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020512255700287868"
+          },
+          "source_dates": {
+            "dab": "2026-02-08"
+          },
+          "note": "Yazım 'Torriera'; takım adı postta yok, oyuncu ve maç saatiyle eşleşti"
+        },
+        {
+          "minute": "—",
+          "desc": "Torreira'nın pozisyonu",
+          "dab": "doğru; penaltı yok, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020520564121563333"
+          },
+          "source_dates": {
+            "dab": "2026-02-08"
+          },
+          "note": "Video alıntısı; 363 ile aynı pozisyon"
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın 1. golü",
+          "dab": "gol iptal edilmeliydi; Galatasaray'ın ilk golünde Osimhen ofsayt pozisyonunda, hem rakiple top için mücadele ediyor hem kaleciye etkisi var",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020523738064638228"
+          },
+          "source_dates": {
+            "dab": "2026-02-08"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Osimhen'in kaleciye müdahalesi",
+          "dab": "doğru; Osimhen'in kaleciye müdahalesinde sarı kart doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020525182356513019"
+          },
+          "source_dates": {
+            "dab": "2026-02-08"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın 1. golü",
+          "dab": "gol iptal edilmeliydi; etki var, hem defans oyuncusuna hem kaleciye",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020528920844439805"
+          },
+          "source_dates": {
+            "dab": "2026-02-08"
+          },
+          "note": "Video alıntısı; 366 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

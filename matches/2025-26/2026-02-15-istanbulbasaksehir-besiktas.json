@@ -1,0 +1,115 @@
+{
+  "id": "2026-02-15-istanbulbasaksehir-besiktas",
+  "season": "2025-26",
+  "week": 22,
+  "date": "2026-02-15",
+  "kickoff_tr": "20:00",
+  "home": "İstanbul Başakşehir",
+  "away": "Beşiktaş",
+  "referee": "Mehmet Türkmen",
+  "var": "Cihan Aydın, Mehmet Salih Mazlum",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "İstanbul Başakşehir – Beşiktaş (15 Şub) 2-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Ömer Ali'nin Rashica'ya müdahalesi",
+      "dab": "sarı kart olmalıydı; Ömer Ali'nin Rashica'ya müdahalesi iki kere sarı; Mehmet Türkmen oralı olmadı; ilk yarı sarı kartsız bitti",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2023092991230132465"
+      },
+      "source_dates": {
+        "dab": "2026-02-15"
+      },
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Ömer Ali, Rashica",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "Ömer Ali'nin Rashica'ya müdahalesi iki kere sarı; Mehmet Türkmen oralı olmadı; ilk yarı sarı kartsız bitti",
+      "url": "https://x.com/dabitnel/status/2023092991230132465",
+      "gonderi_tarihi": "2026-02-15 20:52",
+      "mac_tarihi": "2026-02-15",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "50'",
+      "desc": "Djalo'nun eline temas eden top (50')",
+      "dab": "doğru; el kapalı, genişleme yok; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2023099820161036439"
+      },
+      "source_dates": {
+        "dab": "2026-02-15"
+      },
+      "note": "Aynı post iki pozisyonu anlatıyor",
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Beşiktaş",
+      "dakika": "50",
+      "pozisyon_turu": "el",
+      "oyuncu": "Djalo",
+      "hukum": "doğru",
+      "hukum_detay": "el kapalı, genişleme yok; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2023099820161036439",
+      "gonderi_tarihi": "2026-02-15 21:19",
+      "mac_tarihi": "2026-02-15",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "50'",
+      "desc": "Selke'nin yerde kaldığı pozisyon (50')",
+      "dab": "doğru; ikili mücadele, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2023099820161036439"
+      },
+      "source_dates": {
+        "dab": "2026-02-15"
+      },
+      "note": "Aynı post iki pozisyonu anlatıyor",
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Beşiktaş",
+      "dakika": "50",
+      "pozisyon_turu": "faul",
+      "oyuncu": "Selke",
+      "hukum": "doğru",
+      "hukum_detay": "ikili mücadele, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2023099820161036439",
+      "gonderi_tarihi": "2026-02-15 21:19",
+      "mac_tarihi": "2026-02-15",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "50'",
+      "desc": "50. dakikadaki iki penaltı pozisyonu",
+      "dab": "doğru; devam kararları doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2023111525171630232"
+      },
+      "source_dates": {
+        "dab": "2026-02-15"
+      },
+      "note": "Video alıntısı; 412 ile aynı pozisyonlar",
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Beşiktaş",
+      "dakika": "50",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "devam kararları doğru",
+      "url": "https://x.com/dabitnel/status/2023111525171630232",
+      "gonderi_tarihi": "2026-02-15 22:05",
+      "mac_tarihi": "2026-02-15",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2023111405969486327",
+      "date": "2026-02-15",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Gençlerbirliği – Beşiktaş (15 Mar) 0-2",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Koita'nın kırmızı kartı",
+          "dab": "doğru; Koita rakibin geldiğini görüyor, yuvarlanırken bile isteye ayak tabanıyla Djalo'ya vuruyor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2033231890715410589"
+          },
+          "source_dates": {
+            "dab": "2026-03-15"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Agbadou'nun kolunun rakibin yüzüne teması",
+          "dab": "yanlış; kol rakibin çenesini sıyırıyor; sarı kart olmaz, 2. sarı kesinlikle olmaz",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2033239886237474905"
+          },
+          "source_dates": {
+            "dab": "2026-03-15"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Koita'nın kırmızı kartı",
+          "dab": "doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2033241336325755312"
+          },
+          "source_dates": {
+            "dab": "2026-03-15"
+          },
+          "note": "Video alıntısı; 566 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

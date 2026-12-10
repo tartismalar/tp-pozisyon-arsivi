@@ -1,0 +1,78 @@
+{
+  "matches": [
+    {
+      "title": "Gençlerbirliği – Galatasaray (18 Nis) 1-2",
+      "items": [
+        {
+          "minute": "42'",
+          "desc": "Icardi'nin yerde kaldığı pozisyon",
+          "dab": "doğru; defans oyuncusunun ayağı yerde ve ihlal yok; Icardi şut atarken oyuncunun ayağına vuruyor; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2045561444603711952"
+          },
+          "source_dates": {
+            "dab": "2026-04-18"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Sallai'ye gösterilen kart",
+          "dab": "yanlış; faul bile olmayan pozisyonda Sallai'ye kart gösterildi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2045566043897180202"
+          },
+          "source_dates": {
+            "dab": "2026-04-18"
+          }
+        },
+        {
+          "minute": "42'",
+          "desc": "Icardi'nin yerde kaldığı pozisyon",
+          "dab": "doğru; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2045569353869852930"
+          },
+          "source_dates": {
+            "dab": "2026-04-18"
+          },
+          "note": "Video alıntısı; 688 ile aynı pozisyon"
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın iptal edilen golü",
+          "dab": "yanlış; 50 kez izleseler ofsayt mı değil mi netlik olmayan pozisyon için cımbızla gol iptali izleme tavsiyesi yapıldı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2045570601956294704"
+          },
+          "source_dates": {
+            "dab": "2026-04-18"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın iptal edilen golü",
+          "dab": "yanlış; futbolun ruhuna aykırı; netliği olmayan pozisyon için cımbızla izleme tavsiyesi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2045570790318301225"
+          },
+          "source_dates": {
+            "dab": "2026-04-18"
+          },
+          "note": "691 numaralı postun düzeltilmiş ikinci paylaşımı"
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın iptal edilen golü",
+          "dab": "yanlış; skandal gol iptali; sanal görüntüde bile ofsayt değil",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2045575857742242296"
+          },
+          "source_dates": {
+            "dab": "2026-04-18"
+          },
+          "note": "Video alıntısı; 691 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Göztepe – Fenerbahçe (16 Ağu) 0-0",
+      "items": [
+        {
+          "minute": "3'",
+          "desc": "Amrabat'ın Janderson'a müdahalesi",
+          "dab": "penaltı olmalıydı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956787690352873942"
+          },
+          "source_dates": {
+            "dab": "2025-08-16"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Duran'ın rakibine hareketi",
+          "dab": "kırmızı kart olmalıydı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956797436439023705"
+          },
+          "source_dates": {
+            "dab": "2025-08-16"
+          }
+        },
+        {
+          "minute": "uzatma",
+          "desc": "Cenk Tosun'a yapılan müdahale; VAR müdahalesi (uzatmalardaki penaltı)",
+          "dab": "doğru; penaltı ve VAR müdahalesi doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956814864904818694"
+          },
+          "source_dates": {
+            "dab": "2025-08-16"
+          },
+          "note": "Uzatma dakikası/penaltı bağlantısı, aynı kişinin 23:38 tarihli postundan ('uzatmalardaki penaltı') çıkarıldı; takım adı bu postta yok · Orta güvenli maç eşleşmesi"
+        }
+      ]
+    }
+  ]
+}

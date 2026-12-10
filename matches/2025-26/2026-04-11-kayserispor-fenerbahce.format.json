@@ -1,0 +1,33 @@
+{
+  "matches": [
+    {
+      "title": "Kayserispor – Fenerbahçe (11 Nis) 0-4",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Kayserispor'lu oyuncunun Guendouzi'ye kafa darbesi",
+          "dab": "kırmızı kart olmalıydı; Kayserispor'lu oyuncunun Guendouzi'ye kafa darbesi tartışmasız kırmızı; VAR müdahale etmedi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2043029678064083236"
+          },
+          "source_dates": {
+            "dab": "2026-04-11"
+          },
+          "note": "Kayserispor oyuncusunun adı postta yok"
+        },
+        {
+          "minute": "—",
+          "desc": "Kayserispor'lu oyuncunun Guendouzi'ye kafa darbesi",
+          "dab": "kırmızı kart olmalıydı; kafa attı, sarı gördü; tartışmasız kırmızı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2043038202043220405"
+          },
+          "source_dates": {
+            "dab": "2026-04-11"
+          },
+          "note": "Video alıntısı; 653 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

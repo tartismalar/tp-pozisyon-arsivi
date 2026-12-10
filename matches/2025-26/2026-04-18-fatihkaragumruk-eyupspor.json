@@ -1,0 +1,41 @@
+{
+  "id": "2026-04-18-fatihkaragumruk-eyupspor",
+  "season": "2025-26",
+  "week": 30,
+  "date": "2026-04-18",
+  "kickoff_tr": "14:30",
+  "home": "Fatih Karagümrük",
+  "away": "Eyüpspor",
+  "referee": "Cihan Aydın",
+  "var": "Ali Şansalan, Suat Güz",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fatih Karagümrük – Eyüpspor (18 Nis) 1-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Karagümrük–Eyüpspor maçında verilen kırmızı kart",
+      "dab": "yanlış; VAR müdahalesi ve bariz gol şansı nedeniyle verilen kırmızı kart yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045768710506402094"
+      },
+      "source_dates": {
+        "dab": "2026-04-19"
+      },
+      "note": "Aynı post iki maçı anlatıyor",
+      "ev_sahibi": "Fatih Karagümrük",
+      "deplasman": "Eyüpspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "VAR müdahalesi ve bariz gol şansı nedeniyle verilen kırmızı kart yanlış",
+      "url": "https://x.com/dabitnel/status/2045768710506402094",
+      "gonderi_tarihi": "2026-04-19 10:37",
+      "mac_tarihi": "2026-04-18",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

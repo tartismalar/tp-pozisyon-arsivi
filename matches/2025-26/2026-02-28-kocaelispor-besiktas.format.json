@@ -1,0 +1,33 @@
+{
+  "matches": [
+    {
+      "title": "Kocaelispor – Beşiktaş (28 Şub) 0-1",
+      "items": [
+        {
+          "minute": "90+5'",
+          "desc": "Kocaelispor'un penaltı beklediği pozisyon",
+          "dab": "doğru; genişleme yok, el doğal konumda; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2027765746328068431"
+          },
+          "source_dates": {
+            "dab": "2026-02-28"
+          },
+          "note": "Aynı kullanıcı 11 dk sonra (459) görüşünü değiştirmiş"
+        },
+        {
+          "minute": "—",
+          "desc": "Murillo'nun eline temas eden top",
+          "dab": "penaltı olmalıydı; yorum olmakla birlikte bence penaltı; top uzaktan geliyor, oyuncunun elini toptan kaçırma şansı var",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2027768515705409867"
+          },
+          "source_dates": {
+            "dab": "2026-02-28"
+          },
+          "note": "458 numaralı postun ardından"
+        }
+      ]
+    }
+  ]
+}

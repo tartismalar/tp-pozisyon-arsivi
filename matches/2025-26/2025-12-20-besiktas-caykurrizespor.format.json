@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Çaykur Rizespor (20 Ara) 1-0",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Orkun–Hojer mücadelesinde top Hojer'in eline temas ediyor",
+          "dab": "doğru; Hojer'in eline temas eden top için devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2002445301182075074"
+          },
+          "source_dates": {
+            "dab": "2025-12-20"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Hojer'in eline temas",
+          "dab": "doğru; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2002453656214646938"
+          },
+          "source_dates": {
+            "dab": "2025-12-20"
+          },
+          "note": "Video alıntısı; 231 ile aynı pozisyon"
+        },
+        {
+          "minute": "—",
+          "desc": "Taylan Bulut'un eline temas eden top",
+          "dab": "doğru; ihlal yok, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2002457658063008114"
+          },
+          "source_dates": {
+            "dab": "2025-12-20"
+          }
+        }
+      ]
+    }
+  ]
+}

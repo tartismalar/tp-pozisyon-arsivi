@@ -1,0 +1,65 @@
+{
+  "matches": [
+    {
+      "title": "Kasımpaşa – Fenerbahçe (21 Eyl) 1-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Cafú'nun Skriniar'a müdahalesi",
+          "dab": "doğru; kayarak müdahale sonrası ayak tabanıyla Skriniar'a ekstra müdahale; VAR müdahalesi doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1969820301635813788"
+          },
+          "source_dates": {
+            "dab": "2025-09-21"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Asensio–Winck mücadelesi",
+          "dab": "doğru; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1969821579463860366"
+          },
+          "source_dates": {
+            "dab": "2025-09-21"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Ben Ouanes'in yerdeyken Oosterwolde'ye müdahale girişimi",
+          "dab": "sarı kart olmalıydı; yerdeyken Oosterwolde'yi çelmelemeye çalışması",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1969829359646319102"
+          },
+          "source_dates": {
+            "dab": "2025-09-21"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Oosterwolde'nin yerde kıvranması",
+          "dab": "sarı kart olmalıydı; rakibi attırmak için yerde kıvranması hakemi aldatmaya yönelik",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1969829359646319102"
+          },
+          "source_dates": {
+            "dab": "2025-09-21"
+          },
+          "note": "Postta 'Osterwolde' yazıyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Baldursson–İrfan Can Kahveci mücadelesi",
+          "dab": "doğru; defans oyuncusu ayağını topun önüne koyuyor; sonraki temasta ihlal yok, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1969832825282261084"
+          },
+          "source_dates": {
+            "dab": "2025-09-21"
+          }
+        }
+      ]
+    }
+  ]
+}

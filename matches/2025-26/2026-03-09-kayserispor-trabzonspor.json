@@ -1,0 +1,106 @@
+{
+  "id": "2026-03-09-kayserispor-trabzonspor",
+  "season": "2025-26",
+  "week": 25,
+  "date": "2026-03-09",
+  "kickoff_tr": "20:00",
+  "home": "Kayserispor",
+  "away": "Trabzonspor",
+  "referee": "Cihan Aydın",
+  "var": "Özgür Yankaya, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kayserispor – Trabzonspor (9 Mar) 1-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Dorukhan Toköz'ün kırmızı kart gördüğü pozisyon",
+      "dab": "yanlış; borderline; hakemin sahadaki kararına saygı duyulur",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2031106165141078371"
+      },
+      "source_dates": {
+        "dab": "2026-03-09"
+      },
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart / VAR müdahalesi",
+      "oyuncu": "Dorukhan Toköz",
+      "hukum": "yanlış",
+      "hukum_detay": "borderline; hakemin sahadaki kararına saygı duyulur",
+      "url": "https://x.com/dabitnel/status/2031106165141078371",
+      "gonderi_tarihi": "2026-03-09 23:33",
+      "mac_tarihi": "2026-03-09",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Trabzonspor lehine penaltı pozisyonu",
+      "dab": "doğru; VAR müdahalesi doğru; ofsayttaki Onuachu'nun rakibe teması nedeniyle etkisini izletmesi doğru; ofsayt kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2031107182939262981"
+      },
+      "source_dates": {
+        "dab": "2026-03-09"
+      },
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / VAR müdahalesi / ofsayt",
+      "oyuncu": "Onuachu",
+      "hukum": "doğru",
+      "hukum_detay": "VAR müdahalesi doğru; ofsayttaki Onuachu'nun rakibe teması nedeniyle etkisini izletmesi doğru; ofsayt kararı doğru",
+      "url": "https://x.com/dabitnel/status/2031107182939262981",
+      "gonderi_tarihi": "2026-03-09 23:37",
+      "mac_tarihi": "2026-03-09",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "45+",
+      "desc": "Trabzonspor lehine verilen penaltı",
+      "dab": "doğru; el omuz hizasında ve bariyer",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2031107571566678330"
+      },
+      "source_dates": {
+        "dab": "2026-03-09"
+      },
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Trabzonspor",
+      "dakika": "45+",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "el omuz hizasında ve bariyer",
+      "url": "https://x.com/dabitnel/status/2031107571566678330",
+      "gonderi_tarihi": "2026-03-09 23:39",
+      "mac_tarihi": "2026-03-09",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "son dakika",
+      "desc": "Kayserispor'un penaltı beklediği pozisyon",
+      "dab": "doğru; defans oyuncusunun eli doğal konumda, top çok yakından geliyor; yorum gerektiren pozisyon, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2031108377019822117"
+      },
+      "source_dates": {
+        "dab": "2026-03-09"
+      },
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Trabzonspor",
+      "dakika": "son dakika",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "defans oyuncusunun eli doğal konumda, top çok yakından geliyor; yorum gerektiren pozisyon, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2031108377019822117",
+      "gonderi_tarihi": "2026-03-09 23:42",
+      "mac_tarihi": "2026-03-09",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

@@ -1,0 +1,113 @@
+{
+  "id": "2025-10-26-galatasaray-goztepe",
+  "season": "2025-26",
+  "week": 10,
+  "date": "2025-10-26",
+  "kickoff_tr": "17:00",
+  "home": "Galatasaray",
+  "away": "Göztepe",
+  "referee": "Oğuzhan Çakır",
+  "var": "Özgür Yankaya, İbrahim Çağlar Uyarcan, Ali Yılmaz (hakem)",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Göztepe (26 Eki) 3-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Sallai'nin ayağına basılması",
+      "dab": "faul ve sarı kart olmalıydı; rakibi Sallai'nin ayağına basıyor; Oğuzhan Çakır oyunu devam ettirdi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1982450381717131478"
+      },
+      "source_dates": {
+        "dab": "2025-10-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Göztepe",
+      "dakika": null,
+      "pozisyon_turu": "faul / sarı kart",
+      "oyuncu": "Sallai",
+      "hukum": "faul ve sarı kart olmalıydı",
+      "hukum_detay": "rakibi Sallai'nin ayağına basıyor; Oğuzhan Çakır oyunu devam ettirdi",
+      "url": "https://x.com/dabitnel/status/1982450381717131478",
+      "gonderi_tarihi": "2025-10-26 17:12",
+      "mac_tarihi": "2025-10-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Bokele'nin 2. sarı kartı",
+      "dab": "doğru; net 2. sarı kart; ellerin kolların illegal kullanımı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1982458340425785511"
+      },
+      "source_dates": {
+        "dab": "2025-10-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Göztepe",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Bokele",
+      "hukum": "doğru",
+      "hukum_detay": "net 2. sarı kart; ellerin kolların illegal kullanımı",
+      "url": "https://x.com/dabitnel/status/1982458340425785511",
+      "gonderi_tarihi": "2025-10-26 17:44",
+      "mac_tarihi": "2025-10-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Bokele'nin kırmızısı öncesi Osimhen'in hareketi",
+      "dab": "faul olmalıydı; Bokele'nin 2. sarısı öncesinde Osimhen'in yaptığı harekette faul var",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1982459545646452964"
+      },
+      "source_dates": {
+        "dab": "2025-10-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Göztepe",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": "Osimhen",
+      "hukum": "faul olmalıydı",
+      "hukum_detay": "Bokele'nin 2. sarısı öncesinde Osimhen'in yaptığı harekette faul var",
+      "url": "https://x.com/dabitnel/status/1982459545646452964",
+      "gonderi_tarihi": "2025-10-26 17:49",
+      "mac_tarihi": "2025-10-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Bokele'nin kırmızı kartı",
+      "dab": "doğru; Osimhen'in hareketine faul verilseydi bile Bokele yine 2. sarıdan kırmızı görürdü",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1982469363878764883"
+      },
+      "source_dates": {
+        "dab": "2025-10-26"
+      },
+      "note": "Video alıntısı (@EfsaneFotospor)",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Göztepe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Bokele, Osimhen",
+      "hukum": "doğru",
+      "hukum_detay": "Osimhen'in hareketine faul verilseydi bile Bokele yine 2. sarıdan kırmızı görürdü",
+      "url": "https://x.com/dabitnel/status/1982469363878764883",
+      "gonderi_tarihi": "2025-10-26 18:28",
+      "mac_tarihi": "2025-10-26",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1982505097793061200",
+      "date": "2025-10-26",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

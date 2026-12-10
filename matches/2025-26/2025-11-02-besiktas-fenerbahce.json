@@ -1,0 +1,174 @@
+{
+  "id": "2025-11-02-besiktas-fenerbahce",
+  "season": "2025-26",
+  "week": 11,
+  "date": "2025-11-02",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Fenerbahçe",
+  "referee": "Ali Yılmaz (hakem)",
+  "var": "Sarper Barış Saka, Serkan Çimen, Oğuzhan Çakır",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Fenerbahçe (2 Kas) 2-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Osterwolde'nin Rafa Silva'ya müdahalesi",
+      "dab": "sarı kart olmalıydı; uyarı ile geçiştirilemez, net sarı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1985033351695159465"
+      },
+      "source_dates": {
+        "dab": "2025-11-02"
+      },
+      "note": "Postta 'Osterwolde' yazıyor",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Osterwolde, Rafa Silva",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "uyarı ile geçiştirilemez, net sarı",
+      "url": "https://x.com/dabitnel/status/1985033351695159465",
+      "gonderi_tarihi": "2025-11-02 20:16",
+      "mac_tarihi": "2025-11-02",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Paulista–Kerem mücadelesi",
+      "dab": "doğru; Paulista net şekilde topa temas ediyor, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1985035011318300975"
+      },
+      "source_dates": {
+        "dab": "2025-11-02"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": "Paulista, Kerem",
+      "hukum": "doğru",
+      "hukum_detay": "Paulista net şekilde topa temas ediyor, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1985035011318300975",
+      "gonderi_tarihi": "2025-11-02 20:23",
+      "mac_tarihi": "2025-11-02",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Orkun Kökçü'nün hareketi",
+      "dab": "kırmızı kart olmalıydı; net kırmızı kart",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1985036059948748964"
+      },
+      "source_dates": {
+        "dab": "2025-11-02"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Orkun Kökçü",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "net kırmızı kart",
+      "url": "https://x.com/dabitnel/status/1985036059948748964",
+      "gonderi_tarihi": "2025-11-02 20:27",
+      "mac_tarihi": "2025-11-02",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Salih'in Kerem Aktürkoğlu'na müdahalesi",
+      "dab": "penaltı olmalıydı; net penaltı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1985041736956354731"
+      },
+      "source_dates": {
+        "dab": "2025-11-02"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Salih, Kerem Aktürkoğlu",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "net penaltı",
+      "url": "https://x.com/dabitnel/status/1985041736956354731",
+      "gonderi_tarihi": "2025-11-02 20:50",
+      "mac_tarihi": "2025-11-02",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Skriniar'ın dirseğine temas eden top",
+      "dab": "doğru; hava topu mücadelesinde dirseğine temas eden top, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1985060623579845072"
+      },
+      "source_dates": {
+        "dab": "2025-11-02"
+      },
+      "note": "Takım adı yok; Skriniar ve maç saatiyle eşleşti",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Skriniar",
+      "hukum": "doğru",
+      "hukum_detay": "hava topu mücadelesinde dirseğine temas eden top, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1985060623579845072",
+      "gonderi_tarihi": "2025-11-02 22:05",
+      "mac_tarihi": "2025-11-02",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "son dakika",
+      "desc": "Gökhan'ın John Duran'ı itmesi",
+      "dab": "penaltı olmalıydı; Gökhan'ın Duran'ı ittiği pozisyon öncesi ofsayt değilse penaltı olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1985062787643510991"
+      },
+      "source_dates": {
+        "dab": "2025-11-02"
+      },
+      "note": "Takım adı yok; oyuncular ve maç saatiyle eşleşti",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Fenerbahçe",
+      "dakika": "son dakika",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Gökhan, John Duran",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Gökhan'ın Duran'ı ittiği pozisyon öncesi ofsayt değilse penaltı olmalıydı",
+      "url": "https://x.com/dabitnel/status/1985062787643510991",
+      "gonderi_tarihi": "2025-11-02 22:13",
+      "mac_tarihi": "2025-11-02",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1985050327930876278",
+      "date": "2025-11-02",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1985056828653191179",
+      "date": "2025-11-02",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1985056883627938287",
+      "date": "2025-11-02",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1985075551380394275",
+      "date": "2025-11-02",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-01-18-kocaelispor-trabzonspor",
+  "season": "2025-26",
+  "week": 18,
+  "date": "2026-01-18",
+  "kickoff_tr": "17:00",
+  "home": "Kocaelispor",
+  "away": "Trabzonspor",
+  "referee": "Adnan Deniz Kayatepe",
+  "var": "Abdullah Buğra Taşkınsoy, Candaş Elbil",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kocaelispor – Trabzonspor (18 Oca) 1-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "son dakika",
+      "desc": "Trabzonspor'un 2. golü öncesi Nwaiwu'nun Petković'e müdahalesi",
+      "dab": "gol iptali olmalıydı; Trabzonspor'un 2. golü öncesi Nwaiwu'nun Petković'e müdahalesi faul; VAR müdahale etmeliydi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2012922578118053889"
+      },
+      "source_dates": {
+        "dab": "2026-01-18"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Trabzonspor",
+      "dakika": "son dakika",
+      "pozisyon_turu": "gol iptali",
+      "oyuncu": "Nwaiwu, Petković",
+      "hukum": "gol iptali olmalıydı",
+      "hukum_detay": "Trabzonspor'un 2. golü öncesi Nwaiwu'nun Petković'e müdahalesi faul; VAR müdahale etmeliydi",
+      "url": "https://x.com/dabitnel/status/2012922578118053889",
+      "gonderi_tarihi": "2026-01-18 19:18",
+      "mac_tarihi": "2026-01-18",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

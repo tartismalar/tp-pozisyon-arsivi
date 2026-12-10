@@ -1,0 +1,69 @@
+{
+  "id": "2026-03-14-trabzonspor-caykurrizespor",
+  "season": "2025-26",
+  "week": 26,
+  "date": "2026-03-14",
+  "kickoff_tr": "20:00",
+  "home": "Trabzonspor",
+  "away": "Çaykur Rizespor",
+  "referee": "Çağdaş Altay",
+  "var": "Eren Özyemişcioğlu, Anıl Usta",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Trabzonspor – Çaykur Rizespor (14 Mar) 1-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "70'",
+      "desc": "Papanikolaou'nun Folcarelli'ye müdahalesi",
+      "dab": "kırmızı kart olmalıydı; hakem sarı kart verdi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032890695057387929"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": "70",
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Papanikolaou, Folcarelli",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "hakem sarı kart verdi",
+      "url": "https://x.com/dabitnel/status/2032890695057387929",
+      "gonderi_tarihi": "2026-03-14 21:44",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "70'",
+      "desc": "Papanikolaou'nun Folcarelli'ye müdahalesi",
+      "dab": "kırmızı kart olmalıydı; tartışmasız kırmızı kart",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032901067743121790"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "note": "Video alıntısı; 558 ile aynı pozisyon",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": "70",
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Papanikolaou, Folcarelli",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "tartışmasız kırmızı kart",
+      "url": "https://x.com/dabitnel/status/2032901067743121790",
+      "gonderi_tarihi": "2026-03-14 22:25",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2032900834522976323",
+      "date": "2026-03-14",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

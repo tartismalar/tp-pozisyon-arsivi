@@ -1,0 +1,56 @@
+{
+  "matches": [
+    {
+      "title": "Antalyaspor – Fenerbahçe (1 Mar) 2-2",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Alper Akarsu'nun aynı dakikada verdiği ve vermediği faul",
+          "dab": "yanlış; aynı dakikada verilmeyen ve verilen faul arasındaki tutarsızlık",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2028157512130678816"
+          },
+          "source_dates": {
+            "dab": "2026-03-01"
+          },
+          "note": "Pozisyon/oyuncu/dakika belirtilmemiş; hüküm postun ifadesinden çıkarıldı · Orta güvenli maç eşleşmesi"
+        },
+        {
+          "minute": "—",
+          "desc": "Paal–Mert Müldür mücadelesi",
+          "dab": "penaltı olmalıydı; Paal, Müldür'ün orada olduğunu bilerek ayağına basıp topa müdahale şansını engelliyor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2028175189708583304"
+          },
+          "source_dates": {
+            "dab": "2026-03-01"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Alper Akarsu'nun 'topun faul yaptığı' pozisyon",
+          "dab": "yanlış; top faul yapar mı? Alper Akarsu'ya göre yaptı (ironi)",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2028175839926382808"
+          },
+          "source_dates": {
+            "dab": "2026-03-01"
+          },
+          "note": "Video alıntısı; hüküm ironik ifadeden çıkarıldı · Orta güvenli maç eşleşmesi"
+        },
+        {
+          "minute": "—",
+          "desc": "Mert Müldür'ün ayağına basılan pozisyon",
+          "dab": "penaltı olmalıydı; ayağına basma",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2028181443977912802"
+          },
+          "source_dates": {
+            "dab": "2026-03-01"
+          },
+          "note": "Video alıntısı; 473 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

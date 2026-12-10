@@ -1,0 +1,158 @@
+{
+  "id": "2025-12-14-trabzonspor-besiktas",
+  "season": "2025-26",
+  "week": 16,
+  "date": "2025-12-14",
+  "kickoff_tr": "20:00",
+  "home": "Trabzonspor",
+  "away": "Beşiktaş",
+  "referee": "Ali Şansalan",
+  "var": "Alper Çetin, Mehmet Kısal, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Trabzonspor – Beşiktaş (14 Ara) 3-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Orkun Kökçü'nün Serdar'a müdahalesi",
+      "dab": "doğru; borderline; VAR müdahale edemez; topuk yerde ayak üstüne müdahale sarı kartı destekler",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2000252046331822207"
+      },
+      "source_dates": {
+        "dab": "2025-12-14"
+      },
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Orkun Kökçü, Serdar",
+      "hukum": "doğru",
+      "hukum_detay": "borderline; VAR müdahale edemez; topuk yerde ayak üstüne müdahale sarı kartı destekler",
+      "url": "https://x.com/dabitnel/status/2000252046331822207",
+      "gonderi_tarihi": "2025-12-14 20:10",
+      "mac_tarihi": "2025-12-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Toure'nin kırmızı kart gördüğü pozisyon",
+      "dab": "yanlış; VAR müdahalesi kesinlikle yanlış; güç transferi yok, bacak gergin görünmüyor, ciddi faullü oyundan söz etmek zor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2000262232308121685"
+      },
+      "source_dates": {
+        "dab": "2025-12-14"
+      },
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "El Bilal Toure",
+      "hukum": "yanlış",
+      "hukum_detay": "VAR müdahalesi kesinlikle yanlış; güç transferi yok, bacak gergin görünmüyor, ciddi faullü oyundan söz etmek zor",
+      "url": "https://x.com/dabitnel/status/2000262232308121685",
+      "gonderi_tarihi": "2025-12-14 20:50",
+      "mac_tarihi": "2025-12-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Orkun Kökçü'nün pozisyonu",
+      "dab": "doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2000265350932549737"
+      },
+      "source_dates": {
+        "dab": "2025-12-14"
+      },
+      "note": "Video alıntısı; 216 ile aynı pozisyon",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Orkun Kökçü",
+      "hukum": "doğru",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2000265350932549737",
+      "gonderi_tarihi": "2025-12-14 21:03",
+      "mac_tarihi": "2025-12-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Toure'nin kırmızı kartı",
+      "dab": "yanlış; VAR müdahalesi yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2000268541220516109"
+      },
+      "source_dates": {
+        "dab": "2025-12-14"
+      },
+      "note": "Video alıntısı; 217 ile aynı pozisyon",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "El Bilal Toure",
+      "hukum": "yanlış",
+      "hukum_detay": "VAR müdahalesi yanlış",
+      "url": "https://x.com/dabitnel/status/2000268541220516109",
+      "gonderi_tarihi": "2025-12-14 21:15",
+      "mac_tarihi": "2025-12-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "uzatma",
+      "desc": "Djalo'nun Zubkov'a müdahalesi",
+      "dab": "2. sarıdan kırmızı kart olmalıydı; Djalo'nun Zubkov'a uzatmalardaki müdahalesi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2000280515585143108"
+      },
+      "source_dates": {
+        "dab": "2025-12-14"
+      },
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Beşiktaş",
+      "dakika": "uzatma",
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Djalo, Zubkov",
+      "hukum": "2. sarıdan kırmızı kart olmalıydı",
+      "hukum_detay": "Djalo'nun Zubkov'a uzatmalardaki müdahalesi",
+      "url": "https://x.com/dabitnel/status/2000280515585143108",
+      "gonderi_tarihi": "2025-12-14 22:03",
+      "mac_tarihi": "2025-12-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Abraham'ın taç atışını engellemesi",
+      "dab": "2. sarı ve kırmızı kart olmalıydı; sarı kartı olan Abraham taç atışını engellemeye çalışıyor ve topa eliyle müdahale ediyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2000285636117573832"
+      },
+      "source_dates": {
+        "dab": "2025-12-14"
+      },
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Abraham",
+      "hukum": "2. sarı ve kırmızı kart olmalıydı",
+      "hukum_detay": "sarı kartı olan Abraham taç atışını engellemeye çalışıyor ve topa eliyle müdahale ediyor",
+      "url": "https://x.com/dabitnel/status/2000285636117573832",
+      "gonderi_tarihi": "2025-12-14 22:23",
+      "mac_tarihi": "2025-12-14",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2000268918766899399",
+      "date": "2025-12-14",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

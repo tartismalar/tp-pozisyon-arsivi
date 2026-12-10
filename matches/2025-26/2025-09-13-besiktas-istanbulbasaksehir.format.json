@@ -1,0 +1,33 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – İstanbul Başakşehir (13 Eyl) 2-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Cengiz'in penaltı beklediği pozisyon",
+          "dab": "doğru; penaltı beklentisinde devam kararı doğru; Operi'nin duruşu ve eli doğal, top yakın mesafeden geliyor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1966935320735441350"
+          },
+          "source_dates": {
+            "dab": "2025-09-13"
+          },
+          "note": "Takım adı yok; Cengiz (Beşiktaş) ve maç saatiyle eşleşti"
+        },
+        {
+          "minute": "—",
+          "desc": "Kırmızı kart ve VAR müdahalesi",
+          "dab": "yanlış; VAR müdahalesi yanlış, hakemin yorumu da yanlış; ayakları kapalı, dönerken kazara rakibin yüzüne çarpıyor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1966939367806824623"
+          },
+          "source_dates": {
+            "dab": "2025-09-13"
+          },
+          "note": "Oyuncu adı yok; maçta Başakşehir'den Ba (38') ve Beşiktaş'tan Kökçü (90') kırmızı gördü, hangisi olduğu postta belli değil — oyuncu boş bırakıldı · Orta güvenli maç eşleşmesi"
+        }
+      ]
+    }
+  ]
+}

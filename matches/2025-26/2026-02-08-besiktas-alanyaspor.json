@@ -1,0 +1,85 @@
+{
+  "id": "2026-02-08-besiktas-alanyaspor",
+  "season": "2025-26",
+  "week": 21,
+  "date": "2026-02-08",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Alanyaspor",
+  "referee": "Oğuzhan Çakır",
+  "var": "Ümit Öztürk, Mehmet Kısal",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Alanyaspor (8 Şub) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "VAR müdahalesiyle verilen penaltı",
+      "dab": "yanlış; penaltı hiç inandırıcı değil, küçük temas; sahada verilse desteklenirdi ama VAR müdahalesi yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2020554661204250782"
+      },
+      "source_dates": {
+        "dab": "2026-02-08"
+      },
+      "note": "Takım adı yok; maç saati ve önceki postlarla eşleşti",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "penaltı hiç inandırıcı değil, küçük temas; sahada verilse desteklenirdi ama VAR müdahalesi yanlış",
+      "url": "https://x.com/dabitnel/status/2020554661204250782",
+      "gonderi_tarihi": "2026-02-08 20:45",
+      "mac_tarihi": "2026-02-08",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Beşiktaş'ın golü; Emirhan Topçu'nun ofsayt pozisyonu",
+      "dab": "gol doğru; ilk ortada ofsayttaki Emirhan Topçu defans oyuncusunu tutuyor mu, etki ediyor mu — yorumun hakeme bırakılması doğru; yorum olmakla birlikte gol kararı daha doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2020565778961993947"
+      },
+      "source_dates": {
+        "dab": "2026-02-08"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "ofsayt / gol",
+      "oyuncu": "Emirhan Topçu",
+      "hukum": "gol doğru",
+      "hukum_detay": "ilk ortada ofsayttaki Emirhan Topçu defans oyuncusunu tutuyor mu, etki ediyor mu — yorumun hakeme bırakılması doğru; yorum olmakla birlikte gol kararı daha doğru",
+      "url": "https://x.com/dabitnel/status/2020565778961993947",
+      "gonderi_tarihi": "2026-02-08 21:29",
+      "mac_tarihi": "2026-02-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Ruan'ın Gökhan'a müdahalesi",
+      "dab": "penaltı olmalıydı; Ruan'ın kayarak müdahalesinde topun üzerinden Gökhan'ın ayağına teması",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2020571532083212334"
+      },
+      "source_dates": {
+        "dab": "2026-02-08"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Ruan, Gökhan",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Ruan'ın kayarak müdahalesinde topun üzerinden Gökhan'ın ayağına teması",
+      "url": "https://x.com/dabitnel/status/2020571532083212334",
+      "gonderi_tarihi": "2026-02-08 21:52",
+      "mac_tarihi": "2026-02-08",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

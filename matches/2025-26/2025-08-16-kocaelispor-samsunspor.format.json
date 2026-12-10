@@ -1,0 +1,42 @@
+{
+  "matches": [
+    {
+      "title": "Kocaelispor – Samsunspor (16 Ağu) 0-1",
+      "items": [
+        {
+          "minute": "35'",
+          "desc": "Kocaelispor'un penaltı beklediği elle temas",
+          "dab": "devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956766641376649671"
+          },
+          "source_dates": {
+            "dab": "2025-08-16"
+          }
+        },
+        {
+          "minute": "41'",
+          "desc": "VAR müdahalesi; Zeki Yavru'nun açık dirseğine temas eden top (dirsek bariyer)",
+          "dab": "devam kararı yanlış",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956766641376649671"
+          },
+          "source_dates": {
+            "dab": "2025-08-16"
+          }
+        },
+        {
+          "minute": "45'",
+          "desc": "VAR müdahalesi ile verilen kırmızı kart",
+          "dab": "kırmızı kart kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956766641376649671"
+          },
+          "source_dates": {
+            "dab": "2025-08-16"
+          }
+        }
+      ]
+    }
+  ]
+}

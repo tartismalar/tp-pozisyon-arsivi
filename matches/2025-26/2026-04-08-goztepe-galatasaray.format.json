@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Göztepe – Galatasaray (8 Nis) 1-3",
+      "items": [
+        {
+          "minute": "10'",
+          "desc": "Asprilla'nın yerde kaldığı pozisyon",
+          "dab": "doğru; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2041931718697849102"
+          },
+          "source_dates": {
+            "dab": "2026-04-08"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Taha'nın Sané'yi tutması",
+          "dab": "sarı kart olmalıydı; Taha'nın Sané'yi tutması net sarı kart",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2041942211336560719"
+          },
+          "source_dates": {
+            "dab": "2026-04-08"
+          }
+        },
+        {
+          "minute": "10'",
+          "desc": "Asprilla'nın pozisyonu",
+          "dab": "doğru; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2042089677390242036"
+          },
+          "source_dates": {
+            "dab": "2026-04-09"
+          },
+          "note": "Video alıntısı; 643 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

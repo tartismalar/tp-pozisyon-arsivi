@@ -1,0 +1,62 @@
+{
+  "id": "2025-09-14-fenerbahce-trabzonspor",
+  "season": "2025-26",
+  "week": 5,
+  "date": "2025-09-14",
+  "kickoff_tr": "19:00",
+  "home": "Fenerbahçe",
+  "away": "Trabzonspor",
+  "referee": "Ozan Ergün",
+  "var": "Davut Dakul Çelik, Serkan Çimen",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Trabzonspor (14 Eyl) 1-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Trabzonspor'un iptal edilen golü",
+      "dab": "yanlış; VAR müdahalesi yanlış; sahada faul verseydi saygı duyardım ama faul olduğunu düşünmüyorum",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1967263068704088212"
+      },
+      "source_dates": {
+        "dab": "2025-09-14"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "VAR müdahalesi yanlış; sahada faul verseydi saygı duyardım ama faul olduğunu düşünmüyorum",
+      "url": "https://x.com/dabitnel/status/1967263068704088212",
+      "gonderi_tarihi": "2025-09-14 19:24",
+      "mac_tarihi": "2025-09-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Okay'ın Kerem'e müdahalesi",
+      "dab": "doğru; net kırmızı kart, VAR müdahalesi doğru; hakem bunu sahada nasıl değerlendiremez",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1967263575149564368"
+      },
+      "source_dates": {
+        "dab": "2025-09-14"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Okay",
+      "hukum": "doğru",
+      "hukum_detay": "net kırmızı kart, VAR müdahalesi doğru; hakem bunu sahada nasıl değerlendiremez",
+      "url": "https://x.com/dabitnel/status/1967263575149564368",
+      "gonderi_tarihi": "2025-09-14 19:26",
+      "mac_tarihi": "2025-09-14",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

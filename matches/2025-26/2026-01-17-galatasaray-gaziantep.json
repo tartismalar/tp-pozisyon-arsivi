@@ -1,0 +1,152 @@
+{
+  "id": "2026-01-17-galatasaray-gaziantep",
+  "season": "2025-26",
+  "week": 18,
+  "date": "2026-01-17",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Gaziantep FK",
+  "referee": "Oğuzhan Çakır",
+  "var": "Alper Çetin, Candaş Elbil",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Gaziantep FK (17 Oca) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "7'",
+      "desc": "Barış Alper Yılmaz'ın rakibin ayağına basması (7')",
+      "dab": "sarı kart olmalıydı; rakibin ayağına bastı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2012578030518993247"
+      },
+      "source_dates": {
+        "dab": "2026-01-17"
+      },
+      "note": "Aynı post iki pozisyonu anlatıyor",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Gaziantep FK",
+      "dakika": "7",
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "rakibin ayağına bastı",
+      "url": "https://x.com/dabitnel/status/2012578030518993247",
+      "gonderi_tarihi": "2026-01-17 20:29",
+      "mac_tarihi": "2026-01-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "9'",
+      "desc": "Barış Alper Yılmaz'ın rakibin yüzüne eliyle müdahalesi (9')",
+      "dab": "sarı kart olmalıydı; rakibin yüzüne eliyle müdahale",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2012578030518993247"
+      },
+      "source_dates": {
+        "dab": "2026-01-17"
+      },
+      "note": "Aynı post iki pozisyonu anlatıyor",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Gaziantep FK",
+      "dakika": "9",
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "rakibin yüzüne eliyle müdahale",
+      "url": "https://x.com/dabitnel/status/2012578030518993247",
+      "gonderi_tarihi": "2026-01-17 20:29",
+      "mac_tarihi": "2026-01-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Draguş'un Eren Elmalı'ya müdahalesi",
+      "dab": "sarı kart olmalıydı; net sarı kart",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2012583874346320184"
+      },
+      "source_dates": {
+        "dab": "2026-01-17"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Gaziantep FK",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Draguş, Eren Elmalı",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "net sarı kart",
+      "url": "https://x.com/dabitnel/status/2012583874346320184",
+      "gonderi_tarihi": "2026-01-17 20:52",
+      "mac_tarihi": "2026-01-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Gaziantep'in golü öncesi Abdülkerim'in eline temas eden top",
+      "dab": "penaltı olmalıydı; Gaziantep'in golü öncesi Abdülkerim'in eline temas eden top; Çakır avantaj oynattı, gol olunca penaltı veremedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2012600865773727746"
+      },
+      "source_dates": {
+        "dab": "2026-01-17"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Gaziantep FK",
+      "dakika": null,
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": "Abdülkerim",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Gaziantep'in golü öncesi Abdülkerim'in eline temas eden top; Çakır avantaj oynattı, gol olunca penaltı veremedi",
+      "url": "https://x.com/dabitnel/status/2012600865773727746",
+      "gonderi_tarihi": "2026-01-17 22:00",
+      "mac_tarihi": "2026-01-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Lemina'nın pozisyonu",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2012889083555512707"
+      },
+      "source_dates": {
+        "dab": "2026-01-18"
+      },
+      "note": "Video alıntısı (ertesi gün)",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Gaziantep FK",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Lemina",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2012889083555512707",
+      "gonderi_tarihi": "2026-01-18 17:05",
+      "mac_tarihi": "2026-01-17",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2012585192058216613",
+      "date": "2026-01-17",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2012585220717883769",
+      "date": "2026-01-17",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2012585252141609471",
+      "date": "2026-01-17",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2012616433717415982",
+      "date": "2026-01-17",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-05-09-konyaspor-fenerbahce",
+  "season": "2025-26",
+  "week": 33,
+  "date": "2026-05-09",
+  "kickoff_tr": "20:00",
+  "home": "Konyaspor",
+  "away": "Fenerbahçe",
+  "referee": "Atilla Karaoğlan",
+  "var": "Sarper Barış Saka, Samet Çiçek",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Konyaspor – Fenerbahçe (9 May) 0-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe lehine verilen penaltı",
+      "dab": "yanlış; Fenerbahçe lehine verilen penaltı kararı yanlıştı; VAR müdahale etti ve penaltı iptal edildi (doğruyu buldular)",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2053206567479025729"
+      },
+      "source_dates": {
+        "dab": "2026-05-09"
+      },
+      "note": "Hüküm sahadaki penaltı kararı için; VAR müdahalesi doğru",
+      "ev_sahibi": "Konyaspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "Fenerbahçe lehine verilen penaltı kararı yanlıştı; VAR müdahale etti ve penaltı iptal edildi (doğruyu buldular)",
+      "url": "https://x.com/dabitnel/status/2053206567479025729",
+      "gonderi_tarihi": "2026-05-09 23:12",
+      "mac_tarihi": "2026-05-09",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

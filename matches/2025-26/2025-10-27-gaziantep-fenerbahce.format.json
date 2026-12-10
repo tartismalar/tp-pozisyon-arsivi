@@ -1,0 +1,31 @@
+{
+  "matches": [
+    {
+      "title": "Gaziantep FK – Fenerbahçe (27 Eki) 0-4",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Assensio–Camara mücadelesi",
+          "dab": "doğru; Fenerbahçe ceza alanı içinde ihlal yok, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1982864486810939797"
+          },
+          "source_dates": {
+            "dab": "2025-10-27"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Talisca'ya yapılan müdahale",
+          "dab": "kırmızı kart olmalıydı; Talisca'ya yapılan müdahale net kırmızı; Atilla sarı kart verdi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1982882015730094428"
+          },
+          "source_dates": {
+            "dab": "2025-10-27"
+          }
+        }
+      ]
+    }
+  ]
+}

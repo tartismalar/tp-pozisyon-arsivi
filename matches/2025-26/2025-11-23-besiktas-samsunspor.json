@@ -1,0 +1,64 @@
+{
+  "id": "2025-11-23-besiktas-samsunspor",
+  "season": "2025-26",
+  "week": 13,
+  "date": "2025-11-23",
+  "kickoff_tr": "17:00",
+  "home": "Beşiktaş",
+  "away": "Samsunspor",
+  "referee": "Atilla Karaoğlan",
+  "var": "Erkan Engin, Deniz Caner Özaral",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Samsunspor (23 Kas) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Beşiktaş'ın el pozisyonu",
+      "dab": "doğru; el için devam doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1992622652780130769"
+      },
+      "source_dates": {
+        "dab": "2025-11-23"
+      },
+      "note": "Video alıntısı; aynı postta diz pozisyonu da var",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "el için devam doğru",
+      "url": "https://x.com/dabitnel/status/1992622652780130769",
+      "gonderi_tarihi": "2025-11-23 18:53",
+      "mac_tarihi": "2025-11-23",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Beşiktaş'ın diz teması pozisyonu",
+      "dab": "penaltı olmalıydı; post 'diz için penaltı verilmedi' diyor; video başlığı 'Beşiktaş'ın penaltısı verilmedi'",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1992622652780130769"
+      },
+      "source_dates": {
+        "dab": "2025-11-23"
+      },
+      "note": "Postta 'olmalıydı' açıkça yazmıyor; video başlığıyla yorumlandı · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı (diz)",
+      "oyuncu": null,
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "post 'diz için penaltı verilmedi' diyor; video başlığı 'Beşiktaş'ın penaltısı verilmedi'",
+      "url": "https://x.com/dabitnel/status/1992622652780130769",
+      "gonderi_tarihi": "2025-11-23 18:53",
+      "mac_tarihi": "2025-11-23",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": []
+}

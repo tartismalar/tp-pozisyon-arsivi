@@ -1,0 +1,62 @@
+{
+  "id": "2025-10-27-gaziantep-fenerbahce",
+  "season": "2025-26",
+  "week": 10,
+  "date": "2025-10-27",
+  "kickoff_tr": "20:00",
+  "home": "Gaziantep FK",
+  "away": "Fenerbahçe",
+  "referee": "Atilla Karaoğlan",
+  "var": "Ömer Faruk Turtay, Deniz Caner Özaral, Ayberk Demirbaş",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Gaziantep FK – Fenerbahçe (27 Eki) 0-4",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Assensio–Camara mücadelesi",
+      "dab": "doğru; Fenerbahçe ceza alanı içinde ihlal yok, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1982864486810939797"
+      },
+      "source_dates": {
+        "dab": "2025-10-27"
+      },
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Assensio, Camara",
+      "hukum": "doğru",
+      "hukum_detay": "Fenerbahçe ceza alanı içinde ihlal yok, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1982864486810939797",
+      "gonderi_tarihi": "2025-10-27 20:38",
+      "mac_tarihi": "2025-10-27",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Talisca'ya yapılan müdahale",
+      "dab": "kırmızı kart olmalıydı; Talisca'ya yapılan müdahale net kırmızı; Atilla sarı kart verdi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1982882015730094428"
+      },
+      "source_dates": {
+        "dab": "2025-10-27"
+      },
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Talisca",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "Talisca'ya yapılan müdahale net kırmızı; Atilla sarı kart verdi",
+      "url": "https://x.com/dabitnel/status/1982882015730094428",
+      "gonderi_tarihi": "2025-10-27 21:48",
+      "mac_tarihi": "2025-10-27",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

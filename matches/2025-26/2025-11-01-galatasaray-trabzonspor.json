@@ -1,0 +1,146 @@
+{
+  "id": "2025-11-01-galatasaray-trabzonspor",
+  "season": "2025-26",
+  "week": 11,
+  "date": "2025-11-01",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Trabzonspor",
+  "referee": "Cihan Aydın",
+  "var": "Alper Çetin, Ceyhun Sesigüzel, Batuhan Kolak",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Trabzonspor (1 Kas) 0-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Osimhen–Savic pozisyonu",
+      "dab": "doğru; penaltı gerektiren ihlal yok, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1984673071454634088"
+      },
+      "source_dates": {
+        "dab": "2025-11-01"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Osimhen, Savic",
+      "hukum": "doğru",
+      "hukum_detay": "penaltı gerektiren ihlal yok, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1984673071454634088",
+      "gonderi_tarihi": "2025-11-01 20:25",
+      "mac_tarihi": "2025-11-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Sara'nın eline temas eden top",
+      "dab": "doğru; el doğal konumda, genişleme yok, bariyer olarak kullanılmıyor; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1984674829165891689"
+      },
+      "source_dates": {
+        "dab": "2025-11-01"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Sara",
+      "hukum": "doğru",
+      "hukum_detay": "el doğal konumda, genişleme yok, bariyer olarak kullanılmıyor; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1984674829165891689",
+      "gonderi_tarihi": "2025-11-01 20:32",
+      "mac_tarihi": "2025-11-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Osimhen'in yerde kaldığı pozisyon",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1984679930903368137"
+      },
+      "source_dates": {
+        "dab": "2025-11-01"
+      },
+      "note": "Video alıntısı; 131 ile aynı pozisyon olabilir",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Osimhen",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1984679930903368137",
+      "gonderi_tarihi": "2025-11-01 20:52",
+      "mac_tarihi": "2025-11-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Sara'nın eline temas eden top",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1984683723514920984"
+      },
+      "source_dates": {
+        "dab": "2025-11-01"
+      },
+      "note": "Video alıntısı; 132 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Sara",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1984683723514920984",
+      "gonderi_tarihi": "2025-11-01 21:07",
+      "mac_tarihi": "2025-11-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Bouchouari'nin Sallai'ye müdahalesi",
+      "dab": "doğru; net kırmızı kart; hakemin sahada görüp değerlendirmesi doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1984696326064402653"
+      },
+      "source_dates": {
+        "dab": "2025-11-01"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Bouchouari, Sallai",
+      "hukum": "doğru",
+      "hukum_detay": "net kırmızı kart; hakemin sahada görüp değerlendirmesi doğru",
+      "url": "https://x.com/dabitnel/status/1984696326064402653",
+      "gonderi_tarihi": "2025-11-01 21:57",
+      "mac_tarihi": "2025-11-01",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1984693028066304472",
+      "date": "2025-11-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1984703032446136739",
+      "date": "2025-11-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1985032372362903947",
+      "date": "2025-11-02",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

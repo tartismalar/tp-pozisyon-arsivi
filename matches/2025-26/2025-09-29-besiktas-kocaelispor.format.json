@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Kocaelispor (29 Eyl) 3-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Kalecinin ceza sahası dışında elle müdahalesi",
+          "dab": "doğru; kaleci ceza sahası dışında elle dokundu, bariz gol şansını engellemediği için sarı; hakem avantaj oynatarak doğru yaptı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1972711176745414790"
+          },
+          "source_dates": {
+            "dab": "2025-09-29"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Beşiktaş ceza sahasında Toure'nin Bologh'a müdahalesi",
+          "dab": "penaltı ve sarı kart olmalıydı; Toure'nin kolu ile Bologh'un yüzüne müdahalesi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1972716619274047967"
+          },
+          "source_dates": {
+            "dab": "2025-09-29"
+          },
+          "note": "Post 'Bologh' yazıyor"
+        },
+        {
+          "minute": "—",
+          "desc": "N'Didi'nin Balogh'a kol darbesi",
+          "dab": "penaltı olmalıydı; N'Didi'nin sağ koluyla Balogh'un kafasına darbesi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1972733762921521361"
+          },
+          "source_dates": {
+            "dab": "2025-09-29"
+          }
+        }
+      ]
+    }
+  ]
+}

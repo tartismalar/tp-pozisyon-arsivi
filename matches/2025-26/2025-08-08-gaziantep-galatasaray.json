@@ -1,0 +1,129 @@
+{
+  "id": "2025-08-08-gaziantep-galatasaray",
+  "season": "2025-26",
+  "week": 1,
+  "date": "2025-08-08",
+  "kickoff_tr": "21:30",
+  "home": "Gaziantep FK",
+  "away": "Galatasaray",
+  "referee": "Ali Şansalan",
+  "var": "Sarper Barış Saka, Candaş Elbil",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Gaziantep FK – Galatasaray (8 Ağu) 0-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Lungoyi–Torreira mücadelesi",
+      "dab": "devam kararı doğru; faul çıkacaksa Galatasaray lehine çıkmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1953888899031502975"
+      },
+      "source_dates": {
+        "dab": "2025-08-08"
+      },
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": "Lungoyi, Torreira",
+      "hukum": "doğru",
+      "hukum_detay": "faul çıkacaksa Galatasaray lehine çıkmalıydı",
+      "url": "https://x.com/dabitnel/status/1953888899031502975",
+      "gonderi_tarihi": "2025-08-08 21:39",
+      "mac_tarihi": "2025-08-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Rodriguez'in Sallai'yi çekmesi; penaltı kararı",
+      "dab": "penaltı kararı doğru; Rodriguez Sallai'nin bir sonraki hamlesini engelleyecek şekilde formasını çekiyor, top oyunda",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1953889866183586037"
+      },
+      "source_dates": {
+        "dab": "2025-08-08"
+      },
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Rodriguez, Sallai",
+      "hukum": "doğru",
+      "hukum_detay": "Rodriguez Sallai'nin bir sonraki hamlesini engelleyecek şekilde formasını çekiyor, top oyunda",
+      "url": "https://x.com/dabitnel/status/1953889866183586037",
+      "gonderi_tarihi": "2025-08-08 21:43",
+      "mac_tarihi": "2025-08-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Barış Alper Yılmaz'ın yerde kaldığı pozisyon; penaltı kararı",
+      "dab": "penaltı doğru karar; defans oyuncusunun acemiliği",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1953901402054349142"
+      },
+      "source_dates": {
+        "dab": "2025-08-08"
+      },
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "doğru",
+      "hukum_detay": "defans oyuncusunun acemiliği",
+      "url": "https://x.com/dabitnel/status/1953901402054349142",
+      "gonderi_tarihi": "2025-08-08 22:29",
+      "mac_tarihi": "2025-08-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Kalecinin elle topa müdahalesi (bariz gol şansı); direkt serbest vuruş ve kırmızı kart",
+      "dab": "direkt serbest vuruş ve kırmızı kart doğru karar; Ali Şansalan pozisyonu görmesine rağmen yanlış yorumladı, VAR olmasaydı?",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1953911303854289373"
+      },
+      "source_dates": {
+        "dab": "2025-08-08"
+      },
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart / direkt serbest vuruş (kaleci elle)",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Ali Şansalan pozisyonu görmesine rağmen yanlış yorumladı, VAR olmasaydı?",
+      "url": "https://x.com/dabitnel/status/1953911303854289373",
+      "gonderi_tarihi": "2025-08-08 23:08",
+      "mac_tarihi": "2025-08-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "son dakika",
+      "desc": "Son dakikada Abena'nın Zaniolo'ya müdahalesi; penaltı beklentisi (maçın ertesi yorumu)",
+      "dab": "ihlal net görünüyor, penaltı olmalıydı (tekrar gelmediği için maç gecesi yorum yapamamıştı)",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1954203664987361513"
+      },
+      "source_dates": {
+        "dab": "2025-08-09"
+      },
+      "note": "'son dakika' ifadesi X postundan; dakika numarası verilmemiş",
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Galatasaray",
+      "dakika": "son dakika",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Abena, Zaniolo",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "ihlal net görünüyor (tekrar gelmediği için maç gecesi yorum yapamamıştı)",
+      "url": "https://x.com/dabitnel/status/1954203664987361513",
+      "gonderi_tarihi": "2025-08-09 18:30",
+      "mac_tarihi": "2025-08-08",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

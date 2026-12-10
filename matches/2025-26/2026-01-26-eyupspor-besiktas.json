@@ -1,0 +1,63 @@
+{
+  "id": "2026-01-26-eyupspor-besiktas",
+  "season": "2025-26",
+  "week": 19,
+  "date": "2026-01-26",
+  "kickoff_tr": "20:00",
+  "home": "Eyüpspor",
+  "away": "Beşiktaş",
+  "referee": "Yasin Kol",
+  "var": "Sarper Barış Saka, Suat Güz",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Eyüpspor – Beşiktaş (26 Oca) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Eyüpspor'un iptal edilen golü",
+      "dab": "yanlış; yanlış yorum yapılarak Eyüpspor'un golü iptal edildi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2015841117451735121"
+      },
+      "source_dates": {
+        "dab": "2026-01-26"
+      },
+      "ev_sahibi": "Eyüpspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "yanlış yorum yapılarak Eyüpspor'un golü iptal edildi",
+      "url": "https://x.com/dabitnel/status/2015841117451735121",
+      "gonderi_tarihi": "2026-01-26 20:35",
+      "mac_tarihi": "2026-01-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Eyüpspor'un iptal edilen golü",
+      "dab": "yanlış; vicdanları yaralanan gol iptali",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2015861591196029369"
+      },
+      "source_dates": {
+        "dab": "2026-01-26"
+      },
+      "note": "Video alıntısı; 329 ile aynı pozisyon",
+      "ev_sahibi": "Eyüpspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "vicdanları yaralanan gol iptali",
+      "url": "https://x.com/dabitnel/status/2015861591196029369",
+      "gonderi_tarihi": "2026-01-26 21:57",
+      "mac_tarihi": "2026-01-26",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

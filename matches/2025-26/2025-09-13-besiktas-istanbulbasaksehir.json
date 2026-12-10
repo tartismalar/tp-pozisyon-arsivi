@@ -1,0 +1,70 @@
+{
+  "id": "2025-09-13-besiktas-istanbulbasaksehir",
+  "season": "2025-26",
+  "week": 5,
+  "date": "2025-09-13",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "İstanbul Başakşehir",
+  "referee": "Alper Akarsu",
+  "var": "Onur Özütoprak, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – İstanbul Başakşehir (13 Eyl) 2-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Cengiz'in penaltı beklediği pozisyon",
+      "dab": "doğru; penaltı beklentisinde devam kararı doğru; Operi'nin duruşu ve eli doğal, top yakın mesafeden geliyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1966935320735441350"
+      },
+      "source_dates": {
+        "dab": "2025-09-13"
+      },
+      "note": "Takım adı yok; Cengiz (Beşiktaş) ve maç saatiyle eşleşti",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "İstanbul Başakşehir",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Cengiz, Operi",
+      "hukum": "doğru",
+      "hukum_detay": "penaltı beklentisinde devam kararı doğru; Operi'nin duruşu ve eli doğal, top yakın mesafeden geliyor",
+      "url": "https://x.com/dabitnel/status/1966935320735441350",
+      "gonderi_tarihi": "2025-09-13 21:41",
+      "mac_tarihi": "2025-09-13",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Kırmızı kart ve VAR müdahalesi",
+      "dab": "yanlış; VAR müdahalesi yanlış, hakemin yorumu da yanlış; ayakları kapalı, dönerken kazara rakibin yüzüne çarpıyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1966939367806824623"
+      },
+      "source_dates": {
+        "dab": "2025-09-13"
+      },
+      "note": "Oyuncu adı yok; maçta Başakşehir'den Ba (38') ve Beşiktaş'tan Kökçü (90') kırmızı gördü, hangisi olduğu postta belli değil — oyuncu boş bırakıldı · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "İstanbul Başakşehir",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "VAR müdahalesi yanlış, hakemin yorumu da yanlış; ayakları kapalı, dönerken kazara rakibin yüzüne çarpıyor",
+      "url": "https://x.com/dabitnel/status/1966939367806824623",
+      "gonderi_tarihi": "2025-09-13 21:57",
+      "mac_tarihi": "2025-09-13",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1966967392237469795",
+      "date": "2025-09-13",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2025-09-19-goztepe-besiktas",
+  "season": "2025-26",
+  "week": 6,
+  "date": "2025-09-19",
+  "kickoff_tr": "20:00",
+  "home": "Göztepe",
+  "away": "Beşiktaş",
+  "referee": "Mehmet Türkmen",
+  "var": "Erkan Engin, Deniz Caner Özaral",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Göztepe – Beşiktaş (19 Eyl) 3-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Heliton–Abraham mücadelesi",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1969094887149588822"
+      },
+      "source_dates": {
+        "dab": "2025-09-19"
+      },
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": "Heliton, Abraham",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1969094887149588822",
+      "gonderi_tarihi": "2025-09-19 20:42",
+      "mac_tarihi": "2025-09-19",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

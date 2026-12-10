@@ -1,0 +1,84 @@
+{
+  "id": "2025-09-17-fenerbahce-alanyaspor",
+  "season": "2025-26",
+  "week": 1,
+  "date": "2025-09-17",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Alanyaspor",
+  "referee": "Cihan Aydın",
+  "var": "Onur Özütoprak, Candaş Elbil",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Alanyaspor (17 Eyl) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "son dakika",
+      "desc": "Son dakikada Fenerbahçe'nin penaltı beklediği pozisyon",
+      "dab": "penaltı olmalıydı; devam kararı yanlış, VAR müdahale etmeliydi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1968391668639428976"
+      },
+      "source_dates": {
+        "dab": "2025-09-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Alanyaspor",
+      "dakika": "son dakika",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "devam kararı yanlış, VAR müdahale etmeliydi",
+      "url": "https://x.com/dabitnel/status/1968391668639428976",
+      "gonderi_tarihi": "2025-09-17 22:08",
+      "mac_tarihi": "2025-09-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin 2. golü",
+      "dab": "doğru; 2. gol öncesi ihlal yok, gol kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1968391862802133256"
+      },
+      "source_dates": {
+        "dab": "2025-09-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "2. gol öncesi ihlal yok, gol kararı doğru",
+      "url": "https://x.com/dabitnel/status/1968391862802133256",
+      "gonderi_tarihi": "2025-09-17 22:09",
+      "mac_tarihi": "2025-09-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin kazandığı penaltı",
+      "dab": "doğru; defans oyuncusunun kolları bariyer oluşturuyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1968392120969970037"
+      },
+      "source_dates": {
+        "dab": "2025-09-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "defans oyuncusunun kolları bariyer oluşturuyor",
+      "url": "https://x.com/dabitnel/status/1968392120969970037",
+      "gonderi_tarihi": "2025-09-17 22:10",
+      "mac_tarihi": "2025-09-17",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

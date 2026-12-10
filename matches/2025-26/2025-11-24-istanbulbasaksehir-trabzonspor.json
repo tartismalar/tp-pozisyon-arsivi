@@ -1,0 +1,41 @@
+{
+  "id": "2025-11-24-istanbulbasaksehir-trabzonspor",
+  "season": "2025-26",
+  "week": 13,
+  "date": "2025-11-24",
+  "kickoff_tr": "20:00",
+  "home": "İstanbul Başakşehir",
+  "away": "Trabzonspor",
+  "referee": "Halil Umut Meler",
+  "var": "Cihan Aydın, Serkan Çimen",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "İstanbul Başakşehir – Trabzonspor (24 Kas) 3-4",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Başakşehirli oyuncunun kırmızı kart gördüğü müdahale",
+      "dab": "doğru; iki gerekçeyle kırmızı: ciddi faullü oyun ve bariz gol şansını engelleme",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1993005321548345843"
+      },
+      "source_dates": {
+        "dab": "2025-11-24"
+      },
+      "note": "Oyuncu adı postta yok; alıntılanan postta 'Başakşehirli oyuncu' deniyor",
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "iki gerekçeyle kırmızı: ciddi faullü oyun ve bariz gol şansını engelleme",
+      "url": "https://x.com/dabitnel/status/1993005321548345843",
+      "gonderi_tarihi": "2025-11-24 20:14",
+      "mac_tarihi": "2025-11-24",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

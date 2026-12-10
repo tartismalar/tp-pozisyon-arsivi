@@ -1,0 +1,68 @@
+{
+  "matches": [
+    {
+      "title": "Trabzonspor – Galatasaray (4 Nis) 2-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Okan Buruk'un oyuna müdahalesi (ilk yarı)",
+          "dab": "doğru; oyunun tekrar başlamasını geciktirmek için müdahale etseydi kırmızı kart görürdü; Okan Buruk oyunun hızlanması için müdahale etti, kırmızı verilmemesi doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2040492690974921070"
+          },
+          "source_dates": {
+            "dab": "2026-04-04"
+          },
+          "note": "Hüküm postun gerekçesinden çıkarıldı (soru biçiminde yazılmış) · Orta güvenli maç eşleşmesi"
+        },
+        {
+          "minute": "—",
+          "desc": "Trabzonspor'un ofsayt nedeniyle iptal edilen golü",
+          "dab": "doğru; ofsayt nedeniyle gol iptali doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2040493001957310920"
+          },
+          "source_dates": {
+            "dab": "2026-04-04"
+          },
+          "note": "Video alıntısı"
+        },
+        {
+          "minute": "—",
+          "desc": "Barış Alper Yılmaz'ın pozisyonu",
+          "dab": "yanlış; kırmızı kart olmaz; VAR müdahalesi yanlış; hakemin monitörü izledikten sonra kararında kalması doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2040495699117092953"
+          },
+          "source_dates": {
+            "dab": "2026-04-04"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Barış Alper Yılmaz'ın pozisyonu",
+          "dab": "yanlış; kırmızı kart olmaz; VAR müdahalesi yanlış",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2040495780650176939"
+          },
+          "source_dates": {
+            "dab": "2026-04-04"
+          },
+          "note": "613 numaralı postun yazım düzeltmeli ikinci paylaşımı"
+        },
+        {
+          "minute": "—",
+          "desc": "Barış Alper Yılmaz'ın müdahalesi",
+          "dab": "yanlış; kırmızı kart olmaz",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2040500575167554008"
+          },
+          "source_dates": {
+            "dab": "2026-04-04"
+          },
+          "note": "Video alıntısı; 613 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

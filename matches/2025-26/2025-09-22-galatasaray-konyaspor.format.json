@@ -1,0 +1,31 @@
+{
+  "matches": [
+    {
+      "title": "Galatasaray – Konyaspor (22 Eyl) 3-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Torreira'nın rakibe müdahalesi",
+          "dab": "sarı kart olmalı, kırmızı olmaz; topuğu yerde, rakibin ayakkabısının üzerine basıyor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1970173442038341939"
+          },
+          "source_dates": {
+            "dab": "2025-09-22"
+          }
+        },
+        {
+          "minute": "84'",
+          "desc": "Sallai'nin rakibi sol eliyle itmesi",
+          "dab": "penaltı olmalıydı; sol eliyle itme yorum olmakla birlikte bence penaltı; tek el itme olduğu için VAR karışamaz",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1970203249845121311"
+          },
+          "source_dates": {
+            "dab": "2025-09-22"
+          }
+        }
+      ]
+    }
+  ]
+}

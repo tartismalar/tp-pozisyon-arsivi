@@ -1,0 +1,137 @@
+{
+  "id": "2026-02-08-caykurrizespor-galatasaray",
+  "season": "2025-26",
+  "week": 21,
+  "date": "2026-02-08",
+  "kickoff_tr": "17:00",
+  "home": "Çaykur Rizespor",
+  "away": "Galatasaray",
+  "referee": "Ozan Ergün",
+  "var": "Sarper Barış Saka, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Çaykur Rizespor – Galatasaray (8 Şub) 0-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Torreira'nın koluna temas eden top",
+      "dab": "doğru; kapalı dirseğe çarptıysa devam, açık/bariyer ele çarptıysa penaltı; bence kapalı dirseğe çarptı, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2020512255700287868"
+      },
+      "source_dates": {
+        "dab": "2026-02-08"
+      },
+      "note": "Yazım 'Torriera'; takım adı postta yok, oyuncu ve maç saatiyle eşleşti",
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Torreira",
+      "hukum": "doğru",
+      "hukum_detay": "kapalı dirseğe çarptıysa devam, açık/bariyer ele çarptıysa penaltı; bence kapalı dirseğe çarptı, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2020512255700287868",
+      "gonderi_tarihi": "2026-02-08 17:57",
+      "mac_tarihi": "2026-02-08",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Torreira'nın pozisyonu",
+      "dab": "doğru; penaltı yok, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2020520564121563333"
+      },
+      "source_dates": {
+        "dab": "2026-02-08"
+      },
+      "note": "Video alıntısı; 363 ile aynı pozisyon",
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "penaltı yok, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2020520564121563333",
+      "gonderi_tarihi": "2026-02-08 18:30",
+      "mac_tarihi": "2026-02-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın 1. golü",
+      "dab": "gol iptal edilmeliydi; Galatasaray'ın ilk golünde Osimhen ofsayt pozisyonunda, hem rakiple top için mücadele ediyor hem kaleciye etkisi var",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2020523738064638228"
+      },
+      "source_dates": {
+        "dab": "2026-02-08"
+      },
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": "Osimhen",
+      "hukum": "gol iptal edilmeliydi",
+      "hukum_detay": "Galatasaray'ın ilk golünde Osimhen ofsayt pozisyonunda, hem rakiple top için mücadele ediyor hem kaleciye etkisi var",
+      "url": "https://x.com/dabitnel/status/2020523738064638228",
+      "gonderi_tarihi": "2026-02-08 18:42",
+      "mac_tarihi": "2026-02-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Osimhen'in kaleciye müdahalesi",
+      "dab": "doğru; Osimhen'in kaleciye müdahalesinde sarı kart doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2020525182356513019"
+      },
+      "source_dates": {
+        "dab": "2026-02-08"
+      },
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Osimhen",
+      "hukum": "doğru",
+      "hukum_detay": "Osimhen'in kaleciye müdahalesinde sarı kart doğru",
+      "url": "https://x.com/dabitnel/status/2020525182356513019",
+      "gonderi_tarihi": "2026-02-08 18:48",
+      "mac_tarihi": "2026-02-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın 1. golü",
+      "dab": "gol iptal edilmeliydi; etki var, hem defans oyuncusuna hem kaleciye",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2020528920844439805"
+      },
+      "source_dates": {
+        "dab": "2026-02-08"
+      },
+      "note": "Video alıntısı; 366 ile aynı pozisyon",
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "gol iptal edilmeliydi",
+      "hukum_detay": "etki var, hem defans oyuncusuna hem kaleciye",
+      "url": "https://x.com/dabitnel/status/2020528920844439805",
+      "gonderi_tarihi": "2026-02-08 19:03",
+      "mac_tarihi": "2026-02-08",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2020528648281886818",
+      "date": "2026-02-08",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

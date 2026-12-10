@@ -1,0 +1,91 @@
+{
+  "id": "2026-03-19-besiktas-kasimpasa",
+  "season": "2025-26",
+  "week": 27,
+  "date": "2026-03-19",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Kasımpaşa",
+  "referee": "Batuhan Kolak",
+  "var": "Abdullah Buğra Taşkınsoy, Murat Altan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Kasımpaşa (19 Mar) 2-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Agbadou–Ben Ouanes mücadelesi",
+      "dab": "doğru; kaçınılmaz temas; faul bile yok; sarı ya da kırmızı kart pozisyonu değil",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2034689420142535123"
+      },
+      "source_dates": {
+        "dab": "2026-03-19"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart / kırmızı kart",
+      "oyuncu": "Agbadou, Ben Ouanes",
+      "hukum": "doğru",
+      "hukum_detay": "kaçınılmaz temas; faul bile yok; sarı ya da kırmızı kart pozisyonu değil",
+      "url": "https://x.com/dabitnel/status/2034689420142535123",
+      "gonderi_tarihi": "2026-03-19 20:52",
+      "mac_tarihi": "2026-03-19",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Kasımpaşa lehine verilen penaltı",
+      "dab": "doğru; tartışmasız net penaltı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2034703132672860178"
+      },
+      "source_dates": {
+        "dab": "2026-03-19"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "tartışmasız net penaltı",
+      "url": "https://x.com/dabitnel/status/2034703132672860178",
+      "gonderi_tarihi": "2026-03-19 21:46",
+      "mac_tarihi": "2026-03-19",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Agbadou'nun pozisyonu",
+      "dab": "doğru; ihlal yok; sarı ya da kırmızı kart olmaz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2034707059359257033"
+      },
+      "source_dates": {
+        "dab": "2026-03-19"
+      },
+      "note": "Video alıntısı; 585 ile aynı pozisyon",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart / kırmızı kart",
+      "oyuncu": "Agbadou",
+      "hukum": "doğru",
+      "hukum_detay": "ihlal yok; sarı ya da kırmızı kart olmaz",
+      "url": "https://x.com/dabitnel/status/2034707059359257033",
+      "gonderi_tarihi": "2026-03-19 22:02",
+      "mac_tarihi": "2026-03-19",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2034706843721723926",
+      "date": "2026-03-19",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2025-12-08-besiktas-gaziantep",
+  "season": "2025-26",
+  "week": 15,
+  "date": "2025-12-08",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Gaziantep FK",
+  "referee": "Kadir Sağlam",
+  "var": "Halil Umut Meler, Mehmet Salih Mazlum",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Gaziantep FK (8 Ara) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "45+",
+      "desc": "Abena'nın Jota Silva'ya müdahalesi",
+      "dab": "penaltı olmalıydı; ilk yarının son dakikası",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1998088272967581879"
+      },
+      "source_dates": {
+        "dab": "2025-12-08"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Gaziantep FK",
+      "dakika": "45+",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Abena, Jota Silva",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "ilk yarının son dakikası",
+      "url": "https://x.com/dabitnel/status/1998088272967581879",
+      "gonderi_tarihi": "2025-12-08 20:52",
+      "mac_tarihi": "2025-12-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Ersin–Tayyib Talha pozisyonu",
+      "dab": "penaltı olmalıydı; hücum faulü kararı yanlış; Ersin Tayyib Talha'ya faul yaptı, Kadir Sağlam hücum faulü çalarak kendini kurtarmaya çalıştı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1998097179022635390"
+      },
+      "source_dates": {
+        "dab": "2025-12-08"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Gaziantep FK",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / faul",
+      "oyuncu": "Ersin, Tayyib Talha",
+      "hukum": "penaltı olmalıydı; hücum faulü kararı yanlış",
+      "hukum_detay": "Ersin Tayyib Talha'ya faul yaptı, Kadir Sağlam hücum faulü çalarak kendini kurtarmaya çalıştı",
+      "url": "https://x.com/dabitnel/status/1998097179022635390",
+      "gonderi_tarihi": "2025-12-08 21:27",
+      "mac_tarihi": "2025-12-08",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1998114500252229643",
+      "date": "2025-12-08",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1998117924305859001",
+      "date": "2025-12-08",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

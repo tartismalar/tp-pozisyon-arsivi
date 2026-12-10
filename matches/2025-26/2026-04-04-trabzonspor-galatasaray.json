@@ -1,0 +1,138 @@
+{
+  "id": "2026-04-04-trabzonspor-galatasaray",
+  "season": "2025-26",
+  "week": 28,
+  "date": "2026-04-04",
+  "kickoff_tr": "20:00",
+  "home": "Trabzonspor",
+  "away": "Galatasaray",
+  "referee": "Cihan Aydın",
+  "var": "Erkan Engin, Anıl Usta, Gürcan Hasova",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Trabzonspor – Galatasaray (4 Nis) 2-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Okan Buruk'un oyuna müdahalesi (ilk yarı)",
+      "dab": "doğru; oyunun tekrar başlamasını geciktirmek için müdahale etseydi kırmızı kart görürdü; Okan Buruk oyunun hızlanması için müdahale etti, kırmızı verilmemesi doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040492690974921070"
+      },
+      "source_dates": {
+        "dab": "2026-04-04"
+      },
+      "note": "Hüküm postun gerekçesinden çıkarıldı (soru biçiminde yazılmış) · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart (teknik direktör)",
+      "oyuncu": "Okan Buruk",
+      "hukum": "doğru",
+      "hukum_detay": "oyunun tekrar başlamasını geciktirmek için müdahale etseydi kırmızı kart görürdü; Okan Buruk oyunun hızlanması için müdahale etti, kırmızı verilmemesi doğru",
+      "url": "https://x.com/dabitnel/status/2040492690974921070",
+      "gonderi_tarihi": "2026-04-04 21:12",
+      "mac_tarihi": "2026-04-04",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Trabzonspor'un ofsayt nedeniyle iptal edilen golü",
+      "dab": "doğru; ofsayt nedeniyle gol iptali doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040493001957310920"
+      },
+      "source_dates": {
+        "dab": "2026-04-04"
+      },
+      "note": "Video alıntısı",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "ofsayt nedeniyle gol iptali doğru",
+      "url": "https://x.com/dabitnel/status/2040493001957310920",
+      "gonderi_tarihi": "2026-04-04 21:13",
+      "mac_tarihi": "2026-04-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Barış Alper Yılmaz'ın pozisyonu",
+      "dab": "yanlış; kırmızı kart olmaz; VAR müdahalesi yanlış; hakemin monitörü izledikten sonra kararında kalması doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040495699117092953"
+      },
+      "source_dates": {
+        "dab": "2026-04-04"
+      },
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart / VAR müdahalesi",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "yanlış",
+      "hukum_detay": "kırmızı kart olmaz; VAR müdahalesi yanlış; hakemin monitörü izledikten sonra kararında kalması doğru",
+      "url": "https://x.com/dabitnel/status/2040495699117092953",
+      "gonderi_tarihi": "2026-04-04 21:24",
+      "mac_tarihi": "2026-04-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Barış Alper Yılmaz'ın pozisyonu",
+      "dab": "yanlış; kırmızı kart olmaz; VAR müdahalesi yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040495780650176939"
+      },
+      "source_dates": {
+        "dab": "2026-04-04"
+      },
+      "note": "613 numaralı postun yazım düzeltmeli ikinci paylaşımı",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart / VAR müdahalesi",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "yanlış",
+      "hukum_detay": "kırmızı kart olmaz; VAR müdahalesi yanlış",
+      "url": "https://x.com/dabitnel/status/2040495780650176939",
+      "gonderi_tarihi": "2026-04-04 21:24",
+      "mac_tarihi": "2026-04-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Barış Alper Yılmaz'ın müdahalesi",
+      "dab": "yanlış; kırmızı kart olmaz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040500575167554008"
+      },
+      "source_dates": {
+        "dab": "2026-04-04"
+      },
+      "note": "Video alıntısı; 613 ile aynı pozisyon",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "yanlış",
+      "hukum_detay": "kırmızı kart olmaz",
+      "url": "https://x.com/dabitnel/status/2040500575167554008",
+      "gonderi_tarihi": "2026-04-04 21:43",
+      "mac_tarihi": "2026-04-04",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2040500504501915824",
+      "date": "2026-04-04",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

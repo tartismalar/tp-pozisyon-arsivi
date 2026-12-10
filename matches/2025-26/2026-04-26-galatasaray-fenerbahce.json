@@ -1,0 +1,263 @@
+{
+  "id": "2026-04-26-galatasaray-fenerbahce",
+  "season": "2025-26",
+  "week": 31,
+  "date": "2026-04-26",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Fenerbahçe",
+  "referee": "Yasin Kol",
+  "var": "Ömer Faruk Turtay, İbrahim Çağlar Uyarcan, Abdullah Buğra Taşkınsoy",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Fenerbahçe (26 Nis) 3-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "GS–FB'de verilen penaltı ve sarı kart kararı",
+      "dab": "doğru; topa müdahale etmek isterken rakibe zamanlama hatasıyla müdahale; kırmızı kart olmaz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048451135506194534"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "note": "Postta oyuncu adı yok; pozisyon hüküm metnine göre (penaltı ve sarı kart)",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / sarı kart",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "topa müdahale etmek isterken rakibe zamanlama hatasıyla müdahale; kırmızı kart olmaz",
+      "url": "https://x.com/dabitnel/status/2048451135506194534",
+      "gonderi_tarihi": "2026-04-26 20:16",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Nene'nin Sané'ye müdahalesi",
+      "dab": "penaltı olmalıydı; diz teması rakibi bozuyor; verilmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048453486224798043"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nene, Sané",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "diz teması rakibi bozuyor; verilmedi",
+      "url": "https://x.com/dabitnel/status/2048453486224798043",
+      "gonderi_tarihi": "2026-04-26 20:25",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Nene'nin Sané'ye müdahalesi",
+      "dab": "penaltı olmalıydı; verilmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048457552967389672"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "note": "Video alıntısı; 718 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nene, Sané",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "verilmedi",
+      "url": "https://x.com/dabitnel/status/2048457552967389672",
+      "gonderi_tarihi": "2026-04-26 20:41",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Osimhen'in penaltı beklediği pozisyon",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048459782089027705"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Osimhen",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2048459782089027705",
+      "gonderi_tarihi": "2026-04-26 20:50",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Yunus'un kafa mesafesinde ayakla müdahalesi",
+      "dab": "2. sarıdan kırmızı kart olmalıydı; sarı kartı olan Yunus'un kafa mesafesindeki topa ayakla vurmaya çalışması risk; kafaya temas sarı kart gerektirir",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048464308900606257"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Yunus",
+      "hukum": "2. sarıdan kırmızı kart olmalıydı",
+      "hukum_detay": "sarı kartı olan Yunus'un kafa mesafesindeki topa ayakla vurmaya çalışması risk; kafaya temas sarı kart gerektirir",
+      "url": "https://x.com/dabitnel/status/2048464308900606257",
+      "gonderi_tarihi": "2026-04-26 21:08",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Jaden'in Yunus'a müdahalesi",
+      "dab": "doğru; Jaden'in Yunus'un sağ ayağına müdahalesi var, adım frekansı bozuluyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048469609787900362"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Jaden, Yunus",
+      "hukum": "doğru",
+      "hukum_detay": "Jaden'in Yunus'un sağ ayağına müdahalesi var, adım frekansı bozuluyor",
+      "url": "https://x.com/dabitnel/status/2048469609787900362",
+      "gonderi_tarihi": "2026-04-26 21:29",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Yunus Akgün'ün pozisyonu",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048471587028910526"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "note": "Video alıntısı; 722 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Yunus",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2048471587028910526",
+      "gonderi_tarihi": "2026-04-26 21:37",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Yunus Akgün'ün pozisyonundaki penaltı",
+      "dab": "doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048474088419569806"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "note": "Video alıntısı; 724 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Yunus",
+      "hukum": "doğru",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2048474088419569806",
+      "gonderi_tarihi": "2026-04-26 21:47",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Yunus Akgün'ün ilk sarı kartı",
+      "dab": "yanlış; ilk sarı kart yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048476526656577954"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Yunus",
+      "hukum": "yanlış",
+      "hukum_detay": "ilk sarı kart yanlış",
+      "url": "https://x.com/dabitnel/status/2048476526656577954",
+      "gonderi_tarihi": "2026-04-26 21:57",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Sané'ye yapılan müdahale (Nene)",
+      "dab": "penaltı olmalıydı; Sané'ye yapılan müdahale Yunus'a yapılandan çok daha net penaltı; bence ikisi de penaltı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048477606392012852"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Sané, Yunus",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Sané'ye yapılan müdahale Yunus'a yapılandan çok daha net penaltı; bence ikisi de penaltı",
+      "url": "https://x.com/dabitnel/status/2048477606392012852",
+      "gonderi_tarihi": "2026-04-26 22:01",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2048449180696277067",
+      "date": "2026-04-26",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2048457322393989619",
+      "date": "2026-04-26",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2048471452270137355",
+      "date": "2026-04-26",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2048473851600740524",
+      "date": "2026-04-26",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

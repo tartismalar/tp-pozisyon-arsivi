@@ -1,0 +1,141 @@
+{
+  "id": "2025-12-01-fenerbahce-galatasaray",
+  "season": "2025-26",
+  "week": 14,
+  "date": "2025-12-01",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Galatasaray",
+  "referee": "Yasin Kol",
+  "var": "Ali Şansalan, Hakan Yemişken, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Galatasaray (1 Ara) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin iptal edilen golü",
+      "dab": "doğru; Alvarez'in kolu Davinson'un yüzüne geliyor, faul; ayrıca top Skriniar'ın doğal olmayan koluna temas ediyor, faul verilmeseydi bile el nedeniyle gol iptal olurdu",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1995551519085559808"
+      },
+      "source_dates": {
+        "dab": "2025-12-01"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali",
+      "oyuncu": "Alvarez, Davinson, Skriniar",
+      "hukum": "doğru",
+      "hukum_detay": "Alvarez'in kolu Davinson'un yüzüne geliyor, faul; ayrıca top Skriniar'ın doğal olmayan koluna temas ediyor, faul verilmeseydi bile el nedeniyle gol iptal olurdu",
+      "url": "https://x.com/dabitnel/status/1995551519085559808",
+      "gonderi_tarihi": "2025-12-01 20:52",
+      "mac_tarihi": "2025-12-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "45+",
+      "desc": "Barış Alper'in yerde kaldığı pozisyon",
+      "dab": "doğru; Barış Alper'in ayağı kendi kendine takılıyor, Ederson'un penaltı gerektiren ihlali yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1995553607584772586"
+      },
+      "source_dates": {
+        "dab": "2025-12-01"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Galatasaray",
+      "dakika": "45+",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Barış Alper, Ederson",
+      "hukum": "doğru",
+      "hukum_detay": "Barış Alper'in ayağı kendi kendine takılıyor, Ederson'un penaltı gerektiren ihlali yok",
+      "url": "https://x.com/dabitnel/status/1995553607584772586",
+      "gonderi_tarihi": "2025-12-01 21:00",
+      "mac_tarihi": "2025-12-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe–Galatasaray gol iptali",
+      "dab": "doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1995556873420824785"
+      },
+      "source_dates": {
+        "dab": "2025-12-01"
+      },
+      "note": "Video alıntısı",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/1995556873420824785",
+      "gonderi_tarihi": "2025-12-01 21:13",
+      "mac_tarihi": "2025-12-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe–Galatasaray penaltı beklentisi",
+      "dab": "doğru; penaltı yok, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1995558385216004407"
+      },
+      "source_dates": {
+        "dab": "2025-12-01"
+      },
+      "note": "Video alıntısı; 187 ile aynı pozisyon olabilir",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "penaltı yok, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1995558385216004407",
+      "gonderi_tarihi": "2025-12-01 21:19",
+      "mac_tarihi": "2025-12-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Skriniar'ın hareketi",
+      "dab": "faul olmalıydı; Skriniar'ın hareketi borderline; Yasin faul bile vermedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1995562908445802965"
+      },
+      "source_dates": {
+        "dab": "2025-12-01"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": "Skriniar",
+      "hukum": "faul olmalıydı",
+      "hukum_detay": "Skriniar'ın hareketi borderline; Yasin faul bile vermedi",
+      "url": "https://x.com/dabitnel/status/1995562908445802965",
+      "gonderi_tarihi": "2025-12-01 21:37",
+      "mac_tarihi": "2025-12-01",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1995558544796774701",
+      "date": "2025-12-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1995569115323662378",
+      "date": "2025-12-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "matches": [
+    {
+      "title": "Fenerbahçe – Alanyaspor (17 Eyl) 2-2",
+      "items": [
+        {
+          "minute": "son dakika",
+          "desc": "Son dakikada Fenerbahçe'nin penaltı beklediği pozisyon",
+          "dab": "penaltı olmalıydı; devam kararı yanlış, VAR müdahale etmeliydi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1968391668639428976"
+          },
+          "source_dates": {
+            "dab": "2025-09-17"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Fenerbahçe'nin 2. golü",
+          "dab": "doğru; 2. gol öncesi ihlal yok, gol kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1968391862802133256"
+          },
+          "source_dates": {
+            "dab": "2025-09-17"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Fenerbahçe'nin kazandığı penaltı",
+          "dab": "doğru; defans oyuncusunun kolları bariyer oluşturuyor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1968392120969970037"
+          },
+          "source_dates": {
+            "dab": "2025-09-17"
+          }
+        }
+      ]
+    }
+  ]
+}

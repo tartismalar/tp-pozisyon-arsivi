@@ -1,0 +1,85 @@
+{
+  "id": "2026-04-08-goztepe-galatasaray",
+  "season": "2025-26",
+  "week": 27,
+  "date": "2026-04-08",
+  "kickoff_tr": "20:00",
+  "home": "Göztepe",
+  "away": "Galatasaray",
+  "referee": "Alper Akarsu",
+  "var": "Sarper Barış Saka, Murat Altan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Göztepe – Galatasaray (8 Nis) 1-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "10'",
+      "desc": "Asprilla'nın yerde kaldığı pozisyon",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2041931718697849102"
+      },
+      "source_dates": {
+        "dab": "2026-04-08"
+      },
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Galatasaray",
+      "dakika": "10",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Asprilla",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2041931718697849102",
+      "gonderi_tarihi": "2026-04-08 20:30",
+      "mac_tarihi": "2026-04-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Taha'nın Sané'yi tutması",
+      "dab": "sarı kart olmalıydı; Taha'nın Sané'yi tutması net sarı kart",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2041942211336560719"
+      },
+      "source_dates": {
+        "dab": "2026-04-08"
+      },
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Taha, Sané",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "Taha'nın Sané'yi tutması net sarı kart",
+      "url": "https://x.com/dabitnel/status/2041942211336560719",
+      "gonderi_tarihi": "2026-04-08 21:12",
+      "mac_tarihi": "2026-04-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "10'",
+      "desc": "Asprilla'nın pozisyonu",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2042089677390242036"
+      },
+      "source_dates": {
+        "dab": "2026-04-09"
+      },
+      "note": "Video alıntısı; 643 ile aynı pozisyon",
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Galatasaray",
+      "dakika": "10",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Asprilla",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2042089677390242036",
+      "gonderi_tarihi": "2026-04-09 06:58",
+      "mac_tarihi": "2026-04-08",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

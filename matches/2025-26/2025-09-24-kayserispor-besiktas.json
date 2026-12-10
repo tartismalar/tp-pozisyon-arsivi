@@ -1,0 +1,46 @@
+{
+  "id": "2025-09-24-kayserispor-besiktas",
+  "season": "2025-26",
+  "week": 1,
+  "date": "2025-09-24",
+  "kickoff_tr": "20:00",
+  "home": "Kayserispor",
+  "away": "Beşiktaş",
+  "referee": "Adnan Deniz Kayatepe",
+  "var": "Erkan Özdamar, Bahtiyar Birinci, Ferhan Kestanlıoğlu",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kayserispor – Beşiktaş (24 Eyl) 0-4",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "23'",
+      "desc": "Kayserispor'un penaltı beklediği pozisyon",
+      "dab": "doğru; Kayserispor penaltı beklentisi; Ndidi topa vuruyor, top rakibe temas ediyor; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1970903309151240631"
+      },
+      "source_dates": {
+        "dab": "2025-09-24"
+      },
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Beşiktaş",
+      "dakika": "23",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Ndidi",
+      "hukum": "doğru",
+      "hukum_detay": "Kayserispor penaltı beklentisi; Ndidi topa vuruyor, top rakibe temas ediyor; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1970903309151240631",
+      "gonderi_tarihi": "2025-09-24 20:29",
+      "mac_tarihi": "2025-09-24",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1970930212356669716",
+      "date": "2025-09-24",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

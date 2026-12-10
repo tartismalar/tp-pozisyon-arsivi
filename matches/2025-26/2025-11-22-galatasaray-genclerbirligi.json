@@ -1,0 +1,84 @@
+{
+  "id": "2025-11-22-galatasaray-genclerbirligi",
+  "season": "2025-26",
+  "week": 13,
+  "date": "2025-11-22",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Gençlerbirliği",
+  "referee": "Ozan Ergün",
+  "var": "Bülent Birincioğlu, Anıl Usta",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Gençlerbirliği (22 Kas) 3-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Barış Alper Yılmaz'ın yerde kaldığı pozisyon",
+      "dab": "penaltı olmalıydı; Barış Alper Yılmaz'ın yerde kaldığı pozisyon",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1992296209030262919"
+      },
+      "source_dates": {
+        "dab": "2025-11-22"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Gençlerbirliği",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Barış Alper Yılmaz'ın yerde kaldığı pozisyon",
+      "url": "https://x.com/dabitnel/status/1992296209030262919",
+      "gonderi_tarihi": "2025-11-22 21:16",
+      "mac_tarihi": "2025-11-22",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Thalisson'un 2. sarıdan kırmızı kartı",
+      "dab": "doğru; arkadan kayarak müdahale; ya topa temas edeceksin ya rakibe etmeyeceksin",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1992299189204607034"
+      },
+      "source_dates": {
+        "dab": "2025-11-22"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Gençlerbirliği",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Thalisson",
+      "hukum": "doğru",
+      "hukum_detay": "arkadan kayarak müdahale; ya topa temas edeceksin ya rakibe etmeyeceksin",
+      "url": "https://x.com/dabitnel/status/1992299189204607034",
+      "gonderi_tarihi": "2025-11-22 21:28",
+      "mac_tarihi": "2025-11-22",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Sallai'nin gördüğü kırmızı kart",
+      "dab": "doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1992308345907335657"
+      },
+      "source_dates": {
+        "dab": "2025-11-22"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Gençlerbirliği",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Sallai",
+      "hukum": "doğru",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/1992308345907335657",
+      "gonderi_tarihi": "2025-11-22 22:04",
+      "mac_tarihi": "2025-11-22",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

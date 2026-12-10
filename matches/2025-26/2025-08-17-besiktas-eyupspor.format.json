@@ -1,0 +1,31 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Eyüpspor (17 Ağu) 2-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Joao Mario'nun yerde kaldığı pozisyon (yarı otomatik ofsayt teknolojisi ofsayt dedi)",
+          "dab": "penaltı; çıplak gözle ofsayt yok ama teknoloji ofsayt dedi — yarı otomatik sistemse güvenmek zorundayız, manuel sistemse sıkıntı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1957153241441165601"
+          },
+          "source_dates": {
+            "dab": "2025-08-17"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Beşiktaş lehine verilen penaltı",
+          "dab": "penaltı kararı bence yanlış; temas rakibi bozan/engelleyen bir müdahale değil, futbolun doğasındaki hafif temas",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1957155092043624453"
+          },
+          "source_dates": {
+            "dab": "2025-08-17"
+          }
+        }
+      ]
+    }
+  ]
+}

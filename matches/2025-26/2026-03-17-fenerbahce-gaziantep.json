@@ -1,0 +1,74 @@
+{
+  "id": "2026-03-17-fenerbahce-gaziantep",
+  "season": "2025-26",
+  "week": 27,
+  "date": "2026-03-17",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Gaziantep FK",
+  "referee": "Kadir Sağlam",
+  "var": "Erkan Engin, Murat Altan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Gaziantep FK (17 Mar) 4-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Gaziantep FK lehine verilen penaltı",
+      "dab": "doğru; VAR müdahalesi ve penaltı kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2033970321712107712"
+      },
+      "source_dates": {
+        "dab": "2026-03-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Gaziantep FK",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "VAR müdahalesi ve penaltı kararı doğru",
+      "url": "https://x.com/dabitnel/status/2033970321712107712",
+      "gonderi_tarihi": "2026-03-17 21:14",
+      "mac_tarihi": "2026-03-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Asensio'nun pozisyonu (Gaziantep lehine penaltı)",
+      "dab": "doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2033980623912657342"
+      },
+      "source_dates": {
+        "dab": "2026-03-17"
+      },
+      "note": "Video alıntısı; 574 ile aynı pozisyon",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Gaziantep FK",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / VAR müdahalesi",
+      "oyuncu": "Asensio",
+      "hukum": "doğru",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2033980623912657342",
+      "gonderi_tarihi": "2026-03-17 21:55",
+      "mac_tarihi": "2026-03-17",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2033980515213005019",
+      "date": "2026-03-17",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2033984389915283784",
+      "date": "2026-03-17",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

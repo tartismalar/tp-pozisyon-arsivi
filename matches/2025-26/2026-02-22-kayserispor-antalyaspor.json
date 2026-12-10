@@ -1,0 +1,40 @@
+{
+  "id": "2026-02-22-kayserispor-antalyaspor",
+  "season": "2025-26",
+  "week": 23,
+  "date": "2026-02-22",
+  "kickoff_tr": "13:30",
+  "home": "Kayserispor",
+  "away": "Antalyaspor",
+  "referee": "Halil Umut Meler",
+  "var": "Onur Özütoprak, Abdullah Bora Özkara",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kayserispor – Antalyaspor (22 Şub) 1-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "66'",
+      "desc": "Kayserispor lehine verilen penaltı",
+      "dab": "doğru; %100 doğru; defans oyuncusunun ilk müdahalesi hücum oyuncusuna ve kontrolsüz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025541172001636580"
+      },
+      "source_dates": {
+        "dab": "2026-02-22"
+      },
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Antalyaspor",
+      "dakika": "66",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "%100 doğru; defans oyuncusunun ilk müdahalesi hücum oyuncusuna ve kontrolsüz",
+      "url": "https://x.com/dabitnel/status/2025541172001636580",
+      "gonderi_tarihi": "2026-02-22 15:00",
+      "mac_tarihi": "2026-02-22",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

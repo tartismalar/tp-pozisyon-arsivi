@@ -1,0 +1,143 @@
+{
+  "id": "2026-02-14-trabzonspor-fenerbahce",
+  "season": "2025-26",
+  "week": 22,
+  "date": "2026-02-14",
+  "kickoff_tr": "20:00",
+  "home": "Trabzonspor",
+  "away": "Fenerbahçe",
+  "referee": "Halil Umut Meler",
+  "var": "Ömer Faruk Turtay, Ceyhun Sesigüzel, Adnan Deniz Kayatepe",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Trabzonspor – Fenerbahçe (14 Şub) 2-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin golü",
+      "dab": "doğru; Fenerbahçe'nin golü öncesi ihlal yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022722595406098525"
+      },
+      "source_dates": {
+        "dab": "2026-02-14"
+      },
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Fenerbahçe'nin golü öncesi ihlal yok",
+      "url": "https://x.com/dabitnel/status/2022722595406098525",
+      "gonderi_tarihi": "2026-02-14 20:20",
+      "mac_tarihi": "2026-02-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Trabzonspor'un 2. golü",
+      "dab": "doğru; Trabzonspor'un 2. golü öncesi ihlal yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022729563521061198"
+      },
+      "source_dates": {
+        "dab": "2026-02-14"
+      },
+      "note": "Aynı kullanıcı 18 dk sonra (405) sonradan gelen görüntüye göre Kerem'e faul olduğunu yazdı",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Trabzonspor'un 2. golü öncesi ihlal yok",
+      "url": "https://x.com/dabitnel/status/2022729563521061198",
+      "gonderi_tarihi": "2026-02-14 20:48",
+      "mac_tarihi": "2026-02-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin ilk golü",
+      "dab": "doğru; Fenerbahçe'nin ilk golü öncesi ihlal yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022730876082356310"
+      },
+      "source_dates": {
+        "dab": "2026-02-14"
+      },
+      "note": "Video alıntısı",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Fenerbahçe'nin ilk golü öncesi ihlal yok",
+      "url": "https://x.com/dabitnel/status/2022730876082356310",
+      "gonderi_tarihi": "2026-02-14 20:53",
+      "mac_tarihi": "2026-02-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Trabzonspor'un 2. golü öncesi Kerem'e faul",
+      "dab": "faul vardı; sonradan gelen görüntüde Kerem'in sağ ayağına darbe var",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022734221559681272"
+      },
+      "source_dates": {
+        "dab": "2026-02-14"
+      },
+      "note": "403 numaralı postun düzeltmesi",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "gol / faul",
+      "oyuncu": "Kerem",
+      "hukum": "faul vardı",
+      "hukum_detay": "sonradan gelen görüntüde Kerem'in sağ ayağına darbe var",
+      "url": "https://x.com/dabitnel/status/2022734221559681272",
+      "gonderi_tarihi": "2026-02-14 21:06",
+      "mac_tarihi": "2026-02-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Trabzonspor'un 2. golü öncesi Kerem'e faul",
+      "dab": "faul vardı; sonradan gelen görüntüye göre Kerem'e faul var; hakem yorumu, VAR karışamaz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022743269810000226"
+      },
+      "source_dates": {
+        "dab": "2026-02-14"
+      },
+      "note": "Video alıntısı",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "gol / faul",
+      "oyuncu": "Kerem",
+      "hukum": "faul vardı",
+      "hukum_detay": "sonradan gelen görüntüye göre Kerem'e faul var; hakem yorumu, VAR karışamaz",
+      "url": "https://x.com/dabitnel/status/2022743269810000226",
+      "gonderi_tarihi": "2026-02-14 21:42",
+      "mac_tarihi": "2026-02-14",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2022743025328456158",
+      "date": "2026-02-14",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2022743065476186540",
+      "date": "2026-02-14",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

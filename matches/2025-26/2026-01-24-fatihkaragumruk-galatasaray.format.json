@@ -1,0 +1,32 @@
+{
+  "matches": [
+    {
+      "title": "Fatih Karagümrük – Galatasaray (24 Oca) 1-3",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Barış Alper Yılmaz–Çağtay mücadelesi",
+          "dab": "doğru; acımasızlık/gaddarlık yok; sarı kart doğru, kırmızı beklentileri yersiz",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2015141419791364264"
+          },
+          "source_dates": {
+            "dab": "2026-01-24"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Barış Alper Yılmaz'ın sarı kartı",
+          "dab": "doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2015147318069121462"
+          },
+          "source_dates": {
+            "dab": "2026-01-24"
+          },
+          "note": "Video alıntısı; 321 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

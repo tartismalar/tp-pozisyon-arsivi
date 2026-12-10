@@ -1,0 +1,68 @@
+{
+  "matches": [
+    {
+      "title": "Trabzonspor – Fenerbahçe (14 Şub) 2-3",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Fenerbahçe'nin golü",
+          "dab": "doğru; Fenerbahçe'nin golü öncesi ihlal yok",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022722595406098525"
+          },
+          "source_dates": {
+            "dab": "2026-02-14"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Trabzonspor'un 2. golü",
+          "dab": "doğru; Trabzonspor'un 2. golü öncesi ihlal yok",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022729563521061198"
+          },
+          "source_dates": {
+            "dab": "2026-02-14"
+          },
+          "note": "Aynı kullanıcı 18 dk sonra (405) sonradan gelen görüntüye göre Kerem'e faul olduğunu yazdı"
+        },
+        {
+          "minute": "—",
+          "desc": "Fenerbahçe'nin ilk golü",
+          "dab": "doğru; Fenerbahçe'nin ilk golü öncesi ihlal yok",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022730876082356310"
+          },
+          "source_dates": {
+            "dab": "2026-02-14"
+          },
+          "note": "Video alıntısı"
+        },
+        {
+          "minute": "—",
+          "desc": "Trabzonspor'un 2. golü öncesi Kerem'e faul",
+          "dab": "faul vardı; sonradan gelen görüntüde Kerem'in sağ ayağına darbe var",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022734221559681272"
+          },
+          "source_dates": {
+            "dab": "2026-02-14"
+          },
+          "note": "403 numaralı postun düzeltmesi"
+        },
+        {
+          "minute": "—",
+          "desc": "Trabzonspor'un 2. golü öncesi Kerem'e faul",
+          "dab": "faul vardı; sonradan gelen görüntüye göre Kerem'e faul var; hakem yorumu, VAR karışamaz",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022743269810000226"
+          },
+          "source_dates": {
+            "dab": "2026-02-14"
+          },
+          "note": "Video alıntısı"
+        }
+      ]
+    }
+  ]
+}

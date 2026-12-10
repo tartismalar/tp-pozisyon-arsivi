@@ -1,0 +1,68 @@
+{
+  "id": "2025-08-17-besiktas-eyupspor",
+  "season": "2025-26",
+  "week": 2,
+  "date": "2025-08-17",
+  "kickoff_tr": "21:30",
+  "home": "Beşiktaş",
+  "away": "Eyüpspor",
+  "referee": "Halil Umut Meler",
+  "var": "Özgür Yankaya, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Eyüpspor (17 Ağu) 2-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Joao Mario'nun yerde kaldığı pozisyon (yarı otomatik ofsayt teknolojisi ofsayt dedi)",
+      "dab": "penaltı; çıplak gözle ofsayt yok ama teknoloji ofsayt dedi — yarı otomatik sistemse güvenmek zorundayız, manuel sistemse sıkıntı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1957153241441165601"
+      },
+      "source_dates": {
+        "dab": "2025-08-17"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Eyüpspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / ofsayt",
+      "oyuncu": "Joao Mario",
+      "hukum": "koşullu",
+      "hukum_detay": "penaltı; çıplak gözle ofsayt yok ama teknoloji ofsayt dedi — yarı otomatik sistemse güvenmek zorundayız, manuel sistemse sıkıntı",
+      "url": "https://x.com/dabitnel/status/1957153241441165601",
+      "gonderi_tarihi": "2025-08-17 21:51",
+      "mac_tarihi": "2025-08-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Beşiktaş lehine verilen penaltı",
+      "dab": "penaltı kararı bence yanlış; temas rakibi bozan/engelleyen bir müdahale değil, futbolun doğasındaki hafif temas",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1957155092043624453"
+      },
+      "source_dates": {
+        "dab": "2025-08-17"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Eyüpspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "temas rakibi bozan/engelleyen bir müdahale değil, futbolun doğasındaki hafif temas",
+      "url": "https://x.com/dabitnel/status/1957155092043624453",
+      "gonderi_tarihi": "2025-08-17 21:58",
+      "mac_tarihi": "2025-08-17",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1957188291968553234",
+      "date": "2025-08-18",
+      "note": "Alıntı: @EfsaneFotospor 'Beşiktaş–Eyüpspor ikinci yarı hakem kararları' videosu"
+    }
+  ]
+}

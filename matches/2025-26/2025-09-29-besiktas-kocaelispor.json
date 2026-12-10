@@ -1,0 +1,91 @@
+{
+  "id": "2025-09-29-besiktas-kocaelispor",
+  "season": "2025-26",
+  "week": 7,
+  "date": "2025-09-29",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Kocaelispor",
+  "referee": "Ali Şansalan",
+  "var": "Ömer Faruk Turtay, Abdullah Bora Özkara, Bilal Köseoğlu",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Kocaelispor (29 Eyl) 3-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Kalecinin ceza sahası dışında elle müdahalesi",
+      "dab": "doğru; kaleci ceza sahası dışında elle dokundu, bariz gol şansını engellemediği için sarı; hakem avantaj oynatarak doğru yaptı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1972711176745414790"
+      },
+      "source_dates": {
+        "dab": "2025-09-29"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "el / sarı kart",
+      "oyuncu": "Kaleci",
+      "hukum": "doğru",
+      "hukum_detay": "kaleci ceza sahası dışında elle dokundu, bariz gol şansını engellemediği için sarı; hakem avantaj oynatarak doğru yaptı",
+      "url": "https://x.com/dabitnel/status/1972711176745414790",
+      "gonderi_tarihi": "2025-09-29 20:12",
+      "mac_tarihi": "2025-09-29",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Beşiktaş ceza sahasında Toure'nin Bologh'a müdahalesi",
+      "dab": "penaltı ve sarı kart olmalıydı; Toure'nin kolu ile Bologh'un yüzüne müdahalesi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1972716619274047967"
+      },
+      "source_dates": {
+        "dab": "2025-09-29"
+      },
+      "note": "Post 'Bologh' yazıyor",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Toure, Bologh",
+      "hukum": "penaltı ve sarı kart olmalıydı",
+      "hukum_detay": "Toure'nin kolu ile Bologh'un yüzüne müdahalesi",
+      "url": "https://x.com/dabitnel/status/1972716619274047967",
+      "gonderi_tarihi": "2025-09-29 20:34",
+      "mac_tarihi": "2025-09-29",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "N'Didi'nin Balogh'a kol darbesi",
+      "dab": "penaltı olmalıydı; N'Didi'nin sağ koluyla Balogh'un kafasına darbesi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1972733762921521361"
+      },
+      "source_dates": {
+        "dab": "2025-09-29"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "N'Didi, Balogh",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "N'Didi'nin sağ koluyla Balogh'un kafasına darbesi",
+      "url": "https://x.com/dabitnel/status/1972733762921521361",
+      "gonderi_tarihi": "2025-09-29 21:42",
+      "mac_tarihi": "2025-09-29",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1972750923391979946",
+      "date": "2025-09-29",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

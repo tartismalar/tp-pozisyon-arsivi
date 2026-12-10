@@ -1,0 +1,119 @@
+{
+  "id": "2026-02-13-galatasaray-eyupspor",
+  "season": "2025-26",
+  "week": 22,
+  "date": "2026-02-13",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Eyüpspor",
+  "referee": "Çağdaş Altay",
+  "var": "Abdullah Buğra Taşkınsoy, Mehmet Salih Mazlum",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Eyüpspor (13 Şub) 5-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Bedirhan'ın Yunus'a müdahalesi",
+      "dab": "doğru; ilk müdahalede temas görünmüyor ama sonraki temas Yunus'un koşu frekansını bozuyor; bariz gol şansı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022365689353322779"
+      },
+      "source_dates": {
+        "dab": "2026-02-13"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Eyüpspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Bedirhan, Yunus",
+      "hukum": "doğru",
+      "hukum_detay": "ilk müdahalede temas görünmüyor ama sonraki temas Yunus'un koşu frekansını bozuyor; bariz gol şansı",
+      "url": "https://x.com/dabitnel/status/2022365689353322779",
+      "gonderi_tarihi": "2026-02-13 20:42",
+      "mac_tarihi": "2026-02-13",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Bedirhan'ın kırmızı kartı",
+      "dab": "doğru; faul ve kırmızı kart doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022371273616060504"
+      },
+      "source_dates": {
+        "dab": "2026-02-13"
+      },
+      "note": "Video alıntısı; 397 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Eyüpspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "faul ve kırmızı kart doğru",
+      "url": "https://x.com/dabitnel/status/2022371273616060504",
+      "gonderi_tarihi": "2026-02-13 21:04",
+      "mac_tarihi": "2026-02-13",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "45+",
+      "desc": "Abdülkerim–Umut Bozok mücadelesi",
+      "dab": "yanlış; ilk yarının son dakikasında ikili mücadelede ihlal yoktu; Bozok kaleciyle karşı karşıyayken hakem faul uydurdu",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022372905703645547"
+      },
+      "source_dates": {
+        "dab": "2026-02-13"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Eyüpspor",
+      "dakika": "45+",
+      "pozisyon_turu": "faul",
+      "oyuncu": "Abdülkerim, Umut Bozok",
+      "hukum": "yanlış",
+      "hukum_detay": "ilk yarının son dakikasında ikili mücadelede ihlal yoktu; Bozok kaleciyle karşı karşıyayken hakem faul uydurdu",
+      "url": "https://x.com/dabitnel/status/2022372905703645547",
+      "gonderi_tarihi": "2026-02-13 21:10",
+      "mac_tarihi": "2026-02-13",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Eyüpspor–Galatasaray faul kararı",
+      "dab": "yanlış; uydurma faul",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2022378094544199863"
+      },
+      "source_dates": {
+        "dab": "2026-02-13"
+      },
+      "note": "Video alıntısı; 399 ile aynı pozisyon olabilir · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Eyüpspor",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "uydurma faul",
+      "url": "https://x.com/dabitnel/status/2022378094544199863",
+      "gonderi_tarihi": "2026-02-13 21:31",
+      "mac_tarihi": "2026-02-13",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2022402703243223461",
+      "date": "2026-02-13",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2022402773288165450",
+      "date": "2026-02-13",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

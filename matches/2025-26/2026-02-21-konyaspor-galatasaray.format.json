@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Konyaspor – Galatasaray (21 Şub) 2-0",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın iptal edilen golü",
+          "dab": "yanlış; defans oyuncusunun şut esnasında topa müdahale edebilme şansı yok; gol iptali yanlış",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2025274046632345689"
+          },
+          "source_dates": {
+            "dab": "2026-02-21"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın iptal edilen golü",
+          "dab": "yanlış; faul değil, ofsayttan yanlış iptal",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2025282211025457459"
+          },
+          "source_dates": {
+            "dab": "2026-02-21"
+          },
+          "note": "Video alıntısı; 427 ile aynı pozisyon"
+        },
+        {
+          "minute": "—",
+          "desc": "Kaleci–Sacha Boey pozisyonu",
+          "dab": "doğru; gol iptali pozisyonunda kalecinin Sacha Boey'e penaltı gerektiren ihlali yok",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2025299485119721746"
+          },
+          "source_dates": {
+            "dab": "2026-02-21"
+          }
+        }
+      ]
+    }
+  ]
+}

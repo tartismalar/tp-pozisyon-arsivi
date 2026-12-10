@@ -1,0 +1,33 @@
+{
+  "matches": [
+    {
+      "title": "Alanyaspor – Beşiktaş (31 Ağu) 2-0",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Alanyaspor'un kazandığı penaltı; Djalo'nun bariz gol şansını engellemesi",
+          "dab": "kırmızı kart olmalıydı; Alanyaspor'un kazandığı penaltı, Djalo bariz gol şansını engelledi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1962236729189884170"
+          },
+          "source_dates": {
+            "dab": "2025-08-31"
+          },
+          "note": "İlk versiyon; 6 dk sonra düzeltilmiş benzer post var (aynı pozisyon, Cuesta cümlesi değişik)"
+        },
+        {
+          "minute": "—",
+          "desc": "Alanyaspor'un kazandığı penaltı; Djalo'nun bariz gol şansını engellemesi",
+          "dab": "kırmızı kart olmalıydı; Alanyaspor'un kazandığı penaltı, Djalo bariz gol şansını engelledi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1962238223783981204"
+          },
+          "source_dates": {
+            "dab": "2025-08-31"
+          },
+          "note": "Düzeltilmiş versiyon (12 numaralı postun 6 dk sonrası)"
+        }
+      ]
+    }
+  ]
+}

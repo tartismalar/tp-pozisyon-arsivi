@@ -1,0 +1,128 @@
+{
+  "id": "2025-12-05-galatasaray-samsunspor",
+  "season": "2025-26",
+  "week": 15,
+  "date": "2025-12-05",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Samsunspor",
+  "referee": "Mehmet Türkmen",
+  "var": "Onur Özütoprak, Süleyman Özay",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Samsunspor (5 Ara) 3-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Kazımcan'ın ceza alanında yerde kaldığı pozisyon",
+      "dab": "penaltı olmalıydı; rakibin dikkatsiz basması var; hakem ceza sahası dışındaki benzer pozisyona faul vermişti",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1997012175949275314"
+      },
+      "source_dates": {
+        "dab": "2025-12-05"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Kazımcan",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "rakibin dikkatsiz basması var; hakem ceza sahası dışındaki benzer pozisyona faul vermişti",
+      "url": "https://x.com/dabitnel/status/1997012175949275314",
+      "gonderi_tarihi": "2025-12-05 21:36",
+      "mac_tarihi": "2025-12-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Ndiaye–Sanchez mücadelesi",
+      "dab": "kırmızı kart olmalıydı; Ndiaye'nin ayağı masum görünmüyor, borderline; hakem kart bile vermedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1997016736697036904"
+      },
+      "source_dates": {
+        "dab": "2025-12-05"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Ndiaye, Sanchez",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "Ndiaye'nin ayağı masum görünmüyor, borderline; hakem kart bile vermedi",
+      "url": "https://x.com/dabitnel/status/1997016736697036904",
+      "gonderi_tarihi": "2025-12-05 21:54",
+      "mac_tarihi": "2025-12-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Kazımcan'ın eline temas eden top",
+      "dab": "penaltı olmalıydı; Kazımcan'ın eline temas eden top; istem dışı da olsa son anda bir hamlesi var",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1997020067876282373"
+      },
+      "source_dates": {
+        "dab": "2025-12-05"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": "Kazımcan",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Kazımcan'ın eline temas eden top; istem dışı da olsa son anda bir hamlesi var",
+      "url": "https://x.com/dabitnel/status/1997020067876282373",
+      "gonderi_tarihi": "2025-12-05 22:07",
+      "mac_tarihi": "2025-12-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Son dakikada Kazımcan pozisyonunda verilmeyen penaltı",
+      "dab": "penaltı olmalıydı (verilmedi); post: 'Penaltı verilmedi'",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1997027298189726133"
+      },
+      "source_dates": {
+        "dab": "2025-12-05"
+      },
+      "note": "Postta 'olmalıydı' açıkça yok; alıntılanan video başlığı 'penaltı verilmedi' · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Kazımcan",
+      "hukum": "penaltı olmalıydı (verilmedi)",
+      "hukum_detay": "post: 'Penaltı verilmedi'",
+      "url": "https://x.com/dabitnel/status/1997027298189726133",
+      "gonderi_tarihi": "2025-12-05 22:36",
+      "mac_tarihi": "2025-12-05",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1997022529555411026",
+      "date": "2025-12-05",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1997024533749088643",
+      "date": "2025-12-05",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1997024703064486306",
+      "date": "2025-12-05",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1997028800761381201",
+      "date": "2025-12-05",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

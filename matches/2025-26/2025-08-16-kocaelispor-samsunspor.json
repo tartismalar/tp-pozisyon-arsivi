@@ -1,0 +1,84 @@
+{
+  "id": "2025-08-16-kocaelispor-samsunspor",
+  "season": "2025-26",
+  "week": 2,
+  "date": "2025-08-16",
+  "kickoff_tr": "19:00",
+  "home": "Kocaelispor",
+  "away": "Samsunspor",
+  "referee": "Zorbay Küçük",
+  "var": "Emre Malok, Anıl Usta",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kocaelispor – Samsunspor (16 Ağu) 0-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "35'",
+      "desc": "Kocaelispor'un penaltı beklediği elle temas",
+      "dab": "devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956766641376649671"
+      },
+      "source_dates": {
+        "dab": "2025-08-16"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Samsunspor",
+      "dakika": "35",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1956766641376649671",
+      "gonderi_tarihi": "2025-08-16 20:14",
+      "mac_tarihi": "2025-08-16",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "41'",
+      "desc": "VAR müdahalesi; Zeki Yavru'nun açık dirseğine temas eden top (dirsek bariyer)",
+      "dab": "devam kararı yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956766641376649671"
+      },
+      "source_dates": {
+        "dab": "2025-08-16"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Samsunspor",
+      "dakika": "41",
+      "pozisyon_turu": "el / penaltı / VAR müdahalesi",
+      "oyuncu": "Zeki Yavru",
+      "hukum": "yanlış",
+      "hukum_detay": "devam kararı yanlış; açık dirsek bariyer",
+      "url": "https://x.com/dabitnel/status/1956766641376649671",
+      "gonderi_tarihi": "2025-08-16 20:14",
+      "mac_tarihi": "2025-08-16",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "45'",
+      "desc": "VAR müdahalesi ile verilen kırmızı kart",
+      "dab": "kırmızı kart kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956766641376649671"
+      },
+      "source_dates": {
+        "dab": "2025-08-16"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Samsunspor",
+      "dakika": "45",
+      "pozisyon_turu": "kırmızı kart / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "kırmızı kart kararı doğru",
+      "url": "https://x.com/dabitnel/status/1956766641376649671",
+      "gonderi_tarihi": "2025-08-16 20:14",
+      "mac_tarihi": "2025-08-16",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

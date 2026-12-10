@@ -1,0 +1,32 @@
+{
+  "matches": [
+    {
+      "title": "Fenerbahçe – Gaziantep FK (17 Mar) 4-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Gaziantep FK lehine verilen penaltı",
+          "dab": "doğru; VAR müdahalesi ve penaltı kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2033970321712107712"
+          },
+          "source_dates": {
+            "dab": "2026-03-17"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Asensio'nun pozisyonu (Gaziantep lehine penaltı)",
+          "dab": "doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2033980623912657342"
+          },
+          "source_dates": {
+            "dab": "2026-03-17"
+          },
+          "note": "Video alıntısı; 574 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

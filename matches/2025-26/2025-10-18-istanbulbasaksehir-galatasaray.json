@@ -1,0 +1,91 @@
+{
+  "id": "2025-10-18-istanbulbasaksehir-galatasaray",
+  "season": "2025-26",
+  "week": 9,
+  "date": "2025-10-18",
+  "kickoff_tr": "20:00",
+  "home": "İstanbul Başakşehir",
+  "away": "Galatasaray",
+  "referee": "Atilla Karaoğlan",
+  "var": "Sarper Barış Saka, Mehmet Kısal, Mehmet Türkmen",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "İstanbul Başakşehir – Galatasaray (18 Eki) 1-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Eren Elmalı'nın şutu Deniz Türüç'ün sırtından sekiyor",
+      "dab": "doğru; Eren Elmalı'nın şutunda top Deniz Türüç'ün sırtından sekiyor, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1979596787712454821"
+      },
+      "source_dates": {
+        "dab": "2025-10-18"
+      },
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Eren Elmalı, Deniz Türüç",
+      "hukum": "doğru",
+      "hukum_detay": "Eren Elmalı'nın şutunda top Deniz Türüç'ün sırtından sekiyor, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1979596787712454821",
+      "gonderi_tarihi": "2025-10-18 20:13",
+      "mac_tarihi": "2025-10-18",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Ofsayt pozisyonu ve VAR incelemesi",
+      "dab": "ofsayt; net, teknoloji olmadan çıplak gözle bile ofsayt; neden incelendiğini anlamadım",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1979612070338601047"
+      },
+      "source_dates": {
+        "dab": "2025-10-18"
+      },
+      "note": "Aynı kullanıcının 21:17 tarihli kendi gönderisine alıntı yorumu da var",
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "ofsayt",
+      "oyuncu": null,
+      "hukum": "ofsayt",
+      "hukum_detay": "net, teknoloji olmadan çıplak gözle bile ofsayt; neden incelendiğini anlamadım",
+      "url": "https://x.com/dabitnel/status/1979612070338601047",
+      "gonderi_tarihi": "2025-10-18 21:14",
+      "mac_tarihi": "2025-10-18",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Atilla Karaoğlan'ın erken düdüğü; Torreira'ya verilen faul",
+      "dab": "yanlış; erken düdük Başakşehir'in penaltı olan pozisyonunun önünü kesti; Torreira'ya faul dedi ama bence hatalı faul",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1979624918145724579"
+      },
+      "source_dates": {
+        "dab": "2025-10-18"
+      },
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "faul / penaltı",
+      "oyuncu": "Torreira",
+      "hukum": "yanlış",
+      "hukum_detay": "erken düdük Başakşehir'in penaltı olan pozisyonunun önünü kesti; Torreira'ya faul dedi ama bence hatalı faul",
+      "url": "https://x.com/dabitnel/status/1979624918145724579",
+      "gonderi_tarihi": "2025-10-18 22:05",
+      "mac_tarihi": "2025-10-18",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1979626922239021108",
+      "date": "2025-10-18",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "matches": [
+    {
+      "title": "Trabzonspor – Göztepe (2 May) 1-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Mustafa Eskihellaç'ın 2. sarı kartı",
+          "dab": "yanlış; 2. sarı kartta faul bile yok; kırmızı kart gösterilmesi büyük hata",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2050852323035922542"
+          },
+          "source_dates": {
+            "dab": "2026-05-03"
+          },
+          "note": "Aynı post iki kararı anlatıyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Onuachu'nun iptal edilen golü",
+          "dab": "yanlış; bence faul yok ve gol verilmesi daha doğru olurdu (yorum)",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2050852323035922542"
+          },
+          "source_dates": {
+            "dab": "2026-05-03"
+          },
+          "note": "Aynı post iki kararı anlatıyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Mustafa Eskihellaç'ın kırmızı kartı",
+          "dab": "yanlış",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2050918595446616417"
+          },
+          "source_dates": {
+            "dab": "2026-05-03"
+          },
+          "note": "Video alıntısı; 744 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

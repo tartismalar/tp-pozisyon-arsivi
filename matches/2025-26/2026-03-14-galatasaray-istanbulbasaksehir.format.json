@@ -1,0 +1,44 @@
+{
+  "matches": [
+    {
+      "title": "Galatasaray – İstanbul Başakşehir (14 Mar) 3-0",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Ebosele'nin 2. sarı kartı",
+          "dab": "yanlış; net bir ayağa basma değil, sıyırma; hatalı sarı kart",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032885744675500164"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "İbrahim Çağlar Uyarcan'ın ofsayt bayrağı kaldırdığı gol",
+          "dab": "yanlış; yardımcı hakem nizami gol için ofsayt bayrağı kaldırdı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032892026396520548"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          },
+          "note": "Postta hangi gol olduğu yazmıyor · Orta güvenli maç eşleşmesi"
+        },
+        {
+          "minute": "—",
+          "desc": "Ebosele'nin atılması",
+          "dab": "yanlış",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032893020530471393"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          },
+          "note": "Video alıntısı; 557 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

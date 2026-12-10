@@ -1,0 +1,40 @@
+{
+  "id": "2025-10-05-samsunspor-fenerbahce",
+  "season": "2025-26",
+  "week": 8,
+  "date": "2025-10-05",
+  "kickoff_tr": "20:00",
+  "home": "Samsunspor",
+  "away": "Fenerbahçe",
+  "referee": "Halil Umut Meler",
+  "var": "Sarper Barış Saka, Deniz Caner Özaral, Eren Özyemişcioğlu",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Samsunspor – Fenerbahçe (5 Eki) 0-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Skriniar'ın eline temas eden top; verilen penaltı",
+      "dab": "penaltı kararı yanlış; VAR müdahalesi ile iptali doğru; Skriniar'ın elleri doğal, rakibe çarpıp gelen beklenmeyen top",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1974902918290767992"
+      },
+      "source_dates": {
+        "dab": "2025-10-05"
+      },
+      "ev_sahibi": "Samsunspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / VAR müdahalesi",
+      "oyuncu": "Skriniar",
+      "hukum": "penaltı kararı yanlış; VAR müdahalesi ile iptali doğru",
+      "hukum_detay": "Skriniar'ın elleri doğal, rakibe çarpıp gelen beklenmeyen top",
+      "url": "https://x.com/dabitnel/status/1974902918290767992",
+      "gonderi_tarihi": "2025-10-05 21:22",
+      "mac_tarihi": "2025-10-05",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

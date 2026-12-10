@@ -1,0 +1,86 @@
+{
+  "id": "2026-03-08-konyaspor-kasimpasa",
+  "season": "2025-26",
+  "week": 25,
+  "date": "2026-03-08",
+  "kickoff_tr": "16:00",
+  "home": "Konyaspor",
+  "away": "Kasımpaşa",
+  "referee": "Ümit Öztürk",
+  "var": "Bülent Birincioğlu, Samet Çavuş",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Konyaspor – Kasımpaşa (8 Mar) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Kasımpaşa lehine verilen ilk penaltı",
+      "dab": "yanlış; Kasımpaşa lehine verilen ilk penaltı yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030655120225006038"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "note": "Aynı post iki kararı anlatıyor",
+      "ev_sahibi": "Konyaspor",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "Kasımpaşa lehine verilen ilk penaltı yanlış",
+      "url": "https://x.com/dabitnel/status/2030655120225006038",
+      "gonderi_tarihi": "2026-03-08 17:41",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Konyaspor'un iptal edilen golü",
+      "dab": "yanlış; Konyaspor'un iptal edilen golünde ihlal yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030655120225006038"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "note": "Aynı post iki kararı anlatıyor",
+      "ev_sahibi": "Konyaspor",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "Konyaspor'un iptal edilen golünde ihlal yok",
+      "url": "https://x.com/dabitnel/status/2030655120225006038",
+      "gonderi_tarihi": "2026-03-08 17:41",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "son dakika",
+      "desc": "Konyaspor'un son dakikada VAR müdahalesiyle iptal edilen penaltısı",
+      "dab": "yanlış; VAR açık bariz hata görmüş olamaz; Konyaspor aleyhine bütün kararlar",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030683647481725286"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "ev_sahibi": "Konyaspor",
+      "deplasman": "Kasımpaşa",
+      "dakika": "son dakika",
+      "pozisyon_turu": "penaltı / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "VAR açık bariz hata görmüş olamaz; Konyaspor aleyhine bütün kararlar",
+      "url": "https://x.com/dabitnel/status/2030683647481725286",
+      "gonderi_tarihi": "2026-03-08 19:34",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

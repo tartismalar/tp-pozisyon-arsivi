@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Kayserispor – Galatasaray (24 Ağu) 0-4",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Osimhen'in şutu (göğüs kontrolü; gol olsa elle oynama gerekçesiyle iptal edilecek miydi)",
+          "dab": "gol olsa Alper Akarsu elle oynama gerekçesiyle iptal edecekti; omuz bile değil, göğüs kontrolü — şaka gibi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1959695363297751347"
+          },
+          "source_dates": {
+            "dab": "2025-08-24"
+          },
+          "note": "Gol iptali verilmedi, varsayımsal yorum"
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın 2. golü öncesi Sane'nin rakibine faulü (top taça çıkıyor, taç sonrası gol)",
+          "dab": "atak başlangıç fazı devre dışı kalır, gol geçerli",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1959702819004383687"
+          },
+          "source_dates": {
+            "dab": "2025-08-24"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Torreira'nın yerde kaldığı, penaltı beklediği pozisyon",
+          "dab": "topa müdahale edemeyeceğini anlayınca temasla kendini çok basit yere bırakıyor; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1959706237500608631"
+          },
+          "source_dates": {
+            "dab": "2025-08-24"
+          }
+        }
+      ]
+    }
+  ]
+}

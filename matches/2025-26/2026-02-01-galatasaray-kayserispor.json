@@ -1,0 +1,113 @@
+{
+  "id": "2026-02-01-galatasaray-kayserispor",
+  "season": "2025-26",
+  "week": 20,
+  "date": "2026-02-01",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Kayserispor",
+  "referee": "Adnan Deniz Kayatepe",
+  "var": "Ömer Faruk Turtay, Mustafa Savranlar",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Kayserispor (1 Şub) 4-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Eren Elmalı'nın gördüğü sarı kart",
+      "dab": "doğru; dirseği açık olsaydı kırmızıdan söz edilebilirdi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018013247064977469"
+      },
+      "source_dates": {
+        "dab": "2026-02-01"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kayserispor",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Eren Elmalı",
+      "hukum": "doğru",
+      "hukum_detay": "dirseği açık olsaydı kırmızıdan söz edilebilirdi",
+      "url": "https://x.com/dabitnel/status/2018013247064977469",
+      "gonderi_tarihi": "2026-02-01 20:27",
+      "mac_tarihi": "2026-02-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Bilal'in Osimhen'e müdahalesi",
+      "dab": "doğru; net penaltı; topa müdahale ederken zamanlama hatası, sarı kart doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018013736808690017"
+      },
+      "source_dates": {
+        "dab": "2026-02-01"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kayserispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / sarı kart",
+      "oyuncu": "Bilal, Osimhen",
+      "hukum": "doğru",
+      "hukum_detay": "net penaltı; topa müdahale ederken zamanlama hatası, sarı kart doğru",
+      "url": "https://x.com/dabitnel/status/2018013736808690017",
+      "gonderi_tarihi": "2026-02-01 20:29",
+      "mac_tarihi": "2026-02-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Bilal–Osimhen penaltı ve sarı kart",
+      "dab": "doğru; penaltı ve sarı kart doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018024163798073788"
+      },
+      "source_dates": {
+        "dab": "2026-02-01"
+      },
+      "note": "Video alıntısı; 340 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kayserispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı / sarı kart",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "penaltı ve sarı kart doğru",
+      "url": "https://x.com/dabitnel/status/2018024163798073788",
+      "gonderi_tarihi": "2026-02-01 21:10",
+      "mac_tarihi": "2026-02-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Verilen el penaltısı",
+      "dab": "doğru; VAR müdahalesi ve penaltı doğru; kol açık, bariyer; vücuttan sekmesinin önemi yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018035752349659358"
+      },
+      "source_dates": {
+        "dab": "2026-02-01"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kayserispor",
+      "dakika": null,
+      "pozisyon_turu": "el / penaltı / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "VAR müdahalesi ve penaltı doğru; kol açık, bariyer; vücuttan sekmesinin önemi yok",
+      "url": "https://x.com/dabitnel/status/2018035752349659358",
+      "gonderi_tarihi": "2026-02-01 21:56",
+      "mac_tarihi": "2026-02-01",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2018044780509315409",
+      "date": "2026-02-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

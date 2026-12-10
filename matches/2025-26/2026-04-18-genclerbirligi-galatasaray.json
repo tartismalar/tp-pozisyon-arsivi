@@ -1,0 +1,164 @@
+{
+  "id": "2026-04-18-genclerbirligi-galatasaray",
+  "season": "2025-26",
+  "week": 30,
+  "date": "2026-04-18",
+  "kickoff_tr": "20:00",
+  "home": "Gençlerbirliği",
+  "away": "Galatasaray",
+  "referee": "Batuhan Kolak",
+  "var": "Abdullah Buğra Taşkınsoy, Murat Altan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Gençlerbirliği – Galatasaray (18 Nis) 1-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "42'",
+      "desc": "Icardi'nin yerde kaldığı pozisyon",
+      "dab": "doğru; defans oyuncusunun ayağı yerde ve ihlal yok; Icardi şut atarken oyuncunun ayağına vuruyor; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045561444603711952"
+      },
+      "source_dates": {
+        "dab": "2026-04-18"
+      },
+      "ev_sahibi": "Gençlerbirliği",
+      "deplasman": "Galatasaray",
+      "dakika": "42",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Icardi",
+      "hukum": "doğru",
+      "hukum_detay": "defans oyuncusunun ayağı yerde ve ihlal yok; Icardi şut atarken oyuncunun ayağına vuruyor; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2045561444603711952",
+      "gonderi_tarihi": "2026-04-18 20:53",
+      "mac_tarihi": "2026-04-18",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Sallai'ye gösterilen kart",
+      "dab": "yanlış; faul bile olmayan pozisyonda Sallai'ye kart gösterildi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045566043897180202"
+      },
+      "source_dates": {
+        "dab": "2026-04-18"
+      },
+      "ev_sahibi": "Gençlerbirliği",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Sallai",
+      "hukum": "yanlış",
+      "hukum_detay": "faul bile olmayan pozisyonda Sallai'ye kart gösterildi",
+      "url": "https://x.com/dabitnel/status/2045566043897180202",
+      "gonderi_tarihi": "2026-04-18 21:12",
+      "mac_tarihi": "2026-04-18",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "42'",
+      "desc": "Icardi'nin yerde kaldığı pozisyon",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045569353869852930"
+      },
+      "source_dates": {
+        "dab": "2026-04-18"
+      },
+      "note": "Video alıntısı; 688 ile aynı pozisyon",
+      "ev_sahibi": "Gençlerbirliği",
+      "deplasman": "Galatasaray",
+      "dakika": "42",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Icardi",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2045569353869852930",
+      "gonderi_tarihi": "2026-04-18 21:25",
+      "mac_tarihi": "2026-04-18",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın iptal edilen golü",
+      "dab": "yanlış; 50 kez izleseler ofsayt mı değil mi netlik olmayan pozisyon için cımbızla gol iptali izleme tavsiyesi yapıldı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045570601956294704"
+      },
+      "source_dates": {
+        "dab": "2026-04-18"
+      },
+      "ev_sahibi": "Gençlerbirliği",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "50 kez izleseler ofsayt mı değil mi netlik olmayan pozisyon için cımbızla gol iptali izleme tavsiyesi yapıldı",
+      "url": "https://x.com/dabitnel/status/2045570601956294704",
+      "gonderi_tarihi": "2026-04-18 21:30",
+      "mac_tarihi": "2026-04-18",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın iptal edilen golü",
+      "dab": "yanlış; futbolun ruhuna aykırı; netliği olmayan pozisyon için cımbızla izleme tavsiyesi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045570790318301225"
+      },
+      "source_dates": {
+        "dab": "2026-04-18"
+      },
+      "note": "691 numaralı postun düzeltilmiş ikinci paylaşımı",
+      "ev_sahibi": "Gençlerbirliği",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt / VAR müdahalesi",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "futbolun ruhuna aykırı; netliği olmayan pozisyon için cımbızla izleme tavsiyesi",
+      "url": "https://x.com/dabitnel/status/2045570790318301225",
+      "gonderi_tarihi": "2026-04-18 21:30",
+      "mac_tarihi": "2026-04-18",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın iptal edilen golü",
+      "dab": "yanlış; skandal gol iptali; sanal görüntüde bile ofsayt değil",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045575857742242296"
+      },
+      "source_dates": {
+        "dab": "2026-04-18"
+      },
+      "note": "Video alıntısı; 691 ile aynı pozisyon",
+      "ev_sahibi": "Gençlerbirliği",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "skandal gol iptali; sanal görüntüde bile ofsayt değil",
+      "url": "https://x.com/dabitnel/status/2045575857742242296",
+      "gonderi_tarihi": "2026-04-18 21:51",
+      "mac_tarihi": "2026-04-18",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2045569291991355848",
+      "date": "2026-04-18",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2045575621548413371",
+      "date": "2026-04-18",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

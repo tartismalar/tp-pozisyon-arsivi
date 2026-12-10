@@ -1,0 +1,123 @@
+{
+  "id": "2025-12-06-istanbulbasaksehir-fenerbahce",
+  "season": "2025-26",
+  "week": 15,
+  "date": "2025-12-06",
+  "kickoff_tr": "20:00",
+  "home": "İstanbul Başakşehir",
+  "away": "Fenerbahçe",
+  "referee": "Adnan Deniz Kayatepe",
+  "var": "Alper Çetin, Anıl Usta",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "İstanbul Başakşehir – Fenerbahçe (6 Ara) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Duran–Duarte mücadelesi",
+      "dab": "kırmızı kart olmalıydı; Duran'ın kolu rakibin yüzüne görüntülere göre bilerek geliyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1997375645605581127"
+      },
+      "source_dates": {
+        "dab": "2025-12-06"
+      },
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Jhon Duran, Duarte",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "Duran'ın kolu rakibin yüzüne görüntülere göre bilerek geliyor",
+      "url": "https://x.com/dabitnel/status/1997375645605581127",
+      "gonderi_tarihi": "2025-12-06 21:40",
+      "mac_tarihi": "2025-12-06",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Alvarez'in Bertuğ'a müdahalesi",
+      "dab": "2. sarıdan kırmızı kart olmalıydı; Alvarez'in Bertuğ'a müdahalesi net sarı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1997378215703122343"
+      },
+      "source_dates": {
+        "dab": "2025-12-06"
+      },
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Alvarez, Bertuğ",
+      "hukum": "2. sarıdan kırmızı kart olmalıydı",
+      "hukum_detay": "Alvarez'in Bertuğ'a müdahalesi net sarı",
+      "url": "https://x.com/dabitnel/status/1997378215703122343",
+      "gonderi_tarihi": "2025-12-06 21:50",
+      "mac_tarihi": "2025-12-06",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Jhon Duran'ın pozisyonu",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1997381998277525714"
+      },
+      "source_dates": {
+        "dab": "2025-12-06"
+      },
+      "note": "Video alıntısı; 200 ile aynı pozisyon",
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Jhon Duran",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/1997381998277525714",
+      "gonderi_tarihi": "2025-12-06 22:05",
+      "mac_tarihi": "2025-12-06",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Bertuğ'un Alvarez'e müdahalesi",
+      "dab": "sarı kart olmalıydı; Bertuğ'un Alvarez'e müdahalesi kontrolsüz hareket; hakem kart vermedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1997384780535537890"
+      },
+      "source_dates": {
+        "dab": "2025-12-06"
+      },
+      "ev_sahibi": "İstanbul Başakşehir",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Bertuğ, Alvarez",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "Bertuğ'un Alvarez'e müdahalesi kontrolsüz hareket; hakem kart vermedi",
+      "url": "https://x.com/dabitnel/status/1997384780535537890",
+      "gonderi_tarihi": "2025-12-06 22:16",
+      "mac_tarihi": "2025-12-06",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1997382643017568704",
+      "date": "2025-12-06",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1997390566569447882",
+      "date": "2025-12-06",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1997390665487950107",
+      "date": "2025-12-06",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

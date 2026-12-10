@@ -1,0 +1,41 @@
+{
+  "id": "2025-11-29-gaziantep-eyupspor",
+  "season": "2025-26",
+  "week": 14,
+  "date": "2025-11-29",
+  "kickoff_tr": "17:00",
+  "home": "Gaziantep FK",
+  "away": "Eyüpspor",
+  "referee": "Ömer Tolga Güldibi",
+  "var": "Bülent Birincioğlu, Anıl Usta",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Gaziantep FK – Eyüpspor (29 Kas) 1-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Gaziantep–Eyüpspor maçında elle oynama pozisyonu",
+      "dab": "penaltı olmalıydı; el topa gidiyor; VAR izleme tavsiyesinde bulunmuyor; net penaltı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1994796131549598055"
+      },
+      "source_dates": {
+        "dab": "2025-11-29"
+      },
+      "note": "Post metninde dakika ifadesi bozuk ('maçın sında'), dakika boş bırakıldı",
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Eyüpspor",
+      "dakika": null,
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "el topa gidiyor; VAR izleme tavsiyesinde bulunmuyor; net penaltı",
+      "url": "https://x.com/dabitnel/status/1994796131549598055",
+      "gonderi_tarihi": "2025-11-29 18:50",
+      "mac_tarihi": "2025-11-29",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

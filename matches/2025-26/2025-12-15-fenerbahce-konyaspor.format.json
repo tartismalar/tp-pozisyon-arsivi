@@ -1,0 +1,32 @@
+{
+  "matches": [
+    {
+      "title": "Fenerbahçe – Konyaspor (15 Ara) 4-0",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Uğurcan'ın Jhon Duran'a müdahalesi",
+          "dab": "doğru; Uğurcan'ın Duran'a geç kalınmış müdahalesi penaltı; VAR müdahalesi doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2000619068710117392"
+          },
+          "source_dates": {
+            "dab": "2025-12-15"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Jhon Duran pozisyonu",
+          "dab": "doğru; penaltı doğru karar",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2000634387646607434"
+          },
+          "source_dates": {
+            "dab": "2025-12-15"
+          },
+          "note": "Video alıntısı; 224 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

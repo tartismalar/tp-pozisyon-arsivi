@@ -1,0 +1,44 @@
+{
+  "matches": [
+    {
+      "title": "Çaykur Rizespor – Fenerbahçe (23 Kas) 2-5",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Rizespor'un golü öncesi hava mücadelesi",
+          "dab": " doğru; Rizespor'un golü öncesi ihlal yok; ihlal olması için elin kolun yüze net temas etmesi gerekir",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1992641455836541137"
+          },
+          "source_dates": {
+            "dab": "2025-11-23"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Rizespor'un 2. golü öncesi serbest vuruşta topun Fred'in koluna teması",
+          "dab": "koşullu; top Fred'in açık dirseğine temas ettiyse karar doğru, kol kapalıyken temas edip dirsek sonradan açıldıysa yanlış; benim gördüğüm top omuz-kol arası bir bölgeye çarptı, dirsek sonradan açıldı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1992648197601120758"
+          },
+          "source_dates": {
+            "dab": "2025-11-23"
+          },
+          "note": "Verilen karar postta açıkça belirtilmiyor; hüküm koşullu · Orta güvenli maç eşleşmesi"
+        },
+        {
+          "minute": "—",
+          "desc": "Rizespor–Fenerbahçe ilk gol öncesi pozisyon",
+          "dab": "doğru; ilk gol öncesi ihlal yok, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1992650368107659331"
+          },
+          "source_dates": {
+            "dab": "2025-11-23"
+          },
+          "note": "Video alıntısı"
+        }
+      ]
+    }
+  ]
+}

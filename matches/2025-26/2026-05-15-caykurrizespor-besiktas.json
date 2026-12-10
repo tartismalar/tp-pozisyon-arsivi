@@ -1,0 +1,119 @@
+{
+  "id": "2026-05-15-caykurrizespor-besiktas",
+  "season": "2025-26",
+  "week": 34,
+  "date": "2026-05-15",
+  "kickoff_tr": "20:00",
+  "home": "Çaykur Rizespor",
+  "away": "Beşiktaş",
+  "referee": "Asen Albayrak",
+  "var": "Turgut Doman, Emre Malok",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Çaykur Rizespor – Beşiktaş (15 May) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Çaykur Rizespor'un 2. golü",
+      "dab": "gol iptal edilmeliydi; Çaykur Rizespor'un 2. golü öncesi net faul var",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2055341677422817580"
+      },
+      "source_dates": {
+        "dab": "2026-05-15"
+      },
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / faul",
+      "oyuncu": null,
+      "hukum": "gol iptal edilmeliydi",
+      "hukum_detay": "Çaykur Rizespor'un 2. golü öncesi net faul var",
+      "url": "https://x.com/dabitnel/status/2055341677422817580",
+      "gonderi_tarihi": "2026-05-15 20:36",
+      "mac_tarihi": "2026-05-15",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Çaykur Rizespor'un 2. golü",
+      "dab": "gol iptal edilmeliydi; 2. gol öncesi net faul var",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2055349679949308124"
+      },
+      "source_dates": {
+        "dab": "2026-05-15"
+      },
+      "note": "Video alıntısı; 780 ile aynı pozisyon",
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / faul",
+      "oyuncu": null,
+      "hukum": "gol iptal edilmeliydi",
+      "hukum_detay": "2. gol öncesi net faul var",
+      "url": "https://x.com/dabitnel/status/2055349679949308124",
+      "gonderi_tarihi": "2026-05-15 21:08",
+      "mac_tarihi": "2026-05-15",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "son dakika",
+      "desc": "Çaykur Rizespor'un son dakikada iptal edilen golü",
+      "dab": "doğru; yarı otomatik sistemde ofsayt çıkan oyuncu kaleciye temas ediyor ve kalecinin topa hamle zamanını engelliyor; yorum olmakla birlikte iptal doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2055369107822825658"
+      },
+      "source_dates": {
+        "dab": "2026-05-15"
+      },
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Beşiktaş",
+      "dakika": "son dakika",
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "yarı otomatik sistemde ofsayt çıkan oyuncu kaleciye temas ediyor ve kalecinin topa hamle zamanını engelliyor; yorum olmakla birlikte iptal doğru",
+      "url": "https://x.com/dabitnel/status/2055369107822825658",
+      "gonderi_tarihi": "2026-05-15 22:25",
+      "mac_tarihi": "2026-05-15",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "son dakika",
+      "desc": "Çaykur Rizespor'un iptal edilen golü",
+      "dab": "doğru; oyuncu ofsayt pozisyonunda ise gol iptali doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2055372734415135116"
+      },
+      "source_dates": {
+        "dab": "2026-05-15"
+      },
+      "note": "Video alıntısı; 784 ile aynı pozisyon",
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Beşiktaş",
+      "dakika": "son dakika",
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "oyuncu ofsayt pozisyonunda ise gol iptali doğru",
+      "url": "https://x.com/dabitnel/status/2055372734415135116",
+      "gonderi_tarihi": "2026-05-15 22:40",
+      "mac_tarihi": "2026-05-15",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2055349581823553587",
+      "date": "2026-05-15",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2055372481603440963",
+      "date": "2026-05-15",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

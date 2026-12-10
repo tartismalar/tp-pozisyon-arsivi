@@ -1,0 +1,33 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Samsunspor (23 Kas) 1-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Beşiktaş'ın el pozisyonu",
+          "dab": "doğru; el için devam doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1992622652780130769"
+          },
+          "source_dates": {
+            "dab": "2025-11-23"
+          },
+          "note": "Video alıntısı; aynı postta diz pozisyonu da var"
+        },
+        {
+          "minute": "—",
+          "desc": "Beşiktaş'ın diz teması pozisyonu",
+          "dab": "penaltı olmalıydı; post 'diz için penaltı verilmedi' diyor; video başlığı 'Beşiktaş'ın penaltısı verilmedi'",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1992622652780130769"
+          },
+          "source_dates": {
+            "dab": "2025-11-23"
+          },
+          "note": "Postta 'olmalıydı' açıkça yazmıyor; video başlığıyla yorumlandı · Orta güvenli maç eşleşmesi"
+        }
+      ]
+    }
+  ]
+}

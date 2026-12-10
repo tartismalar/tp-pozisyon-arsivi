@@ -1,0 +1,236 @@
+{
+  "id": "2026-04-05-fenerbahce-besiktas",
+  "season": "2025-26",
+  "week": 28,
+  "date": "2026-04-05",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Beşiktaş",
+  "referee": "Yasin Kol",
+  "var": "Abdullah Buğra Taşkınsoy, İbrahim Çağlar Uyarcan, Adnan Deniz Kayatepe",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Beşiktaş (5 Nis) 1-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Musaba–Oh mücadelesi",
+      "dab": "doğru; temas var ama penaltı değil, hakemi aldatma da değil; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040845518121656470"
+      },
+      "source_dates": {
+        "dab": "2026-04-05"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Musaba, Oh",
+      "hukum": "doğru",
+      "hukum_detay": "temas var ama penaltı değil, hakemi aldatma da değil; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2040845518121656470",
+      "gonderi_tarihi": "2026-04-05 20:34",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "45+",
+      "desc": "Guendouzi'nin yerde kaldığı pozisyon",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040850314685800919"
+      },
+      "source_dates": {
+        "dab": "2026-04-05"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": "45+",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Guendouzi",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2040850314685800919",
+      "gonderi_tarihi": "2026-04-05 20:53",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Gol iptali (ofsayt)",
+      "dab": "doğru; Guendouzi korneri kullanıyor, takım arkadaşı pas verdiği anda oyuncu kale çizgisine toptan ve sondan ikinci defans oyuncusundan daha yakın",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040858165449769169"
+      },
+      "source_dates": {
+        "dab": "2026-04-05"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": "Guendouzi",
+      "hukum": "doğru",
+      "hukum_detay": "Guendouzi korneri kullanıyor, takım arkadaşı pas verdiği anda oyuncu kale çizgisine toptan ve sondan ikinci defans oyuncusundan daha yakın",
+      "url": "https://x.com/dabitnel/status/2040858165449769169",
+      "gonderi_tarihi": "2026-04-05 21:24",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Guendouzi'nin koluna temas eden top",
+      "dab": "doğru; Brown'un uzaklaştırmaya çalıştığı top Guendouzi'nin vücudundan sekip koluna temas ediyor; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040860897657127384"
+      },
+      "source_dates": {
+        "dab": "2026-04-05"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": "Guendouzi",
+      "hukum": "doğru",
+      "hukum_detay": "Brown'un uzaklaştırmaya çalıştığı top Guendouzi'nin vücudundan sekip koluna temas ediyor; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2040860897657127384",
+      "gonderi_tarihi": "2026-04-05 21:35",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Nene'nin Orkun'a müdahalesi",
+      "dab": "doğru; Nene'nin Orkun'a müdahalesinde sarı kart doğru, kırmızı olmaz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040861336179978623"
+      },
+      "source_dates": {
+        "dab": "2026-04-05"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Nene, Orkun",
+      "hukum": "doğru",
+      "hukum_detay": "Nene'nin Orkun'a müdahalesinde sarı kart doğru, kırmızı olmaz",
+      "url": "https://x.com/dabitnel/status/2040861336179978623",
+      "gonderi_tarihi": "2026-04-05 21:37",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe–Beşiktaş gol iptali (ofsayt)",
+      "dab": "doğru; ofsayttan gol iptali doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040865552441176089"
+      },
+      "source_dates": {
+        "dab": "2026-04-05"
+      },
+      "note": "Video alıntısı; 627 ile aynı pozisyon",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "ofsayttan gol iptali doğru",
+      "url": "https://x.com/dabitnel/status/2040865552441176089",
+      "gonderi_tarihi": "2026-04-05 21:53",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Guendouzi'nin eline temas eden top",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040868169816944892"
+      },
+      "source_dates": {
+        "dab": "2026-04-05"
+      },
+      "note": "Video alıntısı; 628 ile aynı pozisyon",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": "Guendouzi",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2040868169816944892",
+      "gonderi_tarihi": "2026-04-05 22:04",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Yasin Kol'un son verdiği penaltı kararı",
+      "dab": "tereddüt (içime sinmedi); maçın başında basit faulleri verip sonra olan fauller devam ettirdi; son verdiği penaltı kararı benim de içime sinmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040873221289918493"
+      },
+      "source_dates": {
+        "dab": "2026-04-05"
+      },
+      "note": "Postta net doğru/yanlış ifadesi yok · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "tereddüt (içime sinmedi)",
+      "hukum_detay": "maçın başında basit faulleri verip sonra olan fauller devam ettirdi; son verdiği penaltı kararı benim de içime sinmedi",
+      "url": "https://x.com/dabitnel/status/2040873221289918493",
+      "gonderi_tarihi": "2026-04-05 22:24",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe lehine verilen penaltı",
+      "dab": "yanlış; bence penaltı değil",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2040901269745762626"
+      },
+      "source_dates": {
+        "dab": "2026-04-06"
+      },
+      "note": "Video alıntısı; 'Penaltı kimsenin içine sinmedi' başlıklı; postta oyuncu adı yok",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "bence penaltı değil",
+      "url": "https://x.com/dabitnel/status/2040901269745762626",
+      "gonderi_tarihi": "2026-04-06 00:15",
+      "mac_tarihi": "2026-04-05",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2040865447189348683",
+      "date": "2026-04-05",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2040868009930092684",
+      "date": "2026-04-05",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2040901183280226347",
+      "date": "2026-04-06",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

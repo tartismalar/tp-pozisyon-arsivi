@@ -1,0 +1,32 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Konyaspor (31 Oca) 2-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Asllani'nin Deniz Türüç'e müdahalesi",
+          "dab": "kırmızı kart olmalıydı; hakem sarı bile göstermedi; VAR olmasaydı?",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2017669631830286536"
+          },
+          "source_dates": {
+            "dab": "2026-01-31"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Asllani'nin kırmızı kartı",
+          "dab": "doğru; tartışmasız kırmızı kart",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2017677340180971804"
+          },
+          "source_dates": {
+            "dab": "2026-01-31"
+          },
+          "note": "Video alıntısı; 336 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

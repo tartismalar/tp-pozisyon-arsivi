@@ -1,0 +1,43 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Kasımpaşa (19 Mar) 2-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Agbadou–Ben Ouanes mücadelesi",
+          "dab": "doğru; kaçınılmaz temas; faul bile yok; sarı ya da kırmızı kart pozisyonu değil",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2034689420142535123"
+          },
+          "source_dates": {
+            "dab": "2026-03-19"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Kasımpaşa lehine verilen penaltı",
+          "dab": "doğru; tartışmasız net penaltı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2034703132672860178"
+          },
+          "source_dates": {
+            "dab": "2026-03-19"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Agbadou'nun pozisyonu",
+          "dab": "doğru; ihlal yok; sarı ya da kırmızı kart olmaz",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2034707059359257033"
+          },
+          "source_dates": {
+            "dab": "2026-03-19"
+          },
+          "note": "Video alıntısı; 585 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2025-12-21-galatasaray-kasimpasa",
+  "season": "2025-26",
+  "week": 17,
+  "date": "2025-12-21",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Kasımpaşa",
+  "referee": "Alper Akarsu",
+  "var": "Sarper Barış Saka, Ceyhun Sesigüzel",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Kasımpaşa (21 Ara) 3-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "80'",
+      "desc": "Torreira'nın rakibin ayağına basması",
+      "dab": "2. sarıdan kırmızı kart olmalıydı; rakibinin ayağına basıyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2002812513948496025"
+      },
+      "source_dates": {
+        "dab": "2025-12-21"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kasımpaşa",
+      "dakika": "80",
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Torreira",
+      "hukum": "2. sarıdan kırmızı kart olmalıydı",
+      "hukum_detay": "rakibinin ayağına basıyor",
+      "url": "https://x.com/dabitnel/status/2002812513948496025",
+      "gonderi_tarihi": "2025-12-21 21:44",
+      "mac_tarihi": "2025-12-21",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Torreira'nın pozisyonu",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2002820838928830879"
+      },
+      "source_dates": {
+        "dab": "2025-12-21"
+      },
+      "note": "Video alıntısı; 234 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Torreira",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2002820838928830879",
+      "gonderi_tarihi": "2025-12-21 22:17",
+      "mac_tarihi": "2025-12-21",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2002820911008010595",
+      "date": "2025-12-21",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

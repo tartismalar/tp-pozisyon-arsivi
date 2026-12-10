@@ -1,0 +1,55 @@
+{
+  "matches": [
+    {
+      "title": "Galatasaray – Eyüpspor (13 Şub) 5-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Bedirhan'ın Yunus'a müdahalesi",
+          "dab": "doğru; ilk müdahalede temas görünmüyor ama sonraki temas Yunus'un koşu frekansını bozuyor; bariz gol şansı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022365689353322779"
+          },
+          "source_dates": {
+            "dab": "2026-02-13"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Bedirhan'ın kırmızı kartı",
+          "dab": "doğru; faul ve kırmızı kart doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022371273616060504"
+          },
+          "source_dates": {
+            "dab": "2026-02-13"
+          },
+          "note": "Video alıntısı; 397 ile aynı pozisyon"
+        },
+        {
+          "minute": "45+",
+          "desc": "Abdülkerim–Umut Bozok mücadelesi",
+          "dab": "yanlış; ilk yarının son dakikasında ikili mücadelede ihlal yoktu; Bozok kaleciyle karşı karşıyayken hakem faul uydurdu",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022372905703645547"
+          },
+          "source_dates": {
+            "dab": "2026-02-13"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Eyüpspor–Galatasaray faul kararı",
+          "dab": "yanlış; uydurma faul",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2022378094544199863"
+          },
+          "source_dates": {
+            "dab": "2026-02-13"
+          },
+          "note": "Video alıntısı; 399 ile aynı pozisyon olabilir · Orta güvenli maç eşleşmesi"
+        }
+      ]
+    }
+  ]
+}

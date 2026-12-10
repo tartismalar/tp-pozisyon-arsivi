@@ -1,0 +1,91 @@
+{
+  "id": "2025-08-24-kayserispor-galatasaray",
+  "season": "2025-26",
+  "week": 3,
+  "date": "2025-08-24",
+  "kickoff_tr": "21:30",
+  "home": "Kayserispor",
+  "away": "Galatasaray",
+  "referee": "Alper Akarsu",
+  "var": "Davut Dakul Çelik, Serkan Çimen",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kayserispor – Galatasaray (24 Ağu) 0-4",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Osimhen'in şutu (göğüs kontrolü; gol olsa elle oynama gerekçesiyle iptal edilecek miydi)",
+      "dab": "gol olsa Alper Akarsu elle oynama gerekçesiyle iptal edecekti; omuz bile değil, göğüs kontrolü — şaka gibi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1959695363297751347"
+      },
+      "source_dates": {
+        "dab": "2025-08-24"
+      },
+      "note": "Gol iptali verilmedi, varsayımsal yorum",
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / el",
+      "oyuncu": "Osimhen",
+      "hukum": "yanlış",
+      "hukum_detay": "gol olsa elle oynama gerekçesiyle iptal edilecekti; omuz bile değil, göğüs kontrolü (varsayımsal)",
+      "url": "https://x.com/dabitnel/status/1959695363297751347",
+      "gonderi_tarihi": "2025-08-24 22:12",
+      "mac_tarihi": "2025-08-24",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın 2. golü öncesi Sane'nin rakibine faulü (top taça çıkıyor, taç sonrası gol)",
+      "dab": "atak başlangıç fazı devre dışı kalır, gol geçerli",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1959702819004383687"
+      },
+      "source_dates": {
+        "dab": "2025-08-24"
+      },
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "gol / faul",
+      "oyuncu": "Sané",
+      "hukum": "doğru",
+      "hukum_detay": "atak başlangıç fazı devre dışı kalır, gol geçerli",
+      "url": "https://x.com/dabitnel/status/1959702819004383687",
+      "gonderi_tarihi": "2025-08-24 22:42",
+      "mac_tarihi": "2025-08-24",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Torreira'nın yerde kaldığı, penaltı beklediği pozisyon",
+      "dab": "topa müdahale edemeyeceğini anlayınca temasla kendini çok basit yere bırakıyor; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1959706237500608631"
+      },
+      "source_dates": {
+        "dab": "2025-08-24"
+      },
+      "ev_sahibi": "Kayserispor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Torreira",
+      "hukum": "doğru",
+      "hukum_detay": "topa müdahale edemeyeceğini anlayınca temasla kendini yere bırakıyor; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1959706237500608631",
+      "gonderi_tarihi": "2025-08-24 22:55",
+      "mac_tarihi": "2025-08-24",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1959724483603775719",
+      "date": "2025-08-25",
+      "note": "Alıntı: @EfsaneFotospor 'Kayserispor–Galatasaray hakem kararları (3 pozisyon)' videosu"
+    }
+  ]
+}

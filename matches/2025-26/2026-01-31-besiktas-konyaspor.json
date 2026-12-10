@@ -1,0 +1,69 @@
+{
+  "id": "2026-01-31-besiktas-konyaspor",
+  "season": "2025-26",
+  "week": 20,
+  "date": "2026-01-31",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Konyaspor",
+  "referee": "Batuhan Kolak",
+  "var": "Davut Dakul Çelik, Mustafa Savranlar",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Konyaspor (31 Oca) 2-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Asllani'nin Deniz Türüç'e müdahalesi",
+      "dab": "kırmızı kart olmalıydı; hakem sarı bile göstermedi; VAR olmasaydı?",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2017669631830286536"
+      },
+      "source_dates": {
+        "dab": "2026-01-31"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Konyaspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Asllani, Deniz Türüç",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "hakem sarı bile göstermedi; VAR olmasaydı?",
+      "url": "https://x.com/dabitnel/status/2017669631830286536",
+      "gonderi_tarihi": "2026-01-31 21:41",
+      "mac_tarihi": "2026-01-31",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Asllani'nin kırmızı kartı",
+      "dab": "doğru; tartışmasız kırmızı kart",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2017677340180971804"
+      },
+      "source_dates": {
+        "dab": "2026-01-31"
+      },
+      "note": "Video alıntısı; 336 ile aynı pozisyon",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Konyaspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "tartışmasız kırmızı kart",
+      "url": "https://x.com/dabitnel/status/2017677340180971804",
+      "gonderi_tarihi": "2026-01-31 22:12",
+      "mac_tarihi": "2026-01-31",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2017677409202413782",
+      "date": "2026-01-31",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

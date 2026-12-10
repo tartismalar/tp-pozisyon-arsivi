@@ -1,0 +1,140 @@
+{
+  "id": "2025-10-19-fenerbahce-fatihkaragumruk",
+  "season": "2025-26",
+  "week": 9,
+  "date": "2025-10-19",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Fatih Karagümrük",
+  "referee": "Ali Şansalan",
+  "var": "Erkan Engin, Hakan Yemişken, Sinan Dereci",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Fatih Karagümrük (19 Eki) 2-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "ilk 5 dk",
+      "desc": "Çağlar'ın ilk 5 dakikadaki müdahalesi",
+      "dab": "sarı kart olmalıydı; net sarı kart gösterilmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1979957950471917809"
+      },
+      "source_dates": {
+        "dab": "2025-10-19"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Fatih Karagümrük",
+      "dakika": "ilk 5 dk",
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Çağlar",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "net sarı kart gösterilmedi",
+      "url": "https://x.com/dabitnel/status/1979957950471917809",
+      "gonderi_tarihi": "2025-10-19 20:08",
+      "mac_tarihi": "2025-10-19",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "ilk 5 dk",
+      "desc": "Roco'nun ilk 5 dakikadaki müdahalesi",
+      "dab": "sarı kart olmalıydı; net sarı kart gösterilmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1979957950471917809"
+      },
+      "source_dates": {
+        "dab": "2025-10-19"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Fatih Karagümrük",
+      "dakika": "ilk 5 dk",
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Roco",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "net sarı kart gösterilmedi",
+      "url": "https://x.com/dabitnel/status/1979957950471917809",
+      "gonderi_tarihi": "2025-10-19 20:08",
+      "mac_tarihi": "2025-10-19",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Nene'nin yerde kaldığı pozisyon",
+      "dab": "penaltı olmalıydı; VAR müdahalesi doğru; Ali Şansalan temas yok dedi ve devam ettirdi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1979961538325692901"
+      },
+      "source_dates": {
+        "dab": "2025-10-19"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Fatih Karagümrük",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nene",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "VAR müdahalesi doğru; Ali Şansalan temas yok dedi ve devam ettirdi",
+      "url": "https://x.com/dabitnel/status/1979961538325692901",
+      "gonderi_tarihi": "2025-10-19 20:23",
+      "mac_tarihi": "2025-10-19",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Karagümrük'ün iptal edilen golü",
+      "dab": "doğru; Atakan'ın omzu önde, iptal edilen gol kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1979982749806002289"
+      },
+      "source_dates": {
+        "dab": "2025-10-19"
+      },
+      "note": "Önceki 104 numaralı post tahmin, bu post sonucu doğruluyor",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Fatih Karagümrük",
+      "dakika": null,
+      "pozisyon_turu": "ofsayt",
+      "oyuncu": "Atakan",
+      "hukum": "doğru",
+      "hukum_detay": "Atakan'ın omzu önde, iptal edilen gol kararı doğru",
+      "url": "https://x.com/dabitnel/status/1979982749806002289",
+      "gonderi_tarihi": "2025-10-19 21:47",
+      "mac_tarihi": "2025-10-19",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Balkovec'in kırmızı kart gördüğü pozisyon",
+      "dab": "borderline; direkt kırmızı da desteklenirdi; Ali Şansalan 4. hakemin uyarısıyla 2. sarıyı verebildi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1979986384208196051"
+      },
+      "source_dates": {
+        "dab": "2025-10-19"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Fatih Karagümrük",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart (2. sarı)",
+      "oyuncu": "Balkovec",
+      "hukum": "borderline; direkt kırmızı da desteklenirdi",
+      "hukum_detay": "Ali Şansalan 4. hakemin uyarısıyla 2. sarıyı verebildi",
+      "url": "https://x.com/dabitnel/status/1979986384208196051",
+      "gonderi_tarihi": "2025-10-19 22:01",
+      "mac_tarihi": "2025-10-19",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1979973005095682378",
+      "date": "2025-10-19",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1979994468427120660",
+      "date": "2025-10-19",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

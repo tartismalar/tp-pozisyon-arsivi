@@ -1,0 +1,64 @@
+{
+  "id": "2026-02-28-kocaelispor-besiktas",
+  "season": "2025-26",
+  "week": 24,
+  "date": "2026-02-28",
+  "kickoff_tr": "16:00",
+  "home": "Kocaelispor",
+  "away": "Beşiktaş",
+  "referee": "Cihan Aydın",
+  "var": "Bülent Birincioğlu, Anıl Usta",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kocaelispor – Beşiktaş (28 Şub) 0-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "90+5'",
+      "desc": "Kocaelispor'un penaltı beklediği pozisyon",
+      "dab": "doğru; genişleme yok, el doğal konumda; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027765746328068431"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "note": "Aynı kullanıcı 11 dk sonra (459) görüşünü değiştirmiş",
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Beşiktaş",
+      "dakika": "90+5",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "genişleme yok, el doğal konumda; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2027765746328068431",
+      "gonderi_tarihi": "2026-02-28 18:20",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Murillo'nun eline temas eden top",
+      "dab": "penaltı olmalıydı; yorum olmakla birlikte bence penaltı; top uzaktan geliyor, oyuncunun elini toptan kaçırma şansı var",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027768515705409867"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "note": "458 numaralı postun ardından",
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": "Murillo",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "yorum olmakla birlikte bence penaltı; top uzaktan geliyor, oyuncunun elini toptan kaçırma şansı var",
+      "url": "https://x.com/dabitnel/status/2027768515705409867",
+      "gonderi_tarihi": "2026-02-28 18:31",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

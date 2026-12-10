@@ -1,0 +1,40 @@
+{
+  "id": "2026-02-22-besiktas-goztepe",
+  "season": "2025-26",
+  "week": 23,
+  "date": "2026-02-22",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Göztepe",
+  "referee": "Ozan Ergün",
+  "var": "Ömer Faruk Turtay, Candaş Elbil",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Göztepe (22 Şub) 4-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Beşiktaş'ın 3. golü",
+      "dab": "doğru; Beşiktaş'ın 3. golü öncesi ihlal yok; tek problem hakemin rakibin önünde kalması",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025637336185196565"
+      },
+      "source_dates": {
+        "dab": "2026-02-22"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Göztepe",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Beşiktaş'ın 3. golü öncesi ihlal yok; tek problem hakemin rakibin önünde kalması",
+      "url": "https://x.com/dabitnel/status/2025637336185196565",
+      "gonderi_tarihi": "2026-02-22 21:22",
+      "mac_tarihi": "2026-02-22",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

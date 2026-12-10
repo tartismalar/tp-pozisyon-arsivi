@@ -1,0 +1,96 @@
+{
+  "id": "2025-08-16-goztepe-fenerbahce",
+  "season": "2025-26",
+  "week": 2,
+  "date": "2025-08-16",
+  "kickoff_tr": "21:30",
+  "home": "Göztepe",
+  "away": "Fenerbahçe",
+  "referee": "Yasin Kol",
+  "var": "Onur Özütoprak, Serkan Çimen",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Göztepe – Fenerbahçe (16 Ağu) 0-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "3'",
+      "desc": "Amrabat'ın Janderson'a müdahalesi",
+      "dab": "penaltı olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956787690352873942"
+      },
+      "source_dates": {
+        "dab": "2025-08-16"
+      },
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Fenerbahçe",
+      "dakika": "3",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Amrabat, Janderson",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/1956787690352873942",
+      "gonderi_tarihi": "2025-08-16 21:38",
+      "mac_tarihi": "2025-08-16",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Duran'ın rakibine hareketi",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956797436439023705"
+      },
+      "source_dates": {
+        "dab": "2025-08-16"
+      },
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Duran",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/1956797436439023705",
+      "gonderi_tarihi": "2025-08-16 22:17",
+      "mac_tarihi": "2025-08-16",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "uzatma",
+      "desc": "Cenk Tosun'a yapılan müdahale; VAR müdahalesi (uzatmalardaki penaltı)",
+      "dab": "doğru; penaltı ve VAR müdahalesi doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1956814864904818694"
+      },
+      "source_dates": {
+        "dab": "2025-08-16"
+      },
+      "note": "Uzatma dakikası/penaltı bağlantısı, aynı kişinin 23:38 tarihli postundan ('uzatmalardaki penaltı') çıkarıldı; takım adı bu postta yok · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Fenerbahçe",
+      "dakika": "uzatma",
+      "pozisyon_turu": "penaltı / VAR müdahalesi",
+      "oyuncu": "Cenk Tosun",
+      "hukum": "doğru",
+      "hukum_detay": "penaltı ve VAR müdahalesi doğru",
+      "url": "https://x.com/dabitnel/status/1956814864904818694",
+      "gonderi_tarihi": "2025-08-16 23:26",
+      "mac_tarihi": "2025-08-16",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1956808418846482656",
+      "date": "2025-08-16",
+      "note": "Alıntı: @EfsaneFotospor 'Göztepe–Fenerbahçe ilk yarı hakem kararları' videosu (102 sn)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1956828459012858334",
+      "date": "2025-08-17",
+      "note": "Alıntı: @EfsaneFotospor 'Göztepe–Fenerbahçe ikinci yarı' videosu (125 sn)"
+    }
+  ]
+}

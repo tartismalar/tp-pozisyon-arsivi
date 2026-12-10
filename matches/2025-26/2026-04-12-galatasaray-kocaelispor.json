@@ -1,0 +1,241 @@
+{
+  "id": "2026-04-12-galatasaray-kocaelispor",
+  "season": "2025-26",
+  "week": 29,
+  "date": "2026-04-12",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Kocaelispor",
+  "referee": "Oğuzhan Çakır",
+  "var": "Adnan Deniz Kayatepe, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Kocaelispor (12 Nis) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Nonge–Davinson Sanchez mücadelesi",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043381526881038634"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nonge, Davinson Sanchez",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2043381526881038634",
+      "gonderi_tarihi": "2026-04-12 20:31",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Jacobs'un yerde kaldığı pozisyon",
+      "dab": "doğru; defans oyuncusu risk almış ama etkili bir itme ya da piston hareketi yok; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043387166298886285"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Jacobs",
+      "hukum": "doğru",
+      "hukum_detay": "defans oyuncusu risk almış ama etkili bir itme ya da piston hareketi yok; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2043387166298886285",
+      "gonderi_tarihi": "2026-04-12 20:53",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın golü",
+      "dab": "doğru; ilk bakışta ofsayt gibi geldi; teknolojiye güvenmek zorundayız, VAR ofsayt değil dedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043389014707761630"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "gol / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "ilk bakışta ofsayt gibi geldi; teknolojiye güvenmek zorundayız, VAR ofsayt değil dedi",
+      "url": "https://x.com/dabitnel/status/2043389014707761630",
+      "gonderi_tarihi": "2026-04-12 21:01",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Jacobs'un Serdar Dursun'u itmesi",
+      "dab": "penaltı olmalıydı; Jacobs'un Serdar Dursun'u ittiği pozisyon",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043398568564666724"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Jacobs, Serdar Dursun",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Jacobs'un Serdar Dursun'u ittiği pozisyon",
+      "url": "https://x.com/dabitnel/status/2043398568564666724",
+      "gonderi_tarihi": "2026-04-12 21:39",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın golü",
+      "dab": "doğru; teknoloji ofsayt değil dedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043400602051395812"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "note": "Video alıntısı; 660 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "gol / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "teknoloji ofsayt değil dedi",
+      "url": "https://x.com/dabitnel/status/2043400602051395812",
+      "gonderi_tarihi": "2026-04-12 21:47",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Nonge'nin pozisyonu",
+      "dab": "doğru; penaltı değil, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043401428828364881"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "note": "Video alıntısı; 658 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nonge",
+      "hukum": "doğru",
+      "hukum_detay": "penaltı değil, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2043401428828364881",
+      "gonderi_tarihi": "2026-04-12 21:50",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Kocaelispor'un golü",
+      "dab": "doğru; Kocaelispor'un golünde ofsayt yok; kaleci ile birlikte yardımcı hakeme yakın bir defans oyuncusu daha var",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043403232051954026"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "gol / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Kocaelispor'un golünde ofsayt yok; kaleci ile birlikte yardımcı hakeme yakın bir defans oyuncusu daha var",
+      "url": "https://x.com/dabitnel/status/2043403232051954026",
+      "gonderi_tarihi": "2026-04-12 21:57",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Jacobs'un yerde kaldığı pozisyon",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043404954690257241"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "note": "Video alıntısı; 659 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Jacobs",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2043404954690257241",
+      "gonderi_tarihi": "2026-04-12 22:04",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Serdar Dursun'un yerde kaldığı pozisyon",
+      "dab": "penaltı olmalıydı; Serdar Dursun'a yapılan müdahale penaltı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2043407451261632581"
+      },
+      "source_dates": {
+        "dab": "2026-04-12"
+      },
+      "note": "Video alıntısı; 661 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Serdar Dursun",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Serdar Dursun'a yapılan müdahale penaltı",
+      "url": "https://x.com/dabitnel/status/2043407451261632581",
+      "gonderi_tarihi": "2026-04-12 22:14",
+      "mac_tarihi": "2026-04-12",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2043400720603402361",
+      "date": "2026-04-12",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2043401517152043045",
+      "date": "2026-04-12",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2043405073527493039",
+      "date": "2026-04-12",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2043407573798326312",
+      "date": "2026-04-12",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

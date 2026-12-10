@@ -1,0 +1,41 @@
+{
+  "id": "2026-04-26-genclerbirligi-kocaelispor",
+  "season": "2025-26",
+  "week": 31,
+  "date": "2026-04-26",
+  "kickoff_tr": "14:30",
+  "home": "Gençlerbirliği",
+  "away": "Kocaelispor",
+  "referee": "Mehmet Türkmen",
+  "var": "Bülent Birincioğlu, Bersan Duran",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Gençlerbirliği – Kocaelispor (26 Nis) 1-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Gençlerbirliği'nin sayılmayan golü",
+      "dab": "doğru; kalecinin eliyle zemin arasına sıkıştırdığı top kontrolü altında sayılır; kalecinin kontrolündeki topa rakip müdahale edemez",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2048380507231072707"
+      },
+      "source_dates": {
+        "dab": "2026-04-26"
+      },
+      "note": "Video alıntısı",
+      "ev_sahibi": "Gençlerbirliği",
+      "deplasman": "Kocaelispor",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali",
+      "oyuncu": "kaleci",
+      "hukum": "doğru",
+      "hukum_detay": "kalecinin eliyle zemin arasına sıkıştırdığı top kontrolü altında sayılır; kalecinin kontrolündeki topa rakip müdahale edemez",
+      "url": "https://x.com/dabitnel/status/2048380507231072707",
+      "gonderi_tarihi": "2026-04-26 15:35",
+      "mac_tarihi": "2026-04-26",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

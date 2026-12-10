@@ -1,0 +1,68 @@
+{
+  "id": "2025-09-22-galatasaray-konyaspor",
+  "season": "2025-26",
+  "week": 6,
+  "date": "2025-09-22",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Konyaspor",
+  "referee": "Yasin Kol",
+  "var": "Ali Şansalan, Mehmet Salih Mazlum",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Konyaspor (22 Eyl) 3-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Torreira'nın rakibe müdahalesi",
+      "dab": "sarı kart olmalı, kırmızı olmaz; topuğu yerde, rakibin ayakkabısının üzerine basıyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1970173442038341939"
+      },
+      "source_dates": {
+        "dab": "2025-09-22"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Konyaspor",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Torreira",
+      "hukum": "sarı kart olmalı, kırmızı olmaz",
+      "hukum_detay": "topuğu yerde, rakibin ayakkabısının üzerine basıyor",
+      "url": "https://x.com/dabitnel/status/1970173442038341939",
+      "gonderi_tarihi": "2025-09-22 20:08",
+      "mac_tarihi": "2025-09-22",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "84'",
+      "desc": "Sallai'nin rakibi sol eliyle itmesi",
+      "dab": "penaltı olmalıydı; sol eliyle itme yorum olmakla birlikte bence penaltı; tek el itme olduğu için VAR karışamaz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1970203249845121311"
+      },
+      "source_dates": {
+        "dab": "2025-09-22"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Konyaspor",
+      "dakika": "84",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Sallai",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "sol eliyle itme yorum olmakla birlikte bence penaltı; tek el itme olduğu için VAR karışamaz",
+      "url": "https://x.com/dabitnel/status/1970203249845121311",
+      "gonderi_tarihi": "2025-09-22 22:07",
+      "mac_tarihi": "2025-09-22",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1970223143722909714",
+      "date": "2025-09-22",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

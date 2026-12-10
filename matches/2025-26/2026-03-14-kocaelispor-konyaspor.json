@@ -1,0 +1,40 @@
+{
+  "id": "2026-03-14-kocaelispor-konyaspor",
+  "season": "2025-26",
+  "week": 26,
+  "date": "2026-03-14",
+  "kickoff_tr": "13:30",
+  "home": "Kocaelispor",
+  "away": "Konyaspor",
+  "referee": "Cihan Aydın",
+  "var": "Davut Dakul Çelik, Osman Gökhan Bilir",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kocaelispor – Konyaspor (14 Mar) 1-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "son dakika",
+      "desc": "Konyaspor lehine verilen son dakika penaltısı",
+      "dab": "yanlış; yorum olmakla birlikte hatalı; kolda genişleme yok, mesafe yakın, doğal aksiyonda top ele temas ediyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032795254374474200"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Konyaspor",
+      "dakika": "son dakika",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "yorum olmakla birlikte hatalı; kolda genişleme yok, mesafe yakın, doğal aksiyonda top ele temas ediyor",
+      "url": "https://x.com/dabitnel/status/2032795254374474200",
+      "gonderi_tarihi": "2026-03-14 15:25",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

@@ -1,0 +1,31 @@
+{
+  "matches": [
+    {
+      "title": "Fenerbahçe – Trabzonspor (14 Eyl) 1-0",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Trabzonspor'un iptal edilen golü",
+          "dab": "yanlış; VAR müdahalesi yanlış; sahada faul verseydi saygı duyardım ama faul olduğunu düşünmüyorum",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1967263068704088212"
+          },
+          "source_dates": {
+            "dab": "2025-09-14"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Okay'ın Kerem'e müdahalesi",
+          "dab": "doğru; net kırmızı kart, VAR müdahalesi doğru; hakem bunu sahada nasıl değerlendiremez",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1967263575149564368"
+          },
+          "source_dates": {
+            "dab": "2025-09-14"
+          }
+        }
+      ]
+    }
+  ]
+}

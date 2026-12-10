@@ -1,0 +1,77 @@
+{
+  "matches": [
+    {
+      "title": "Trabzonspor – Beşiktaş (14 Ara) 3-3",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Orkun Kökçü'nün Serdar'a müdahalesi",
+          "dab": "doğru; borderline; VAR müdahale edemez; topuk yerde ayak üstüne müdahale sarı kartı destekler",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2000252046331822207"
+          },
+          "source_dates": {
+            "dab": "2025-12-14"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Toure'nin kırmızı kart gördüğü pozisyon",
+          "dab": "yanlış; VAR müdahalesi kesinlikle yanlış; güç transferi yok, bacak gergin görünmüyor, ciddi faullü oyundan söz etmek zor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2000262232308121685"
+          },
+          "source_dates": {
+            "dab": "2025-12-14"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Orkun Kökçü'nün pozisyonu",
+          "dab": "doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2000265350932549737"
+          },
+          "source_dates": {
+            "dab": "2025-12-14"
+          },
+          "note": "Video alıntısı; 216 ile aynı pozisyon"
+        },
+        {
+          "minute": "—",
+          "desc": "Toure'nin kırmızı kartı",
+          "dab": "yanlış; VAR müdahalesi yanlış",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2000268541220516109"
+          },
+          "source_dates": {
+            "dab": "2025-12-14"
+          },
+          "note": "Video alıntısı; 217 ile aynı pozisyon"
+        },
+        {
+          "minute": "uzatma",
+          "desc": "Djalo'nun Zubkov'a müdahalesi",
+          "dab": "2. sarıdan kırmızı kart olmalıydı; Djalo'nun Zubkov'a uzatmalardaki müdahalesi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2000280515585143108"
+          },
+          "source_dates": {
+            "dab": "2025-12-14"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Abraham'ın taç atışını engellemesi",
+          "dab": "2. sarı ve kırmızı kart olmalıydı; sarı kartı olan Abraham taç atışını engellemeye çalışıyor ve topa eliyle müdahale ediyor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2000285636117573832"
+          },
+          "source_dates": {
+            "dab": "2025-12-14"
+          }
+        }
+      ]
+    }
+  ]
+}

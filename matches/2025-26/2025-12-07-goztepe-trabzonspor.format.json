@@ -1,0 +1,32 @@
+{
+  "matches": [
+    {
+      "title": "Göztepe – Trabzonspor (7 Ara) 1-2",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Onana'nın sarı kart sonrası hakemi alkışlaması",
+          "dab": "oyundan atılmalıydı; sarı kart gördükten sonra hakemi protesto ederek alkışlıyor, hakem atmıyor",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1997755253719208318"
+          },
+          "source_dates": {
+            "dab": "2025-12-07"
+          },
+          "note": "Postta 'Onana'nın atılması gerektiği' açıkça yazmıyor; 'skandal' denilerek ifade ediliyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Batagov–Olaitan mücadelesi",
+          "dab": "penaltı olmalıydı; son anlarda yaşanan mücadele",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1997755622130061353"
+          },
+          "source_dates": {
+            "dab": "2025-12-07"
+          }
+        }
+      ]
+    }
+  ]
+}

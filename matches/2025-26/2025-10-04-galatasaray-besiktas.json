@@ -1,0 +1,173 @@
+{
+  "id": "2025-10-04-galatasaray-besiktas",
+  "season": "2025-26",
+  "week": 8,
+  "date": "2025-10-04",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Beşiktaş",
+  "referee": "Yasin Kol",
+  "var": "Ali Şansalan, Mehmet Salih Mazlum, Eren Özyemişcioğlu",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Beşiktaş (4 Eki) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Beşiktaş'ın golü öncesi Torreira–Orkun mücadelesi",
+      "dab": "doğru; Beşiktaş'ın golü öncesi Torreira–Orkun mücadelesinde ihlal yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1974523858163270007"
+      },
+      "source_dates": {
+        "dab": "2025-10-04"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": "Torreira, Orkun",
+      "hukum": "doğru",
+      "hukum_detay": "Beşiktaş'ın golü öncesi Torreira–Orkun mücadelesinde ihlal yok",
+      "url": "https://x.com/dabitnel/status/1974523858163270007",
+      "gonderi_tarihi": "2025-10-04 20:15",
+      "mac_tarihi": "2025-10-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Orkun Kökçü'nün Jakobs'a müdahalesi",
+      "dab": "sarı kart olmalıydı; Orkun Kökçü'nün Jakobs'a müdahalesi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1974529438818959581"
+      },
+      "source_dates": {
+        "dab": "2025-10-04"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Orkun Kökçü",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "Orkun Kökçü'nün Jakobs'a müdahalesi",
+      "url": "https://x.com/dabitnel/status/1974529438818959581",
+      "gonderi_tarihi": "2025-10-04 20:37",
+      "mac_tarihi": "2025-10-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Davinson'un Rafa Silva'ya müdahalesi",
+      "dab": "doğru; Davinson'un Rafa Silva'ya müdahalesi faul ve bariz gol şansı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1974529520578494704"
+      },
+      "source_dates": {
+        "dab": "2025-10-04"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart (bariz gol şansı)",
+      "oyuncu": "Davinson",
+      "hukum": "doğru",
+      "hukum_detay": "Davinson'un Rafa Silva'ya müdahalesi faul ve bariz gol şansı",
+      "url": "https://x.com/dabitnel/status/1974529520578494704",
+      "gonderi_tarihi": "2025-10-04 20:38",
+      "mac_tarihi": "2025-10-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Davinson Sanchez'in kırmızı kartı",
+      "dab": "doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1974539847202386356"
+      },
+      "source_dates": {
+        "dab": "2025-10-04"
+      },
+      "note": "Video alıntısı (@EfsaneFotospor); metin verdiği hüküm",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Davinson Sanchez",
+      "hukum": "doğru",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/1974539847202386356",
+      "gonderi_tarihi": "2025-10-04 21:19",
+      "mac_tarihi": "2025-10-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "El Bilal Toure'nin Sallai'ye müdahalesi",
+      "dab": "kırmızı kart olmalıydı; Sallai'ye bakarak bile isteye eliyle rakibin yüzüne hamle",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1974554676826902716"
+      },
+      "source_dates": {
+        "dab": "2025-10-04"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "El Bilal Toure",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "Sallai'ye bakarak bile isteye eliyle rakibin yüzüne hamle",
+      "url": "https://x.com/dabitnel/status/1974554676826902716",
+      "gonderi_tarihi": "2025-10-04 22:18",
+      "mac_tarihi": "2025-10-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Emirhan–Osimhen pozisyonu",
+      "dab": "ikisi de kırmızı kart görmeliydi; Emirhan kafasını kullanarak Osimhen'i itiyor, Osimhen Emirhan'ın çenesini sıkıyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1974559569432186922"
+      },
+      "source_dates": {
+        "dab": "2025-10-04"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Emirhan, Osimhen",
+      "hukum": "ikisi de kırmızı kart görmeliydi",
+      "hukum_detay": "Emirhan kafasını kullanarak Osimhen'i itiyor, Osimhen Emirhan'ın çenesini sıkıyor",
+      "url": "https://x.com/dabitnel/status/1974559569432186922",
+      "gonderi_tarihi": "2025-10-04 22:37",
+      "mac_tarihi": "2025-10-04",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Beşiktaş'ın 2. oyuncu değişikliğinde oyunun erken başlatılması",
+      "dab": "yanlış; 2. değişikliği beklemeden oyunu başlattı, sonra durdurup değişikliği yaptırdı; kural hatası değil hakemin hatası",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1974580003208921357"
+      },
+      "source_dates": {
+        "dab": "2025-10-04"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "diğer (oyuncu değişikliği/oyunun başlatılması)",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "2. değişikliği beklemeden oyunu başlattı, sonra durdurup değişikliği yaptırdı; kural hatası değil hakemin hatası",
+      "url": "https://x.com/dabitnel/status/1974580003208921357",
+      "gonderi_tarihi": "2025-10-04 23:58",
+      "mac_tarihi": "2025-10-04",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2025-12-20-eyupspor-fenerbahce",
+  "season": "2025-26",
+  "week": 17,
+  "date": "2025-12-20",
+  "kickoff_tr": "17:00",
+  "home": "Eyüpspor",
+  "away": "Fenerbahçe",
+  "referee": "Ali Yılmaz (hakem)",
+  "var": "Ferhan Kestanlıoğlu, Serkan Çimen",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Eyüpspor – Fenerbahçe (20 Ara) 0-3",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Thiam'ın Asensio tarafından çekilmesi",
+      "dab": "penaltı olmalıydı; Thiam'ın Asensio tarafından çekilmesi ihlal",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2002400903622476117"
+      },
+      "source_dates": {
+        "dab": "2025-12-20"
+      },
+      "ev_sahibi": "Eyüpspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Thiam, Asensio",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Thiam'ın Asensio tarafından çekilmesi ihlal",
+      "url": "https://x.com/dabitnel/status/2002400903622476117",
+      "gonderi_tarihi": "2025-12-20 18:29",
+      "mac_tarihi": "2025-12-20",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Thiam'ın yerde kaldığı pozisyon",
+      "dab": "penaltı olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2002408757389558049"
+      },
+      "source_dates": {
+        "dab": "2025-12-20"
+      },
+      "note": "Video alıntısı; 229 ile aynı pozisyon",
+      "ev_sahibi": "Eyüpspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Thiam",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2002408757389558049",
+      "gonderi_tarihi": "2025-12-20 19:00",
+      "mac_tarihi": "2025-12-20",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2002408796409270375",
+      "date": "2025-12-20",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

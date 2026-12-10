@@ -1,0 +1,65 @@
+{
+  "matches": [
+    {
+      "title": "Fenerbahçe – Fatih Karagümrük (19 Eki) 2-1",
+      "items": [
+        {
+          "minute": "ilk 5 dk",
+          "desc": "Çağlar'ın ilk 5 dakikadaki müdahalesi",
+          "dab": "sarı kart olmalıydı; net sarı kart gösterilmedi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1979957950471917809"
+          },
+          "source_dates": {
+            "dab": "2025-10-19"
+          }
+        },
+        {
+          "minute": "ilk 5 dk",
+          "desc": "Roco'nun ilk 5 dakikadaki müdahalesi",
+          "dab": "sarı kart olmalıydı; net sarı kart gösterilmedi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1979957950471917809"
+          },
+          "source_dates": {
+            "dab": "2025-10-19"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Nene'nin yerde kaldığı pozisyon",
+          "dab": "penaltı olmalıydı; VAR müdahalesi doğru; Ali Şansalan temas yok dedi ve devam ettirdi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1979961538325692901"
+          },
+          "source_dates": {
+            "dab": "2025-10-19"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Karagümrük'ün iptal edilen golü",
+          "dab": "doğru; Atakan'ın omzu önde, iptal edilen gol kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1979982749806002289"
+          },
+          "source_dates": {
+            "dab": "2025-10-19"
+          },
+          "note": "Önceki 104 numaralı post tahmin, bu post sonucu doğruluyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Balkovec'in kırmızı kart gördüğü pozisyon",
+          "dab": "borderline; direkt kırmızı da desteklenirdi; Ali Şansalan 4. hakemin uyarısıyla 2. sarıyı verebildi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1979986384208196051"
+          },
+          "source_dates": {
+            "dab": "2025-10-19"
+          }
+        }
+      ]
+    }
+  ]
+}

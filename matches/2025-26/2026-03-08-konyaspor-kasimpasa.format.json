@@ -1,0 +1,44 @@
+{
+  "matches": [
+    {
+      "title": "Konyaspor – Kasımpaşa (8 Mar) 1-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Kasımpaşa lehine verilen ilk penaltı",
+          "dab": "yanlış; Kasımpaşa lehine verilen ilk penaltı yanlış",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2030655120225006038"
+          },
+          "source_dates": {
+            "dab": "2026-03-08"
+          },
+          "note": "Aynı post iki kararı anlatıyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Konyaspor'un iptal edilen golü",
+          "dab": "yanlış; Konyaspor'un iptal edilen golünde ihlal yok",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2030655120225006038"
+          },
+          "source_dates": {
+            "dab": "2026-03-08"
+          },
+          "note": "Aynı post iki kararı anlatıyor"
+        },
+        {
+          "minute": "son dakika",
+          "desc": "Konyaspor'un son dakikada VAR müdahalesiyle iptal edilen penaltısı",
+          "dab": "yanlış; VAR açık bariz hata görmüş olamaz; Konyaspor aleyhine bütün kararlar",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2030683647481725286"
+          },
+          "source_dates": {
+            "dab": "2026-03-08"
+          }
+        }
+      ]
+    }
+  ]
+}

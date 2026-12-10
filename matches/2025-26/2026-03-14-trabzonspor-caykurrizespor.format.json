@@ -1,0 +1,32 @@
+{
+  "matches": [
+    {
+      "title": "Trabzonspor – Çaykur Rizespor (14 Mar) 1-0",
+      "items": [
+        {
+          "minute": "70'",
+          "desc": "Papanikolaou'nun Folcarelli'ye müdahalesi",
+          "dab": "kırmızı kart olmalıydı; hakem sarı kart verdi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032890695057387929"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          }
+        },
+        {
+          "minute": "70'",
+          "desc": "Papanikolaou'nun Folcarelli'ye müdahalesi",
+          "dab": "kırmızı kart olmalıydı; tartışmasız kırmızı kart",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032901067743121790"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          },
+          "note": "Video alıntısı; 558 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

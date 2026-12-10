@@ -1,0 +1,40 @@
+{
+  "id": "2025-11-09-fenerbahce-kayserispor",
+  "season": "2025-26",
+  "week": 12,
+  "date": "2025-11-09",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Kayserispor",
+  "referee": "Ozan Ergün",
+  "var": "Ömer Faruk Turtay, Hakan Yemişken, Ömer Tolga Güldibi",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Kayserispor (9 Kas) 4-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Assensio'nun rakibine ayak tabanıyla teması",
+      "dab": "kırmızı kart olmalıydı; rakibinin kafa-boyun bölgesine ayak tabanıyla temas, borderline; geçmişte benzer pozisyonda Diagne atılmıştı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1987578341549813960"
+      },
+      "source_dates": {
+        "dab": "2025-11-09"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kayserispor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Assensio",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "rakibinin kafa-boyun bölgesine ayak tabanıyla temas, borderline; geçmişte benzer pozisyonda Diagne atılmıştı",
+      "url": "https://x.com/dabitnel/status/1987578341549813960",
+      "gonderi_tarihi": "2025-11-09 20:49",
+      "mac_tarihi": "2025-11-09",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

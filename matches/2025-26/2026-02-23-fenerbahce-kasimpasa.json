@@ -1,0 +1,193 @@
+{
+  "id": "2026-02-23-fenerbahce-kasimpasa",
+  "season": "2025-26",
+  "week": 23,
+  "date": "2026-02-23",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Kasımpaşa",
+  "referee": "Yasin Kol",
+  "var": "Sarper Barış Saka, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Kasımpaşa (23 Şub) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Diabate'nin yerde kaldığı pozisyon",
+      "dab": "doğru; Nene ayağını öne uzatıyor, Diabate'nin savrulan ayağı Nene'ye temas ediyor; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025984813912494230"
+      },
+      "source_dates": {
+        "dab": "2026-02-23"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Diabate, Nene",
+      "hukum": "doğru",
+      "hukum_detay": "Nene ayağını öne uzatıyor, Diabate'nin savrulan ayağı Nene'ye temas ediyor; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2025984813912494230",
+      "gonderi_tarihi": "2026-02-23 20:23",
+      "mac_tarihi": "2026-02-23",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Nene'nin yerde kaldığı pozisyon",
+      "dab": "penaltı olmalıydı; Nene'nin yerde kaldığı pozisyon",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025988407554408805"
+      },
+      "source_dates": {
+        "dab": "2026-02-23"
+      },
+      "note": "Aynı kullanıcı 437'de farklı bir pozisyonu yorumlamış (Diabate)",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nene",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Nene'nin yerde kaldığı pozisyon",
+      "url": "https://x.com/dabitnel/status/2025988407554408805",
+      "gonderi_tarihi": "2026-02-23 20:37",
+      "mac_tarihi": "2026-02-23",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Nene'nin pozisyonu",
+      "dab": "penaltı olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025996371946287522"
+      },
+      "source_dates": {
+        "dab": "2026-02-23"
+      },
+      "note": "Video alıntısı; 438 ile aynı pozisyon",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nene",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2025996371946287522",
+      "gonderi_tarihi": "2026-02-23 21:09",
+      "mac_tarihi": "2026-02-23",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Nene'nin pozisyonu",
+      "dab": "penaltı olmalıydı; defans oyuncusunun sağ eli Nene'nin yüzüne de temas ediyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2026005890571092207"
+      },
+      "source_dates": {
+        "dab": "2026-02-23"
+      },
+      "note": "Video alıntısı",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nene",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "defans oyuncusunun sağ eli Nene'nin yüzüne de temas ediyor",
+      "url": "https://x.com/dabitnel/status/2026005890571092207",
+      "gonderi_tarihi": "2026-02-23 21:47",
+      "mac_tarihi": "2026-02-23",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Talisca'nın ceza sahasında rakibe faulü",
+      "dab": "faul olmalıydı; Talisca'nın ceza sahasında rakibe yaptığı faulü vermedi; hemen ardından Kasımpaşa 10 kişi kaldı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2026009850799341751"
+      },
+      "source_dates": {
+        "dab": "2026-02-23"
+      },
+      "note": "Takım adı yok; Yasin Kol, Talisca ve saatle eşleşti",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "faul / penaltı",
+      "oyuncu": "Talisca",
+      "hukum": "faul olmalıydı",
+      "hukum_detay": "Talisca'nın ceza sahasında rakibe yaptığı faulü vermedi; hemen ardından Kasımpaşa 10 kişi kaldı",
+      "url": "https://x.com/dabitnel/status/2026009850799341751",
+      "gonderi_tarihi": "2026-02-23 22:02",
+      "mac_tarihi": "2026-02-23",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin golü",
+      "dab": "doğru; ofsayt pozisyonundaki oyuncunun etkisi ve teması yok; gol doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2026019362423877956"
+      },
+      "source_dates": {
+        "dab": "2026-02-23"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "ofsayt / gol",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "ofsayt pozisyonundaki oyuncunun etkisi ve teması yok; gol doğru",
+      "url": "https://x.com/dabitnel/status/2026019362423877956",
+      "gonderi_tarihi": "2026-02-23 22:40",
+      "mac_tarihi": "2026-02-23",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fred'in maç bitiminde rakibi itmesi",
+      "dab": "sarı kart olmalıydı; maç bitiminde Yasin Kol'un gözü önünde Fred rakibini itiyor; hakem kafasını çeviriyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2026213358274285984"
+      },
+      "source_dates": {
+        "dab": "2026-02-24"
+      },
+      "note": "Ertesi gün (24 Şub) yayımlanmış",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kasımpaşa",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Fred",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "maç bitiminde Yasin Kol'un gözü önünde Fred rakibini itiyor; hakem kafasını çeviriyor",
+      "url": "https://x.com/dabitnel/status/2026213358274285984",
+      "gonderi_tarihi": "2026-02-24 11:31",
+      "mac_tarihi": "2026-02-23",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2025996480515862628",
+      "date": "2026-02-23",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2026009249805947278",
+      "date": "2026-02-23",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2026010279251787880",
+      "date": "2026-02-23",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

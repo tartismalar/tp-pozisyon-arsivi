@@ -1,0 +1,202 @@
+{
+  "id": "2026-03-08-fenerbahce-samsunspor",
+  "season": "2025-26",
+  "week": 25,
+  "date": "2026-03-08",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Samsunspor",
+  "referee": "Oğuzhan Çakır",
+  "var": "Abdullah Buğra Taşkınsoy, Mustafa Savranlar",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Samsunspor (8 Mar) 3-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Guendouzi'nin Tomasson'un ayağına basması",
+      "dab": "sarı kart olmalıydı; Guendouzi'nin Tomasson'un ayağına basması; net sarı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030693705259315395"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Guendouzi, Tomasson",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "Guendouzi'nin Tomasson'un ayağına basması; net sarı",
+      "url": "https://x.com/dabitnel/status/2030693705259315395",
+      "gonderi_tarihi": "2026-03-08 20:14",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "45+",
+      "desc": "Guendouzi'ye yapılan müdahale",
+      "dab": "faul olmalıydı; Samsunspor oyuncusu Guendouzi'nin omzuna kolunu koyup topuğuna basıyor; gol olsa VAR iptal ederdi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030704689377910894"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "note": "Karar olarak 'verilmedi' postta açıkça yazılmıyor; ifade tutarsızlık eleştirisi · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Samsunspor",
+      "dakika": "45+",
+      "pozisyon_turu": "faul / VAR müdahalesi",
+      "oyuncu": "Guendouzi",
+      "hukum": "faul olmalıydı",
+      "hukum_detay": "Samsunspor oyuncusu Guendouzi'nin omzuna kolunu koyup topuğuna basıyor; gol olsa VAR iptal ederdi",
+      "url": "https://x.com/dabitnel/status/2030704689377910894",
+      "gonderi_tarihi": "2026-03-08 20:58",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Oosterwolde'nin rakibini boğazından çekmesi",
+      "dab": "sarı kart olmalıydı; rakibini boğazından sarılarak çekmesi en az sarı kart",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030706157359120799"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Oosterwolde",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "rakibini boğazından sarılarak çekmesi en az sarı kart",
+      "url": "https://x.com/dabitnel/status/2030706157359120799",
+      "gonderi_tarihi": "2026-03-08 21:04",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "70'",
+      "desc": "Fenerbahçe'nin penaltı beklediği pozisyon",
+      "dab": "doğru; top oyuncunun önce dizine sonra yüzüne çarpıyor; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030714440258142244"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Samsunspor",
+      "dakika": "70",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "top oyuncunun önce dizine sonra yüzüne çarpıyor; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2030714440258142244",
+      "gonderi_tarihi": "2026-03-08 21:37",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fred'e yapılan faul",
+      "dab": "faul ve sarı kart olmalıydı; Fred'e yapılan faul verilmedi; Fred tepki gösterip itiraz ediyor, hakem kafasını çeviriyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030718824341712955"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "faul / sarı kart",
+      "oyuncu": "Fred",
+      "hukum": "faul ve sarı kart olmalıydı",
+      "hukum_detay": "Fred'e yapılan faul verilmedi; Fred tepki gösterip itiraz ediyor, hakem kafasını çeviriyor",
+      "url": "https://x.com/dabitnel/status/2030718824341712955",
+      "gonderi_tarihi": "2026-03-08 21:54",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin 3. golü",
+      "dab": "doğru; ofsayttaki oyuncu kalecinin görüşünü engellemiyor, topa hamle yapmıyor; gol doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030722642626400549"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "gol / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "ofsayttaki oyuncu kalecinin görüşünü engellemiyor, topa hamle yapmıyor; gol doğru",
+      "url": "https://x.com/dabitnel/status/2030722642626400549",
+      "gonderi_tarihi": "2026-03-08 22:09",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin 2. golü",
+      "dab": "doğru; ofsayt yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030726381240238203"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "gol / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "ofsayt yok",
+      "url": "https://x.com/dabitnel/status/2030726381240238203",
+      "gonderi_tarihi": "2026-03-08 22:24",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe'nin 3. golü",
+      "dab": "doğru; ofsayt yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030728665319793121"
+      },
+      "source_dates": {
+        "dab": "2026-03-08"
+      },
+      "note": "Video alıntısı; 521 ile aynı pozisyon",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Samsunspor",
+      "dakika": null,
+      "pozisyon_turu": "gol / ofsayt",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "ofsayt yok",
+      "url": "https://x.com/dabitnel/status/2030728665319793121",
+      "gonderi_tarihi": "2026-03-08 22:33",
+      "mac_tarihi": "2026-03-08",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2030728498092835108",
+      "date": "2026-03-08",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "2025-11-23-caykurrizespor-fenerbahce",
+  "season": "2025-26",
+  "week": 13,
+  "date": "2025-11-23",
+  "kickoff_tr": "20:00",
+  "home": "Çaykur Rizespor",
+  "away": "Fenerbahçe",
+  "referee": "Çağdaş Altay",
+  "var": "Özgür Yankaya, Anıl Usta",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Çaykur Rizespor – Fenerbahçe (23 Kas) 2-5",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Rizespor'un golü öncesi hava mücadelesi",
+      "dab": " doğru; Rizespor'un golü öncesi ihlal yok; ihlal olması için elin kolun yüze net temas etmesi gerekir",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1992641455836541137"
+      },
+      "source_dates": {
+        "dab": "2025-11-23"
+      },
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": null,
+      "hukum": " doğru",
+      "hukum_detay": "Rizespor'un golü öncesi ihlal yok; ihlal olması için elin kolun yüze net temas etmesi gerekir",
+      "url": "https://x.com/dabitnel/status/1992641455836541137",
+      "gonderi_tarihi": "2025-11-23 20:08",
+      "mac_tarihi": "2025-11-23",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Rizespor'un 2. golü öncesi serbest vuruşta topun Fred'in koluna teması",
+      "dab": "koşullu; top Fred'in açık dirseğine temas ettiyse karar doğru, kol kapalıyken temas edip dirsek sonradan açıldıysa yanlış; benim gördüğüm top omuz-kol arası bir bölgeye çarptı, dirsek sonradan açıldı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1992648197601120758"
+      },
+      "source_dates": {
+        "dab": "2025-11-23"
+      },
+      "note": "Verilen karar postta açıkça belirtilmiyor; hüküm koşullu · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "el",
+      "oyuncu": "Fred",
+      "hukum": "koşullu",
+      "hukum_detay": "top Fred'in açık dirseğine temas ettiyse karar doğru, kol kapalıyken temas edip dirsek sonradan açıldıysa yanlış; benim gördüğüm top omuz-kol arası bir bölgeye çarptı, dirsek sonradan açıldı",
+      "url": "https://x.com/dabitnel/status/1992648197601120758",
+      "gonderi_tarihi": "2025-11-23 20:35",
+      "mac_tarihi": "2025-11-23",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Rizespor–Fenerbahçe ilk gol öncesi pozisyon",
+      "dab": "doğru; ilk gol öncesi ihlal yok, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1992650368107659331"
+      },
+      "source_dates": {
+        "dab": "2025-11-23"
+      },
+      "note": "Video alıntısı",
+      "ev_sahibi": "Çaykur Rizespor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "ilk gol öncesi ihlal yok, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1992650368107659331",
+      "gonderi_tarihi": "2025-11-23 20:44",
+      "mac_tarihi": "2025-11-23",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1992650427675140129",
+      "date": "2025-11-23",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1992657485166256635",
+      "date": "2025-11-23",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "2025-11-09-kocaelispor-galatasaray",
+  "season": "2025-26",
+  "week": 12,
+  "date": "2025-11-09",
+  "kickoff_tr": "17:00",
+  "home": "Kocaelispor",
+  "away": "Galatasaray",
+  "referee": "Çağdaş Altay",
+  "var": "Ali Şansalan, Süleyman Özay, Mehmet Türkmen",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kocaelispor – Galatasaray (9 Kas) 1-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın iptal edilen golü",
+      "dab": "doğru; Sara ofsayt pozisyonunda, hem defans oyuncusunu hem kaleciyi etkiliyor; gol iptali doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1987549082186055895"
+      },
+      "source_dates": {
+        "dab": "2025-11-09"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "ofsayt / gol iptali",
+      "oyuncu": "Sara",
+      "hukum": "doğru",
+      "hukum_detay": "Sara ofsayt pozisyonunda, hem defans oyuncusunu hem kaleciyi etkiliyor; gol iptali doğru",
+      "url": "https://x.com/dabitnel/status/1987549082186055895",
+      "gonderi_tarihi": "2025-11-09 18:53",
+      "mac_tarihi": "2025-11-09",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Kocaelispor'un attığı gol",
+      "dab": " doğru; Kocaelispor'un golünde top kale vuruşundan ofsayt pozisyonundaki oyuncuya geliyor; kale vuruşundan ofsayt olmaz (gol geçerli)",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1987560454932087205"
+      },
+      "source_dates": {
+        "dab": "2025-11-09"
+      },
+      "note": "Post iki konuyu birlikte ele alıyor",
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "ofsayt / gol",
+      "oyuncu": null,
+      "hukum": " doğru",
+      "hukum_detay": "Kocaelispor'un golünde top kale vuruşundan ofsayt pozisyonundaki oyuncuya geliyor; kale vuruşundan ofsayt olmaz (gol geçerli)",
+      "url": "https://x.com/dabitnel/status/1987560454932087205",
+      "gonderi_tarihi": "2025-11-09 19:38",
+      "mac_tarihi": "2025-11-09",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın iptal edilen golü",
+      "dab": "doğru; Galatasaray'ın iptal edilen golünde sondan 2 savunma oyuncusundan çizgi çekilir; gol iptali doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1987560454932087205"
+      },
+      "source_dates": {
+        "dab": "2025-11-09"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "ofsayt / gol iptali",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Galatasaray'ın iptal edilen golünde sondan 2 savunma oyuncusundan çizgi çekilir; gol iptali doğru",
+      "url": "https://x.com/dabitnel/status/1987560454932087205",
+      "gonderi_tarihi": "2025-11-09 19:38",
+      "mac_tarihi": "2025-11-09",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "36'",
+      "desc": "Davinson'un çift kolla sarılarak düşürülmesi",
+      "dab": "penaltı olmalıydı; Davinson rakip ceza alanında 2 numaralı oyuncu tarafından çift kolla sarılarak düşürülüyor; VAR müdahale etmeliydi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1987570621874860171"
+      },
+      "source_dates": {
+        "dab": "2025-11-09"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Galatasaray",
+      "dakika": "36",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Davinson",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Davinson rakip ceza alanında 2 numaralı oyuncu tarafından çift kolla sarılarak düşürülüyor; VAR müdahale etmeliydi",
+      "url": "https://x.com/dabitnel/status/1987570621874860171",
+      "gonderi_tarihi": "2025-11-09 20:18",
+      "mac_tarihi": "2025-11-09",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın verilmeyen penaltısı",
+      "dab": "penaltı olmalıydı (verilmedi); post: 'Galatasaray'ın penaltısı verilmedi'",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1987579202145530202"
+      },
+      "source_dates": {
+        "dab": "2025-11-09"
+      },
+      "note": "Video alıntısı; 157'deki pozisyonla aynı olabilir",
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "penaltı olmalıydı (verilmedi)",
+      "hukum_detay": "post: 'Galatasaray'ın penaltısı verilmedi'",
+      "url": "https://x.com/dabitnel/status/1987579202145530202",
+      "gonderi_tarihi": "2025-11-09 20:53",
+      "mac_tarihi": "2025-11-09",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1987581600050090424",
+      "date": "2025-11-09",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/1987581721861144925",
+      "date": "2025-11-09",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "2026-04-17-fenerbahce-caykurrizespor",
+  "season": "2025-26",
+  "week": 30,
+  "date": "2026-04-17",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Çaykur Rizespor",
+  "referee": "Adnan Deniz Kayatepe",
+  "var": "Davut Dakul Çelik, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Çaykur Rizespor (17 Nis) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "3'",
+      "desc": "Nene'nin yerde kaldığı pozisyon",
+      "dab": "doğru; faul bile yok; sarı veya kırmızı kart kesinlikle olmaz; faul çalınsa bile dikkatsiz hareket sayılırdı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045190701365751889"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": "3",
+      "pozisyon_turu": "faul / sarı kart / kırmızı kart",
+      "oyuncu": "Nene",
+      "hukum": "doğru",
+      "hukum_detay": "faul bile yok; sarı veya kırmızı kart kesinlikle olmaz; faul çalınsa bile dikkatsiz hareket sayılırdı",
+      "url": "https://x.com/dabitnel/status/2045190701365751889",
+      "gonderi_tarihi": "2026-04-17 20:20",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "28'",
+      "desc": "Fenerbahçe'nin penaltı beklediği pozisyon",
+      "dab": "doğru; top oyuncunun ayağından sekip doğal pozisyondaki ve genişlememiş eline temas etti; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045194259913912532"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": "28",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "top oyuncunun ayağından sekip doğal pozisyondaki ve genişlememiş eline temas etti; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2045194259913912532",
+      "gonderi_tarihi": "2026-04-17 20:34",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Talisca–Olawoyin mücadelesi",
+      "dab": "doğru; ceza sahası dışında, ihlal yok; top hücum oyuncusunun eline temas ediyor, hakem görüp avantaj oynatıyor; doğru uygulama",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045200301628572072"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "faul / avantaj",
+      "oyuncu": "Talisca, Olawoyin",
+      "hukum": "doğru",
+      "hukum_detay": "ceza sahası dışında, ihlal yok; top hücum oyuncusunun eline temas ediyor, hakem görüp avantaj oynatıyor; doğru uygulama",
+      "url": "https://x.com/dabitnel/status/2045200301628572072",
+      "gonderi_tarihi": "2026-04-17 20:58",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "28'",
+      "desc": "Fenerbahçe'nin penaltı beklediği pozisyon",
+      "dab": "doğru; penaltı olmaz, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045200882640224525"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "note": "Video alıntısı; 675 ile aynı pozisyon",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": "28",
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "penaltı olmaz, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2045200882640224525",
+      "gonderi_tarihi": "2026-04-17 21:01",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Talisca'nın rakibe arkadan müdahalesi",
+      "dab": "sarı kart olmalıydı; Talisca'nın rakibe arkadan müdahalesi; topuk yerde, güç transferi yok; kırmızı olmaz; sarı bile verilmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045201568773894475"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Talisca",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "Talisca'nın rakibe arkadan müdahalesi; topuk yerde, güç transferi yok; kırmızı olmaz; sarı bile verilmedi",
+      "url": "https://x.com/dabitnel/status/2045201568773894475",
+      "gonderi_tarihi": "2026-04-17 21:03",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "45+",
+      "desc": "Çaykur Rizespor'un penaltı beklediği pozisyon",
+      "dab": "koşullu; Çağlar topa dokunduysa devam doğru; dokunmadıysa penaltı olurdu ama atak başlangıcında Kerem'e faul vardı, oyun faulle başlardı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045205606705881122"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "note": "Mevcut açılarla kesin hüküm verilmiyor",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": "45+",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Çağlar",
+      "hukum": "koşullu",
+      "hukum_detay": "Çağlar topa dokunduysa devam doğru; dokunmadıysa penaltı olurdu ama atak başlangıcında Kerem'e faul vardı, oyun faulle başlardı",
+      "url": "https://x.com/dabitnel/status/2045205606705881122",
+      "gonderi_tarihi": "2026-04-17 21:19",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Samet Akaydın'ın 2. sarıdan kırmızı kartı",
+      "dab": "doğru; 2. sarıdan kırmızı kart tartışmasız doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045211835670904923"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "note": "Takım adı yok; oyuncu ve saat ile eşleşti",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Samet Akaydın",
+      "hukum": "doğru",
+      "hukum_detay": "2. sarıdan kırmızı kart tartışmasız doğru",
+      "url": "https://x.com/dabitnel/status/2045211835670904923",
+      "gonderi_tarihi": "2026-04-17 21:44",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Talisca'nın ayağına vurulan pozisyon",
+      "dab": "doğru; Talisca önceliği aldı, topu indirirken Taylan Antalyalı dikkatsiz şekilde ayağına vurdu",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045212183462609374"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Talisca, Taylan Antalyalı",
+      "hukum": "doğru",
+      "hukum_detay": "Talisca önceliği aldı, topu indirirken Taylan Antalyalı dikkatsiz şekilde ayağına vurdu",
+      "url": "https://x.com/dabitnel/status/2045212183462609374",
+      "gonderi_tarihi": "2026-04-17 21:45",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "son dakika",
+      "desc": "Fenerbahçe'nin son dakikada yediği gol",
+      "dab": "doğru; Fenerbahçe'nin son dakikada yediği gol öncesi kaleciye ihlal yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045217820053516348"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": "son dakika",
+      "pozisyon_turu": "gol / faul",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Fenerbahçe'nin son dakikada yediği gol öncesi kaleciye ihlal yok",
+      "url": "https://x.com/dabitnel/status/2045217820053516348",
+      "gonderi_tarihi": "2026-04-17 22:08",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe lehine verilen penaltı",
+      "dab": "doğru; Fenerbahçe lehine verilen penaltı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045219609612062918"
+      },
+      "source_dates": {
+        "dab": "2026-04-17"
+      },
+      "note": "Video alıntısı; 681 ile aynı pozisyon",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "doğru",
+      "hukum_detay": "Fenerbahçe lehine verilen penaltı doğru",
+      "url": "https://x.com/dabitnel/status/2045219609612062918",
+      "gonderi_tarihi": "2026-04-17 22:15",
+      "mac_tarihi": "2026-04-17",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2045200778764169320",
+      "date": "2026-04-17",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2045219530339766673",
+      "date": "2026-04-17",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

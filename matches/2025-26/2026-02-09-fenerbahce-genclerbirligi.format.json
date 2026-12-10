@@ -1,0 +1,78 @@
+{
+  "matches": [
+    {
+      "title": "Fenerbahçe – Gençlerbirliği (9 Şub) 3-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Verilen el penaltısı",
+          "dab": "yanlış; beklenmeyen top, yakın mesafe; böyle penaltı olmaz; tecrübesiz VAR, yanlış müdahale",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020910747002269895"
+          },
+          "source_dates": {
+            "dab": "2026-02-09"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Fenerbahçe–Gençlerbirliği penaltı",
+          "dab": "yanlış; acemi VAR, yanlış penaltı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020918199772991560"
+          },
+          "source_dates": {
+            "dab": "2026-02-09"
+          },
+          "note": "Video alıntısı; 378 ile aynı pozisyon"
+        },
+        {
+          "minute": "—",
+          "desc": "Fenerbahçe–Gençlerbirliği penaltı",
+          "dab": "yanlış; acemi VAR, yanlış penaltı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020919070439162057"
+          },
+          "source_dates": {
+            "dab": "2026-02-09"
+          },
+          "note": "Video alıntısı; 379 ile aynı içerik, ikinci paylaşım"
+        },
+        {
+          "minute": "—",
+          "desc": "Oosterwolde–Koita mücadelesi",
+          "dab": "doğru; Koita eli hissedince çok basit kendini bırakıyor; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020927050626875583"
+          },
+          "source_dates": {
+            "dab": "2026-02-09"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Oosterwolde'nin Oğulcan'a müdahalesi",
+          "dab": "sarı kart olmalıydı; 2. sarıdan kırmızı kart olmalıydı; Oosterwolde'nin Oğulcan'a müdahalesi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020930664875556967"
+          },
+          "source_dates": {
+            "dab": "2026-02-09"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Koita'nın pozisyonu",
+          "dab": "doğru; penaltı değil, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2020935501377880406"
+          },
+          "source_dates": {
+            "dab": "2026-02-09"
+          },
+          "note": "Video alıntısı; 383 ile aynı pozisyon"
+        }
+      ]
+    }
+  ]
+}

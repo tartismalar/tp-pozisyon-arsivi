@@ -1,0 +1,31 @@
+{
+  "matches": [
+    {
+      "title": "Alanyaspor – Galatasaray (26 Eyl) 0-1",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Davinson–Ogundu mücadelesi",
+          "dab": "doğru; her iki oyuncu top için mücadele ediyor; kabul edilebilir temas, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1971637188799721489"
+          },
+          "source_dates": {
+            "dab": "2025-09-26"
+          }
+        },
+        {
+          "minute": "90+1'",
+          "desc": "Alanyaspor'un 90+1'de penaltı beklediği pozisyon",
+          "dab": "doğru; top Lemina'nın omzuna çarpıyor, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1971650217239044560"
+          },
+          "source_dates": {
+            "dab": "2025-09-26"
+          }
+        }
+      ]
+    }
+  ]
+}

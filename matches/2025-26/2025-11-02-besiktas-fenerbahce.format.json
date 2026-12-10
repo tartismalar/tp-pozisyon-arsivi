@@ -1,0 +1,78 @@
+{
+  "matches": [
+    {
+      "title": "Beşiktaş – Fenerbahçe (2 Kas) 2-3",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Osterwolde'nin Rafa Silva'ya müdahalesi",
+          "dab": "sarı kart olmalıydı; uyarı ile geçiştirilemez, net sarı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1985033351695159465"
+          },
+          "source_dates": {
+            "dab": "2025-11-02"
+          },
+          "note": "Postta 'Osterwolde' yazıyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Paulista–Kerem mücadelesi",
+          "dab": "doğru; Paulista net şekilde topa temas ediyor, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1985035011318300975"
+          },
+          "source_dates": {
+            "dab": "2025-11-02"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Orkun Kökçü'nün hareketi",
+          "dab": "kırmızı kart olmalıydı; net kırmızı kart",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1985036059948748964"
+          },
+          "source_dates": {
+            "dab": "2025-11-02"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Salih'in Kerem Aktürkoğlu'na müdahalesi",
+          "dab": "penaltı olmalıydı; net penaltı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1985041736956354731"
+          },
+          "source_dates": {
+            "dab": "2025-11-02"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Skriniar'ın dirseğine temas eden top",
+          "dab": "doğru; hava topu mücadelesinde dirseğine temas eden top, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1985060623579845072"
+          },
+          "source_dates": {
+            "dab": "2025-11-02"
+          },
+          "note": "Takım adı yok; Skriniar ve maç saatiyle eşleşti"
+        },
+        {
+          "minute": "son dakika",
+          "desc": "Gökhan'ın John Duran'ı itmesi",
+          "dab": "penaltı olmalıydı; Gökhan'ın Duran'ı ittiği pozisyon öncesi ofsayt değilse penaltı olmalıydı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1985062787643510991"
+          },
+          "source_dates": {
+            "dab": "2025-11-02"
+          },
+          "note": "Takım adı yok; oyuncular ve maç saatiyle eşleşti"
+        }
+      ]
+    }
+  ]
+}

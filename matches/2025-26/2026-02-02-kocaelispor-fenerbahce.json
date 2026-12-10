@@ -1,0 +1,164 @@
+{
+  "id": "2026-02-02-kocaelispor-fenerbahce",
+  "season": "2025-26",
+  "week": 20,
+  "date": "2026-02-02",
+  "kickoff_tr": "20:00",
+  "home": "Kocaelispor",
+  "away": "Fenerbahçe",
+  "referee": "Alper Akarsu",
+  "var": "Abdullah Buğra Taşkınsoy, Abdullah Bora Özkara",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kocaelispor – Fenerbahçe (2 Şub) 0-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Jaden'e yapılan faul",
+      "dab": "faul olmalıydı; Jaden'e yapılan faul verilmedi; hakem kararının altında ezilip şiddetli itirazlara kart gösteremedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018374364362641545"
+      },
+      "source_dates": {
+        "dab": "2026-02-02"
+      },
+      "note": "Takım adı yok; Jaden (Oosterwolde, Fenerbahçe) ve saat ile eşleşti",
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": "Jaden",
+      "hukum": "faul olmalıydı",
+      "hukum_detay": "Jaden'e yapılan faul verilmedi; hakem kararının altında ezilip şiddetli itirazlara kart gösteremedi",
+      "url": "https://x.com/dabitnel/status/2018374364362641545",
+      "gonderi_tarihi": "2026-02-02 20:22",
+      "mac_tarihi": "2026-02-02",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Talisca'nın elinin rakibin yüzüne teması",
+      "dab": "kırmızı kart olmaz; sarı kart; elin rakibin yüzüne teması en fazla elin kolun illegal kullanımı, karşılığı sarı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018380776597754320"
+      },
+      "source_dates": {
+        "dab": "2026-02-02"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Talisca",
+      "hukum": "kırmızı kart olmaz; sarı kart",
+      "hukum_detay": "elin rakibin yüzüne teması en fazla elin kolun illegal kullanımı, karşılığı sarı",
+      "url": "https://x.com/dabitnel/status/2018380776597754320",
+      "gonderi_tarihi": "2026-02-02 20:47",
+      "mac_tarihi": "2026-02-02",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Skriniar'ın tribünlere yaptığı hareket",
+      "dab": "kırmızı kart olmalıydı; tribünlere yaptığı hareket tartışmasız kırmızı; VAR karışmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018387140615319779"
+      },
+      "source_dates": {
+        "dab": "2026-02-02"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Skriniar",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "tribünlere yaptığı hareket tartışmasız kırmızı; VAR karışmalıydı",
+      "url": "https://x.com/dabitnel/status/2018387140615319779",
+      "gonderi_tarihi": "2026-02-02 21:12",
+      "mac_tarihi": "2026-02-02",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Alvarez'in gol sonrası rakibe hareketi",
+      "dab": "2. sarıdan kırmızı kart olmalıydı; sarı kartı olan Alvarez'in gol sonrası rakibe yaptığı hareket sarı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018389041499005405"
+      },
+      "source_dates": {
+        "dab": "2026-02-02"
+      },
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Alvarez",
+      "hukum": "2. sarıdan kırmızı kart olmalıydı",
+      "hukum_detay": "sarı kartı olan Alvarez'in gol sonrası rakibe yaptığı hareket sarı kart olmalıydı",
+      "url": "https://x.com/dabitnel/status/2018389041499005405",
+      "gonderi_tarihi": "2026-02-02 21:20",
+      "mac_tarihi": "2026-02-02",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Talisca'nın pozisyonu",
+      "dab": "doğru; Talisca'nın müdahalesi kırmızı kart olmaz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018391544248578390"
+      },
+      "source_dates": {
+        "dab": "2026-02-02"
+      },
+      "note": "Video alıntısı; 347 ile aynı pozisyon; hüküm 'kırmızı kart olmaz'",
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Talisca",
+      "hukum": "doğru",
+      "hukum_detay": "Talisca'nın müdahalesi kırmızı kart olmaz",
+      "url": "https://x.com/dabitnel/status/2018391544248578390",
+      "gonderi_tarihi": "2026-02-02 21:30",
+      "mac_tarihi": "2026-02-02",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Skriniar'ın pozisyonu",
+      "dab": "kırmızı kart olmalıydı; tartışmasız kırmızı; VAR'ın karışmaması skandal",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2018392677193048328"
+      },
+      "source_dates": {
+        "dab": "2026-02-02"
+      },
+      "note": "Video alıntısı; 348 ile aynı pozisyon",
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": null,
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "tartışmasız kırmızı; VAR'ın karışmaması skandal",
+      "url": "https://x.com/dabitnel/status/2018392677193048328",
+      "gonderi_tarihi": "2026-02-02 21:34",
+      "mac_tarihi": "2026-02-02",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2018391637668302865",
+      "date": "2026-02-02",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2018392841924280479",
+      "date": "2026-02-02",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

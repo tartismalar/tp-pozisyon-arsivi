@@ -1,0 +1,56 @@
+{
+  "matches": [
+    {
+      "title": "Göztepe – Alanyaspor (14 Mar) 2-2",
+      "items": [
+        {
+          "minute": "7'",
+          "desc": "Göztepe lehine verilen penaltı",
+          "dab": "yanlış; Asen Albayrak dışında kim verirse yerden yere vurulurdu",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032872507217150364"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Göztepe lehine verilen penaltı",
+          "dab": "yanlış; Göztepe lehine verilen penaltı kararı hatalı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032912410655469662"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          },
+          "note": "Aynı post üç kararı anlatıyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Alanyaspor golü öncesi faul kararı",
+          "dab": "yanlış; Alanyaspor golü öncesi faul kararı hatalı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032912410655469662"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          },
+          "note": "Aynı post üç kararı anlatıyor"
+        },
+        {
+          "minute": "—",
+          "desc": "Göztepe'nin 2. golü öncesi faul",
+          "dab": "gol iptal edilmeliydi; Göztepe 2. golü öncesi net faul var; VAR izleme tavsiyesine rağmen karar değişmedi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2032912410655469662"
+          },
+          "source_dates": {
+            "dab": "2026-03-14"
+          },
+          "note": "Aynı post üç kararı anlatıyor"
+        }
+      ]
+    }
+  ]
+}

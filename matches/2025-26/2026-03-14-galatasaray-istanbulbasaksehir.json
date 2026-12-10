@@ -1,0 +1,92 @@
+{
+  "id": "2026-03-14-galatasaray-istanbulbasaksehir",
+  "season": "2025-26",
+  "week": 26,
+  "date": "2026-03-14",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "İstanbul Başakşehir",
+  "referee": "Batuhan Kolak",
+  "var": "Abdullah Buğra Taşkınsoy, Mehmet Kısal",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – İstanbul Başakşehir (14 Mar) 3-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Ebosele'nin 2. sarı kartı",
+      "dab": "yanlış; net bir ayağa basma değil, sıyırma; hatalı sarı kart",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032885744675500164"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "İstanbul Başakşehir",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Ebosele",
+      "hukum": "yanlış",
+      "hukum_detay": "net bir ayağa basma değil, sıyırma; hatalı sarı kart",
+      "url": "https://x.com/dabitnel/status/2032885744675500164",
+      "gonderi_tarihi": "2026-03-14 21:25",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "İbrahim Çağlar Uyarcan'ın ofsayt bayrağı kaldırdığı gol",
+      "dab": "yanlış; yardımcı hakem nizami gol için ofsayt bayrağı kaldırdı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032892026396520548"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "note": "Postta hangi gol olduğu yazmıyor · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "İstanbul Başakşehir",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / ofsayt",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "yardımcı hakem nizami gol için ofsayt bayrağı kaldırdı",
+      "url": "https://x.com/dabitnel/status/2032892026396520548",
+      "gonderi_tarihi": "2026-03-14 21:50",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Ebosele'nin atılması",
+      "dab": "yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032893020530471393"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "note": "Video alıntısı; 557 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "İstanbul Başakşehir",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Ebosele",
+      "hukum": "yanlış",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2032893020530471393",
+      "gonderi_tarihi": "2026-03-14 21:54",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2032892875181003034",
+      "date": "2026-03-14",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

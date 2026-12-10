@@ -1,0 +1,109 @@
+{
+  "id": "2026-03-14-goztepe-alanyaspor",
+  "season": "2025-26",
+  "week": 26,
+  "date": "2026-03-14",
+  "kickoff_tr": "20:00",
+  "home": "Göztepe",
+  "away": "Alanyaspor",
+  "referee": "Asen Albayrak",
+  "var": "Özer Özden, Candaş Elbil",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Göztepe – Alanyaspor (14 Mar) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "7'",
+      "desc": "Göztepe lehine verilen penaltı",
+      "dab": "yanlış; Asen Albayrak dışında kim verirse yerden yere vurulurdu",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032872507217150364"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Alanyaspor",
+      "dakika": "7",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "Asen Albayrak dışında kim verirse yerden yere vurulurdu",
+      "url": "https://x.com/dabitnel/status/2032872507217150364",
+      "gonderi_tarihi": "2026-03-14 20:32",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Göztepe lehine verilen penaltı",
+      "dab": "yanlış; Göztepe lehine verilen penaltı kararı hatalı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032912410655469662"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "note": "Aynı post üç kararı anlatıyor",
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "Göztepe lehine verilen penaltı kararı hatalı",
+      "url": "https://x.com/dabitnel/status/2032912410655469662",
+      "gonderi_tarihi": "2026-03-14 23:11",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Alanyaspor golü öncesi faul kararı",
+      "dab": "yanlış; Alanyaspor golü öncesi faul kararı hatalı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032912410655469662"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "note": "Aynı post üç kararı anlatıyor",
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "gol / faul",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "Alanyaspor golü öncesi faul kararı hatalı",
+      "url": "https://x.com/dabitnel/status/2032912410655469662",
+      "gonderi_tarihi": "2026-03-14 23:11",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Göztepe'nin 2. golü öncesi faul",
+      "dab": "gol iptal edilmeliydi; Göztepe 2. golü öncesi net faul var; VAR izleme tavsiyesine rağmen karar değişmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2032912410655469662"
+      },
+      "source_dates": {
+        "dab": "2026-03-14"
+      },
+      "note": "Aynı post üç kararı anlatıyor",
+      "ev_sahibi": "Göztepe",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "gol iptali / faul / VAR",
+      "oyuncu": null,
+      "hukum": "gol iptal edilmeliydi",
+      "hukum_detay": "Göztepe 2. golü öncesi net faul var; VAR izleme tavsiyesine rağmen karar değişmedi",
+      "url": "https://x.com/dabitnel/status/2032912410655469662",
+      "gonderi_tarihi": "2026-03-14 23:11",
+      "mac_tarihi": "2026-03-14",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

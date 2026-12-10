@@ -1,0 +1,32 @@
+{
+  "matches": [
+    {
+      "title": "Antalyaspor – Beşiktaş (8 Kas) 1-3",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Cengiz'in şutu Hüseyin'in eline çarpıyor",
+          "dab": "doğru; Cengiz'in şutunda Hüseyin'in eline temas eden top, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1987228454891180140"
+          },
+          "source_dates": {
+            "dab": "2025-11-08"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Beşiktaş'ın penaltı beklediği pozisyon",
+          "dab": "doğru; Beşiktaş'ın penaltı beklediği pozisyonda devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1987238716667044302"
+          },
+          "source_dates": {
+            "dab": "2025-11-08"
+          },
+          "note": "Video alıntısı; 153 ile aynı pozisyon olabilir"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2026-02-22-gaziantep-trabzonspor",
+  "season": "2025-26",
+  "week": 23,
+  "date": "2026-02-22",
+  "kickoff_tr": "16:00",
+  "home": "Gaziantep FK",
+  "away": "Trabzonspor",
+  "referee": "Çağdaş Altay",
+  "var": "Cihan Aydın, Mustafa Savranlar",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Gaziantep FK – Trabzonspor (22 Şub) 1-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Trabzonspor'un Onuachu ile bulduğu 2. gol",
+      "dab": "doğru; kalecinin önünde sıçrayan oyuncunun kaleciye etkisi yok; kaleci topu başından sonuna görüyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025565389145395477"
+      },
+      "source_dates": {
+        "dab": "2026-02-22"
+      },
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "gol / ofsayt",
+      "oyuncu": "Onuachu",
+      "hukum": "doğru",
+      "hukum_detay": "kalecinin önünde sıçrayan oyuncunun kaleciye etkisi yok; kaleci topu başından sonuna görüyor",
+      "url": "https://x.com/dabitnel/status/2025565389145395477",
+      "gonderi_tarihi": "2026-02-22 16:36",
+      "mac_tarihi": "2026-02-22",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Trabzonspor'un Onuachu golü",
+      "dab": "doğru; gol kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2025576734079197448"
+      },
+      "source_dates": {
+        "dab": "2026-02-22"
+      },
+      "note": "Video alıntısı; 432 ile aynı pozisyon",
+      "ev_sahibi": "Gaziantep FK",
+      "deplasman": "Trabzonspor",
+      "dakika": null,
+      "pozisyon_turu": "gol / ofsayt",
+      "oyuncu": "Onuachu",
+      "hukum": "doğru",
+      "hukum_detay": "gol kararı doğru",
+      "url": "https://x.com/dabitnel/status/2025576734079197448",
+      "gonderi_tarihi": "2026-02-22 17:21",
+      "mac_tarihi": "2026-02-22",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2025576638675591635",
+      "date": "2026-02-22",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

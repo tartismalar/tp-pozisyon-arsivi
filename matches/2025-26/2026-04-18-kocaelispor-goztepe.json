@@ -1,0 +1,41 @@
+{
+  "id": "2026-04-18-kocaelispor-goztepe",
+  "season": "2025-26",
+  "week": 30,
+  "date": "2026-04-18",
+  "kickoff_tr": "17:00",
+  "home": "Kocaelispor",
+  "away": "Göztepe",
+  "referee": "Ali Yılmaz (hakem)",
+  "var": "Onur Özütoprak, Mustafa Savranlar",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Kocaelispor – Göztepe (18 Nis) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "son dakika",
+      "desc": "Kocaelispor–Göztepe maçında son dakikada verilen penaltı",
+      "dab": "yanlış; kesinlikle yanlış",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2045768710506402094"
+      },
+      "source_dates": {
+        "dab": "2026-04-19"
+      },
+      "note": "Aynı post iki maçı anlatıyor",
+      "ev_sahibi": "Kocaelispor",
+      "deplasman": "Göztepe",
+      "dakika": "son dakika",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "kesinlikle yanlış",
+      "url": "https://x.com/dabitnel/status/2045768710506402094",
+      "gonderi_tarihi": "2026-04-19 10:37",
+      "mac_tarihi": "2026-04-18",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

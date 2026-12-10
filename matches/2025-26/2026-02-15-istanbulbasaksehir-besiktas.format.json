@@ -1,0 +1,56 @@
+{
+  "matches": [
+    {
+      "title": "İstanbul Başakşehir – Beşiktaş (15 Şub) 2-3",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Ömer Ali'nin Rashica'ya müdahalesi",
+          "dab": "sarı kart olmalıydı; Ömer Ali'nin Rashica'ya müdahalesi iki kere sarı; Mehmet Türkmen oralı olmadı; ilk yarı sarı kartsız bitti",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2023092991230132465"
+          },
+          "source_dates": {
+            "dab": "2026-02-15"
+          }
+        },
+        {
+          "minute": "50'",
+          "desc": "Djalo'nun eline temas eden top (50')",
+          "dab": "doğru; el kapalı, genişleme yok; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2023099820161036439"
+          },
+          "source_dates": {
+            "dab": "2026-02-15"
+          },
+          "note": "Aynı post iki pozisyonu anlatıyor"
+        },
+        {
+          "minute": "50'",
+          "desc": "Selke'nin yerde kaldığı pozisyon (50')",
+          "dab": "doğru; ikili mücadele, devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2023099820161036439"
+          },
+          "source_dates": {
+            "dab": "2026-02-15"
+          },
+          "note": "Aynı post iki pozisyonu anlatıyor"
+        },
+        {
+          "minute": "50'",
+          "desc": "50. dakikadaki iki penaltı pozisyonu",
+          "dab": "doğru; devam kararları doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2023111525171630232"
+          },
+          "source_dates": {
+            "dab": "2026-02-15"
+          },
+          "note": "Video alıntısı; 412 ile aynı pozisyonlar"
+        }
+      ]
+    }
+  ]
+}

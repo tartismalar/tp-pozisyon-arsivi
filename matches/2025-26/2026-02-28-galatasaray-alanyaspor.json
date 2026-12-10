@@ -1,0 +1,231 @@
+{
+  "id": "2026-02-28-galatasaray-alanyaspor",
+  "season": "2025-26",
+  "week": 24,
+  "date": "2026-02-28",
+  "kickoff_tr": "20:00",
+  "home": "Galatasaray",
+  "away": "Alanyaspor",
+  "referee": "Ali Şansalan",
+  "var": "Halil Umut Meler, Ceyhun Sesigüzel",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Alanyaspor (28 Şub) 3-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Osimhen'in pozisyonu",
+      "dab": "penaltı olmalıydı; Osimhen önceliği aldı, topa da vurdu; defans oyuncusu geç kalan ve dikkatsiz",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027810978751004806"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Osimhen",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Osimhen önceliği aldı, topa da vurdu; defans oyuncusu geç kalan ve dikkatsiz",
+      "url": "https://x.com/dabitnel/status/2027810978751004806",
+      "gonderi_tarihi": "2026-02-28 21:19",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Mounie'nin Davinson Sanchez'e müdahalesi",
+      "dab": "kırmızı kart olmalıydı; müdahale sınırların çok üzerinde",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027815105900245319"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "note": "Postta 'Mounue' yazıyor",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Mounie, Davinson Sanchez",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "müdahale sınırların çok üzerinde",
+      "url": "https://x.com/dabitnel/status/2027815105900245319",
+      "gonderi_tarihi": "2026-02-28 21:36",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Singo'nun sarı kart gördüğü pozisyon",
+      "dab": "kırmızı kart olmalıydı; sarı kart gördüğü pozisyon",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027822208383406320"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Singo",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "sarı kart gördüğü pozisyon",
+      "url": "https://x.com/dabitnel/status/2027822208383406320",
+      "gonderi_tarihi": "2026-02-28 22:04",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Osimhen'in pozisyonu",
+      "dab": "penaltı olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027826648607760751"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "note": "Video alıntısı; 461 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Osimhen",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2027826648607760751",
+      "gonderi_tarihi": "2026-02-28 22:22",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Mounie'nin pozisyonu",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027829111071096932"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "note": "Video alıntısı; 462 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Mounie",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2027829111071096932",
+      "gonderi_tarihi": "2026-02-28 22:31",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Boey'in gol sonrası köşe gönderini tekmelemesi",
+      "dab": "sarı kart olmalıydı; ilk golden sonra köşe gönderini tekmeledi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027830403440976305"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "note": "Aynı post iki oyuncuyu anlatıyor",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Boey",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "ilk golden sonra köşe gönderini tekmeledi",
+      "url": "https://x.com/dabitnel/status/2027830403440976305",
+      "gonderi_tarihi": "2026-02-28 22:36",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Torreira'nın gol sonrası tribüne tırmanması",
+      "dab": "sarı kart olmalıydı; ikinci golden sonra tribünlere tırmandı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027830403440976305"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "note": "Aynı post iki oyuncuyu anlatıyor",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Torreira",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "ikinci golden sonra tribünlere tırmandı",
+      "url": "https://x.com/dabitnel/status/2027830403440976305",
+      "gonderi_tarihi": "2026-02-28 22:36",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Singo'nun pozisyonu",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2027830894443303281"
+      },
+      "source_dates": {
+        "dab": "2026-02-28"
+      },
+      "note": "Video alıntısı; 463 ile aynı pozisyon",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Singo",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2027830894443303281",
+      "gonderi_tarihi": "2026-02-28 22:38",
+      "mac_tarihi": "2026-02-28",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2027826523093271016",
+      "date": "2026-02-28",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2027826574104428923",
+      "date": "2026-02-28",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2027828872155136061",
+      "date": "2026-02-28",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2027828920846860588",
+      "date": "2026-02-28",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2027830735793508736",
+      "date": "2026-02-28",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2027830785844056390",
+      "date": "2026-02-28",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

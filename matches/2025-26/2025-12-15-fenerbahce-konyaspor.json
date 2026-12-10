@@ -1,0 +1,63 @@
+{
+  "id": "2025-12-15-fenerbahce-konyaspor",
+  "season": "2025-26",
+  "week": 16,
+  "date": "2025-12-15",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Konyaspor",
+  "referee": "Ozan Ergün",
+  "var": "Sarper Barış Saka, İbrahim Çağlar Uyarcan",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Konyaspor (15 Ara) 4-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Uğurcan'ın Jhon Duran'a müdahalesi",
+      "dab": "doğru; Uğurcan'ın Duran'a geç kalınmış müdahalesi penaltı; VAR müdahalesi doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2000619068710117392"
+      },
+      "source_dates": {
+        "dab": "2025-12-15"
+      },
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Konyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Uğurcan, Jhon Duran",
+      "hukum": "doğru",
+      "hukum_detay": "Uğurcan'ın Duran'a geç kalınmış müdahalesi penaltı; VAR müdahalesi doğru",
+      "url": "https://x.com/dabitnel/status/2000619068710117392",
+      "gonderi_tarihi": "2025-12-15 20:28",
+      "mac_tarihi": "2025-12-15",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Jhon Duran pozisyonu",
+      "dab": "doğru; penaltı doğru karar",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2000634387646607434"
+      },
+      "source_dates": {
+        "dab": "2025-12-15"
+      },
+      "note": "Video alıntısı; 224 ile aynı pozisyon",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Konyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Jhon Duran",
+      "hukum": "doğru",
+      "hukum_detay": "penaltı doğru karar",
+      "url": "https://x.com/dabitnel/status/2000634387646607434",
+      "gonderi_tarihi": "2025-12-15 21:29",
+      "mac_tarihi": "2025-12-15",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

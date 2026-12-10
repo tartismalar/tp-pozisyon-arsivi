@@ -1,0 +1,70 @@
+{
+  "id": "2025-08-31-alanyaspor-besiktas",
+  "season": "2025-26",
+  "week": 4,
+  "date": "2025-08-31",
+  "kickoff_tr": "21:30",
+  "home": "Alanyaspor",
+  "away": "Beşiktaş",
+  "referee": "Kadir Sağlam",
+  "var": "Alper Çetin, Anıl Usta",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Alanyaspor – Beşiktaş (31 Ağu) 2-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Alanyaspor'un kazandığı penaltı; Djalo'nun bariz gol şansını engellemesi",
+      "dab": "kırmızı kart olmalıydı; Alanyaspor'un kazandığı penaltı, Djalo bariz gol şansını engelledi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1962236729189884170"
+      },
+      "source_dates": {
+        "dab": "2025-08-31"
+      },
+      "note": "İlk versiyon; 6 dk sonra düzeltilmiş benzer post var (aynı pozisyon, Cuesta cümlesi değişik)",
+      "ev_sahibi": "Alanyaspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart (bariz gol şansı)",
+      "oyuncu": "Djalo",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "Alanyaspor'un kazandığı penaltı, Djalo bariz gol şansını engelledi",
+      "url": "https://x.com/dabitnel/status/1962236729189884170",
+      "gonderi_tarihi": "2025-08-31 22:31",
+      "mac_tarihi": "2025-08-31",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Alanyaspor'un kazandığı penaltı; Djalo'nun bariz gol şansını engellemesi",
+      "dab": "kırmızı kart olmalıydı; Alanyaspor'un kazandığı penaltı, Djalo bariz gol şansını engelledi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1962238223783981204"
+      },
+      "source_dates": {
+        "dab": "2025-08-31"
+      },
+      "note": "Düzeltilmiş versiyon (12 numaralı postun 6 dk sonrası)",
+      "ev_sahibi": "Alanyaspor",
+      "deplasman": "Beşiktaş",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart (bariz gol şansı)",
+      "oyuncu": "Djalo",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "Alanyaspor'un kazandığı penaltı, Djalo bariz gol şansını engelledi",
+      "url": "https://x.com/dabitnel/status/1962238223783981204",
+      "gonderi_tarihi": "2025-08-31 22:37",
+      "mac_tarihi": "2025-08-31",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1962267453821448435",
+      "date": "2025-09-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

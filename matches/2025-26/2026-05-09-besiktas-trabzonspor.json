@@ -1,0 +1,40 @@
+{
+  "id": "2026-05-09-besiktas-trabzonspor",
+  "season": "2025-26",
+  "week": 33,
+  "date": "2026-05-09",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Trabzonspor",
+  "referee": "Oğuzhan Çakır",
+  "var": "Erkan Engin, Osman Gökhan Bilir, Oğuzhan Aksu",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Trabzonspor (9 May) 1-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "44'",
+      "desc": "Olaitan'ın yerde kaldığı pozisyon",
+      "dab": "doğru; herhangi bir ihlal yok; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2053208722487283829"
+      },
+      "source_dates": {
+        "dab": "2026-05-09"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Trabzonspor",
+      "dakika": "44",
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Olaitan",
+      "hukum": "doğru",
+      "hukum_detay": "herhangi bir ihlal yok; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2053208722487283829",
+      "gonderi_tarihi": "2026-05-09 23:21",
+      "mac_tarihi": "2026-05-09",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": []
+}

@@ -1,0 +1,90 @@
+{
+  "matches": [
+    {
+      "title": "Galatasaray – Antalyaspor (9 May) 4-2",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Osimhen'e yapılan müdahale",
+          "dab": "penaltı olmalıydı; Osimhen'e yapılan müdahale",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2053172074806379002"
+          },
+          "source_dates": {
+            "dab": "2026-05-09"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Osimhen'in yerde kaldığı pozisyon",
+          "dab": "penaltı olmalıydı; ilk yarıdaki müdahale",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2053181665875304730"
+          },
+          "source_dates": {
+            "dab": "2026-05-09"
+          },
+          "note": "Video alıntısı; 759 ile aynı pozisyon olabilir"
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray lehine verilen penaltı",
+          "dab": "yanlış; çok basit (soft) penaltı; devam kararı daha doğru olurdu",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2053185365960184056"
+          },
+          "source_dates": {
+            "dab": "2026-05-09"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın 3. golü",
+          "dab": "doğru; Galatasaray'ın 3. golünde ofsayt yok",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2053186710784061570"
+          },
+          "source_dates": {
+            "dab": "2026-05-09"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın 1. golü",
+          "dab": "doğru; coğrafi olarak ofsayt ama etki yok",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2053187188066574375"
+          },
+          "source_dates": {
+            "dab": "2026-05-09"
+          },
+          "note": "Video alıntısı"
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray lehine verilen penaltı",
+          "dab": "yanlış; devam kararı daha doğru olurdu",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2053196923918598597"
+          },
+          "source_dates": {
+            "dab": "2026-05-09"
+          },
+          "note": "Video alıntısı ('soft penaltı'); 763 ile aynı pozisyon"
+        },
+        {
+          "minute": "—",
+          "desc": "Yunus Akgün'e yapılan müdahale",
+          "dab": "kırmızı kart olmalıydı; faul ve bariz gol şansı; VAR müdahale etmeliydi; öncesinde Lemina'nın müdahalesi faul/sarı ama atak başlangıç fazı devre dışı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2053362455070322967"
+          },
+          "source_dates": {
+            "dab": "2026-05-10"
+          },
+          "note": "Ertesi gün (10 Mayıs) yayımlanmış"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "id": "2026-03-07-besiktas-galatasaray",
+  "season": "2025-26",
+  "week": 25,
+  "date": "2026-03-07",
+  "kickoff_tr": "20:00",
+  "home": "Beşiktaş",
+  "away": "Galatasaray",
+  "referee": "Ozan Ergün",
+  "var": "Ömer Faruk Turtay, Gökhan Barcın",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Beşiktaş – Galatasaray (7 Mar) 0-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Murillo'nun Barış Alper'in ayağına basması",
+      "dab": "sarı kart olmalıydı; Murillo Barış Alper'in ayağına bastı; net sarı verilmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030332706182082691"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Murillo, Barış Alper Yılmaz",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "Murillo Barış Alper'in ayağına bastı; net sarı verilmedi",
+      "url": "https://x.com/dabitnel/status/2030332706182082691",
+      "gonderi_tarihi": "2026-03-07 20:20",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "16'",
+      "desc": "Sallai'nin kayarak arkadan müdahalesi",
+      "dab": "sarı kart olmalıydı; kayarak arkadan yaptığı müdahalede sarı verilmedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030332946771534313"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": "16",
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Sallai",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "kayarak arkadan yaptığı müdahalede sarı verilmedi",
+      "url": "https://x.com/dabitnel/status/2030332946771534313",
+      "gonderi_tarihi": "2026-03-07 20:21",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "21'",
+      "desc": "Barış Alper Yılmaz'ın yerde kaldığı pozisyon",
+      "dab": "doğru; Barış Alper topa basıp dengesini kaybediyor; sonraki temas kaçınılmaz; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030334497674158500"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": "21",
+      "pozisyon_turu": "faul",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "doğru",
+      "hukum_detay": "Barış Alper topa basıp dengesini kaybediyor; sonraki temas kaçınılmaz; devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2030334497674158500",
+      "gonderi_tarihi": "2026-03-07 20:27",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Sané'nin rakibe müdahalesi",
+      "dab": "kırmızı kart olmalıydı; borderline; ayakta şekil bozukluğu var, bileğe müdahale",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030335668660973743"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Sané",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "borderline; ayakta şekil bozukluğu var, bileğe müdahale",
+      "url": "https://x.com/dabitnel/status/2030335668660973743",
+      "gonderi_tarihi": "2026-03-07 20:31",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Osimhen–Ersin mücadelesi",
+      "dab": "doğru; topuk yerde; sarı kart doğru karar",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030340923893150154"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Osimhen, Ersin",
+      "hukum": "doğru",
+      "hukum_detay": "topuk yerde; sarı kart doğru karar",
+      "url": "https://x.com/dabitnel/status/2030340923893150154",
+      "gonderi_tarihi": "2026-03-07 20:52",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "45+2'",
+      "desc": "Osimhen'in ayağına basılan pozisyon",
+      "dab": "sarı kart olmalıydı; Osimhen'in ayağına basıldı; hakem faul bile vermedi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030342309108126208"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": "45+2",
+      "pozisyon_turu": "sarı kart",
+      "oyuncu": "Osimhen",
+      "hukum": "sarı kart olmalıydı",
+      "hukum_detay": "Osimhen'in ayağına basıldı; hakem faul bile vermedi",
+      "url": "https://x.com/dabitnel/status/2030342309108126208",
+      "gonderi_tarihi": "2026-03-07 20:58",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Barış Alper Yılmaz'ın penaltı beklediği pozisyon",
+      "dab": "doğru; devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030342719097225644"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "note": "Video alıntısı",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Barış Alper Yılmaz",
+      "hukum": "doğru",
+      "hukum_detay": "devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2030342719097225644",
+      "gonderi_tarihi": "2026-03-07 21:00",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Sané'nin pozisyonu",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030345691294245295"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "note": "Video alıntısı; 499 ile aynı pozisyon",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Sané",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2030345691294245295",
+      "gonderi_tarihi": "2026-03-07 21:11",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Osimhen'in düdük sonrası topu kaleye vurması",
+      "dab": "2. sarıdan kırmızı kart olmalıydı; düdükten sonra topu kaleye doğru vurdu",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030347675397165191"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "ikinci sarı / kırmızı kart",
+      "oyuncu": "Osimhen",
+      "hukum": "2. sarıdan kırmızı kart olmalıydı",
+      "hukum_detay": "düdükten sonra topu kaleye doğru vurdu",
+      "url": "https://x.com/dabitnel/status/2030347675397165191",
+      "gonderi_tarihi": "2026-03-07 21:19",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Sané'nin ilk sarı kart gördüğü pozisyon",
+      "dab": "kırmızı kart olmalıydı; Sané'nin ilk sarı kart gördüğü pozisyon, kırmızı gördüğü pozisyondan daha net kırmızıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030349607192936893"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "sarı kart / kırmızı kart",
+      "oyuncu": "Sané",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": "Sané'nin ilk sarı kart gördüğü pozisyon, kırmızı gördüğü pozisyondan daha net kırmızıydı",
+      "url": "https://x.com/dabitnel/status/2030349607192936893",
+      "gonderi_tarihi": "2026-03-07 21:27",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Abdülkerim'in koluna temas eden top",
+      "dab": "doğru; kol tamamen kapalı; penaltı olmaz, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030351650641072622"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "el / penaltı",
+      "oyuncu": "Abdülkerim",
+      "hukum": "doğru",
+      "hukum_detay": "kol tamamen kapalı; penaltı olmaz, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/2030351650641072622",
+      "gonderi_tarihi": "2026-03-07 21:35",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Osimhen'in pozisyonu",
+      "dab": "kırmızı kart olmalıydı",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2030354689364049969"
+      },
+      "source_dates": {
+        "dab": "2026-03-07"
+      },
+      "note": "Video alıntısı; 504 ile aynı pozisyon",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Galatasaray",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart",
+      "oyuncu": "Osimhen",
+      "hukum": "kırmızı kart olmalıydı",
+      "hukum_detay": null,
+      "url": "https://x.com/dabitnel/status/2030354689364049969",
+      "gonderi_tarihi": "2026-03-07 21:47",
+      "mac_tarihi": "2026-03-07",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2030342627598455169",
+      "date": "2026-03-07",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2030345506224820697",
+      "date": "2026-03-07",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2030354605763088742",
+      "date": "2026-03-07",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

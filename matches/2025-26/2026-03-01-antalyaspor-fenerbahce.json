@@ -1,0 +1,125 @@
+{
+  "id": "2026-03-01-antalyaspor-fenerbahce",
+  "season": "2025-26",
+  "week": 24,
+  "date": "2026-03-01",
+  "kickoff_tr": "20:00",
+  "home": "Antalyaspor",
+  "away": "Fenerbahçe",
+  "referee": "Alper Akarsu",
+  "var": "Atilla Karaoğlan, Suat Güz",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Antalyaspor – Fenerbahçe (1 Mar) 2-2",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Alper Akarsu'nun aynı dakikada verdiği ve vermediği faul",
+      "dab": "yanlış; aynı dakikada verilmeyen ve verilen faul arasındaki tutarsızlık",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2028157512130678816"
+      },
+      "source_dates": {
+        "dab": "2026-03-01"
+      },
+      "note": "Pozisyon/oyuncu/dakika belirtilmemiş; hüküm postun ifadesinden çıkarıldı · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Antalyaspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "aynı dakikada verilmeyen ve verilen faul arasındaki tutarsızlık",
+      "url": "https://x.com/dabitnel/status/2028157512130678816",
+      "gonderi_tarihi": "2026-03-01 20:16",
+      "mac_tarihi": "2026-03-01",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Paal–Mert Müldür mücadelesi",
+      "dab": "penaltı olmalıydı; Paal, Müldür'ün orada olduğunu bilerek ayağına basıp topa müdahale şansını engelliyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2028175189708583304"
+      },
+      "source_dates": {
+        "dab": "2026-03-01"
+      },
+      "ev_sahibi": "Antalyaspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Paal, Mert Müldür",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "Paal, Müldür'ün orada olduğunu bilerek ayağına basıp topa müdahale şansını engelliyor",
+      "url": "https://x.com/dabitnel/status/2028175189708583304",
+      "gonderi_tarihi": "2026-03-01 21:27",
+      "mac_tarihi": "2026-03-01",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Alper Akarsu'nun 'topun faul yaptığı' pozisyon",
+      "dab": "yanlış; top faul yapar mı? Alper Akarsu'ya göre yaptı (ironi)",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2028175839926382808"
+      },
+      "source_dates": {
+        "dab": "2026-03-01"
+      },
+      "note": "Video alıntısı; hüküm ironik ifadeden çıkarıldı · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Antalyaspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "top faul yapar mı? Alper Akarsu'ya göre yaptı (ironi)",
+      "url": "https://x.com/dabitnel/status/2028175839926382808",
+      "gonderi_tarihi": "2026-03-01 21:29",
+      "mac_tarihi": "2026-03-01",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Mert Müldür'ün ayağına basılan pozisyon",
+      "dab": "penaltı olmalıydı; ayağına basma",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2028181443977912802"
+      },
+      "source_dates": {
+        "dab": "2026-03-01"
+      },
+      "note": "Video alıntısı; 473 ile aynı pozisyon",
+      "ev_sahibi": "Antalyaspor",
+      "deplasman": "Fenerbahçe",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Mert Müldür",
+      "hukum": "penaltı olmalıydı",
+      "hukum_detay": "ayağına basma",
+      "url": "https://x.com/dabitnel/status/2028181443977912802",
+      "gonderi_tarihi": "2026-03-01 21:51",
+      "mac_tarihi": "2026-03-01",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2028175632669061505",
+      "date": "2026-03-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2028175678298869909",
+      "date": "2026-03-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    },
+    {
+      "url": "https://x.com/dabitnel/status/2028181237500727320",
+      "date": "2026-03-01",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

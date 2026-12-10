@@ -1,0 +1,47 @@
+{
+  "id": "2025-09-28-fenerbahce-antalyaspor",
+  "season": "2025-26",
+  "week": 7,
+  "date": "2025-09-28",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Antalyaspor",
+  "referee": "Ali Yılmaz (hakem)",
+  "var": "Özgür Yankaya, Ceyhun Sesigüzel, Adnan Deniz Kayatepe",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Antalyaspor (28 Eyl) 2-0",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Nene'ye müdahale; verilen penaltı",
+      "dab": "doğru; Nene topun çarptığı kafasını tutuyor; defans oyuncusunun ayağı rakibin omuz-göğüs-boyun bölgesine temas ediyor",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1972371714714821062"
+      },
+      "source_dates": {
+        "dab": "2025-09-28"
+      },
+      "note": "Takım adı yok; Nene (Fenerbahçe) ve maç saatiyle eşleşti",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Antalyaspor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Nene",
+      "hukum": "doğru",
+      "hukum_detay": "Nene topun çarptığı kafasını tutuyor; defans oyuncusunun ayağı rakibin omuz-göğüs-boyun bölgesine temas ediyor",
+      "url": "https://x.com/dabitnel/status/1972371714714821062",
+      "gonderi_tarihi": "2025-09-28 21:43",
+      "mac_tarihi": "2025-09-28",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1972385354985750656",
+      "date": "2025-09-28",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

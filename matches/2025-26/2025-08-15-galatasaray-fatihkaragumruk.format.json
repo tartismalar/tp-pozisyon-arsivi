@@ -1,0 +1,44 @@
+{
+  "matches": [
+    {
+      "title": "Galatasaray – Fatih Karagümrük (15 Ağu) 3-0",
+      "items": [
+        {
+          "minute": "—",
+          "desc": "Rakibe müdahale; VAR müdahalesi sonrası kırmızı kart",
+          "dab": "hedef tamamen rakip, gergin ayak, bacakta şekil bozukluğu; VAR müdahalesi ve kırmızı kart doğru karar",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956429366365225348"
+          },
+          "source_dates": {
+            "dab": "2025-08-15"
+          },
+          "note": "Postta takım adı yok; eşleşme: o gün tek maç + maç saati (21:54) + aynı gece GS–FKG video yorumu"
+        },
+        {
+          "minute": "35'",
+          "desc": "Ceza alanı içinde topun Berkay'ın eline temas etmesi",
+          "dab": "beklenmeyen top, doğal aksiyon içinde ele temas; devam kararı doğru",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956433352090608126"
+          },
+          "source_dates": {
+            "dab": "2025-08-15"
+          }
+        },
+        {
+          "minute": "—",
+          "desc": "Galatasaray'ın golü öncesi Barış Alper Yılmaz'ın rakibinin yüzüne elle müdahalesi",
+          "dab": "faul olmalı, gol iptal edilmeli, Barış Alper sarı kart görmeliydi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/1956439272577450232"
+          },
+          "source_dates": {
+            "dab": "2025-08-15"
+          },
+          "note": "Hangi gol olduğu postta belirtilmemiş"
+        }
+      ]
+    }
+  ]
+}

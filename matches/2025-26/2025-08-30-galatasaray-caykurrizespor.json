@@ -1,0 +1,91 @@
+{
+  "id": "2025-08-30-galatasaray-caykurrizespor",
+  "season": "2025-26",
+  "week": 4,
+  "date": "2025-08-30",
+  "kickoff_tr": "21:30",
+  "home": "Galatasaray",
+  "away": "Çaykur Rizespor",
+  "referee": "Ali Yılmaz (hakem)",
+  "var": "Onur Özütoprak, Deniz Caner Özaral",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Galatasaray – Çaykur Rizespor (30 Ağu) 3-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Osimhen'in yerde kaldığı pozisyon; bariz gol şansı/kırmızı kart tartışması",
+      "dab": "doğru; kırmızı değil sarı kart doğru karar; top kaleye doğru değil",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1961879926275035509"
+      },
+      "source_dates": {
+        "dab": "2025-08-30"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "kırmızı kart (bariz gol şansı)",
+      "oyuncu": "Osimhen",
+      "hukum": "doğru",
+      "hukum_detay": "kırmızı değil sarı kart doğru karar; top kaleye doğru değil",
+      "url": "https://x.com/dabitnel/status/1961879926275035509",
+      "gonderi_tarihi": "2025-08-30 22:53",
+      "mac_tarihi": "2025-08-30",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Davinson Sanchez'in yerde kaldığı, penaltı beklentisi olan pozisyon",
+      "dab": "doğru; ihlal yok, devam kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1961883434340524489"
+      },
+      "source_dates": {
+        "dab": "2025-08-30"
+      },
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "penaltı",
+      "oyuncu": "Davinson Sanchez",
+      "hukum": "doğru",
+      "hukum_detay": "ihlal yok, devam kararı doğru",
+      "url": "https://x.com/dabitnel/status/1961883434340524489",
+      "gonderi_tarihi": "2025-08-30 23:07",
+      "mac_tarihi": "2025-08-30",
+      "eslesme_guveni": "yüksek"
+    },
+    {
+      "minute": "—",
+      "desc": "Galatasaray'ın golleri öncesi Sallai'nin rakibe müdahalesi iddiası",
+      "dab": "doğru; Galatasaray'ın attığı 3 gol öncesi Sallai'nin rakibe ihlali yok, gol kararı doğru",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/1961889095682081273"
+      },
+      "source_dates": {
+        "dab": "2025-08-30"
+      },
+      "note": "Post '3 gol' diyor; hangi gol(ler) olduğu belirtilmemiş",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Çaykur Rizespor",
+      "dakika": null,
+      "pozisyon_turu": "gol",
+      "oyuncu": "Sallai",
+      "hukum": "doğru",
+      "hukum_detay": "Galatasaray'ın attığı 3 gol öncesi Sallai'nin rakibe ihlali yok, gol kararı doğru",
+      "url": "https://x.com/dabitnel/status/1961889095682081273",
+      "gonderi_tarihi": "2025-08-30 23:29",
+      "mac_tarihi": "2025-08-30",
+      "eslesme_guveni": "yüksek"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/1961906207762870636",
+      "date": "2025-08-31",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}

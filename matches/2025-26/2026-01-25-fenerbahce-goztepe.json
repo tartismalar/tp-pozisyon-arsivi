@@ -1,0 +1,70 @@
+{
+  "id": "2026-01-25-fenerbahce-goztepe",
+  "season": "2025-26",
+  "week": 19,
+  "date": "2026-01-25",
+  "kickoff_tr": "20:00",
+  "home": "Fenerbahçe",
+  "away": "Göztepe",
+  "referee": "Cihan Aydın",
+  "var": "Ömer Faruk Turtay, Suat Güz",
+  "fixture_source": "https://tr.wikipedia.org/wiki/2025-26_S%C3%BCper_Lig_ma%C3%A7lar%C4%B1",
+  "title": "Fenerbahçe – Göztepe (25 Oca) 1-1",
+  "commentator": "dab",
+  "handle": "dabitnel",
+  "items": [
+    {
+      "minute": "—",
+      "desc": "Skriniar'ın yerde kaldığı pozisyon; verilen faul",
+      "dab": "yanlış; Skriniar'ın yerde kaldığı pozisyonda ihlal yok; Göztepe 2'ye 1 pozisyondayken hakem faul düdüğüyle atağı kesti",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2015474534581678134"
+      },
+      "source_dates": {
+        "dab": "2026-01-25"
+      },
+      "note": "Postun başı kesik ('da Skriniar'ın...'); Skriniar ve saat ile eşleşti",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Göztepe",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": "Skriniar",
+      "hukum": "yanlış",
+      "hukum_detay": "Skriniar'ın yerde kaldığı pozisyonda ihlal yok; Göztepe 2'ye 1 pozisyondayken hakem faul düdüğüyle atağı kesti",
+      "url": "https://x.com/dabitnel/status/2015474534581678134",
+      "gonderi_tarihi": "2026-01-25 20:19",
+      "mac_tarihi": "2026-01-25",
+      "eslesme_guveni": "orta"
+    },
+    {
+      "minute": "—",
+      "desc": "Fenerbahçe–Göztepe faul kararı",
+      "dab": "yanlış; faulle uzaktan yakından alakası yok",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2015495271107420449"
+      },
+      "source_dates": {
+        "dab": "2026-01-25"
+      },
+      "note": "Video alıntısı; 325 ile aynı pozisyon olabilir · Orta güvenli maç eşleşmesi",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Göztepe",
+      "dakika": null,
+      "pozisyon_turu": "faul",
+      "oyuncu": null,
+      "hukum": "yanlış",
+      "hukum_detay": "faulle uzaktan yakından alakası yok",
+      "url": "https://x.com/dabitnel/status/2015495271107420449",
+      "gonderi_tarihi": "2026-01-25 21:41",
+      "mac_tarihi": "2026-01-25",
+      "eslesme_guveni": "orta"
+    }
+  ],
+  "dab_video_sources": [
+    {
+      "url": "https://x.com/dabitnel/status/2015495304494157861",
+      "date": "2026-01-25",
+      "note": "Alıntı: @EfsaneFotospor hakem kararları videosu; video içeriği çıkarılmadı (transkripsiyon yok)"
+    }
+  ]
+}
