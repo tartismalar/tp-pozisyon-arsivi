@@ -2,7 +2,7 @@
   "lig": "super-lig",
   "sezon": "2026-27",
   "hafta": 15,
-  "guncelleme": "2026-12-10T12:07:00+03:00",
+  "guncelleme": "2026-12-11T11:58:00+03:00",
   "maclar": [
     {
       "tarih": "2026-12-11",
@@ -15,12 +15,14 @@
         "Mücahid Adem Çelebi"
       ],
       "dorduncu": "Ömer Tolga Güldibi",
-      "var": null,
-      "avar": null,
+      "var": "Sarper Barış Saka",
+      "avar": "Abdullah Bora Özkara",
       "kaynaklar": {
         "hakem": "https://x.com/MHK_Resmi/status/2130952561507111305",
         "yardimcilar": "https://x.com/MHK_Resmi/status/2130952561507111305",
-        "dorduncu": "https://x.com/MHK_Resmi/status/2130952561507111305"
+        "dorduncu": "https://x.com/MHK_Resmi/status/2130952561507111305",
+        "var": "https://x.com/MHK_Resmi/status/2131312601464184839",
+        "avar": "https://x.com/MHK_Resmi/status/2131312601464184839"
       }
     },
     {
