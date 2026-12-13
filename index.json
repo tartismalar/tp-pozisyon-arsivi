@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:01:40+03:00",
+  "updated_at": "2026-12-13T10:15:00+03:00",
   "matches": [
     {
       "id": "2026-10-30-konyaspor-galatasaray",
@@ -138,6 +138,12 @@
       "date": "2026-12-06",
       "title": "Trabzonspor – Çorum FK (6 Ara)",
       "file": "matches/2026-12-06-trabzonspor-corum.json"
+    },
+    {
+      "id": "2026-12-12-eyupspor-galatasaray",
+      "date": "2026-12-12",
+      "title": "Eyüpspor – Galatasaray (12 Ara)",
+      "file": "matches/2026-12-12-eyupspor-galatasaray.json"
     }
   ],
   "commentators": {

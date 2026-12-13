@@ -1,0 +1,70 @@
+{
+  "matches": [
+    {
+      "title": "Eyüpspor – Galatasaray (12 Ara) 0-4",
+      "items": [
+        {
+          "minute": "63'",
+          "desc": "Kaan Ayhan'ın sol kanatta hızlı atağa çıkan Halil İbrahim'i faulle durdurması; sarı kart",
+          "dc": "doğru sarı kart",
+          "sources": {
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/akilda-kalan-hatasi-olmadi-2647943"
+          },
+          "source_dates": {
+            "dc": "2026-12-13"
+          }
+        },
+        {
+          "minute": "?",
+          "desc": "Torreira'ya gösterilen sarı kart",
+          "dc": "doğru sarı kart",
+          "sources": {
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/akilda-kalan-hatasi-olmadi-2647943"
+          },
+          "source_dates": {
+            "dc": "2026-12-13"
+          }
+        },
+        {
+          "minute": "?",
+          "desc": "İlkay Gündoğan'a sarı kart gösterilmemesi",
+          "dc": "İlkay'ın bir sarı kartı atlandı",
+          "sources": {
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/akilda-kalan-hatasi-olmadi-2647943"
+          },
+          "source_dates": {
+            "dc": "2026-12-13"
+          }
+        },
+        {
+          "minute": "80'",
+          "desc": "Deniz Gül'ün golü VAR incelemesi (Ferhan Kestanlıoğlu) sonrası ofsayt gerekçesiyle iptal edildi",
+          "fa": "yarı otomatik sistem kırmızı çizgiyle Deniz'in omzunun ofsaytta olduğunu gösteriyor; sisteme göre ofsayt, iptal doğru [A: konuşmacı ayrımı sesten]",
+          "dab": "ofsayta itiraz: \"Bu nasıl ofsayt?\" (ofsayt animasyonu görseliyle)",
+          "dc": "3-5 cm'lik milimetrik ofsayt; insan gözünün süzme ihtimali yoktu, VAR ile iptal doğru",
+          "sources": {
+            "fa": "https://www.instagram.com/reel/Dg3GdrZzDwM/",
+            "dab": "https://x.com/dabitnel/status/2131850887567966351",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/akilda-kalan-hatasi-olmadi-2647943"
+          },
+          "source_dates": {
+            "fa": "2026-12-12",
+            "dab": "2026-12-12",
+            "dc": "2026-12-13"
+          }
+        },
+        {
+          "minute": "87'",
+          "desc": "Talha'ya gösterilen sarı kart",
+          "dc": "sarı karta katılmıyorum",
+          "sources": {
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/akilda-kalan-hatasi-olmadi-2647943"
+          },
+          "source_dates": {
+            "dc": "2026-12-13"
+          }
+        }
+      ]
+    }
+  ]
+}
