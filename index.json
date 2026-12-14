@@ -144,6 +144,12 @@
       "date": "2026-12-12",
       "title": "Eyüpspor – Galatasaray (12 Ara)",
       "file": "matches/2026-12-12-eyupspor-galatasaray.json"
+    },
+    {
+      "id": "2026-12-13-fenerbahce-trabzonspor",
+      "date": "2026-12-13",
+      "title": "Fenerbahçe – Trabzonspor (13 Ara) 3-1",
+      "file": "matches/2026-12-13-fenerbahce-trabzonspor.json"
     }
   ],
   "commentators": {

@@ -1,0 +1,117 @@
+{
+  "id": "2026-12-13-fenerbahce-trabzonspor",
+  "date": "2026-12-13",
+  "home": "Fenerbahçe",
+  "away": "Trabzonspor",
+  "referee": "Abdullah Buğra Taşkınsoy",
+  "title": "Fenerbahçe – Trabzonspor (13 Ara) 3-1",
+  "updated_at": "2026-12-14T10:00:00+03:00",
+  "items": [
+    {
+      "minute": "14'",
+      "desc": "Skriniar–Nwaiwu mücadelesi; Trabzonspor penaltı bekledi, devam",
+      "dc": "penaltı yok, \"devam\" doğru",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/saviolo-kirmizi-gormeliydi-2648061"
+      },
+      "source_dates": {
+        "dc": "2026-12-14"
+      }
+    },
+    {
+      "minute": "25'",
+      "desc": "Greenwood–Savic; VAR müdahalesiyle Fenerbahçe lehine penaltı + Savic'e sarı kart",
+      "fa": "penaltı değil (hakem sahada verse saygı duyarım) [alıntı @tartismalar]",
+      "dab": "penaltı doğru, VAR müdahalesi yanlış",
+      "bg": "penaltı değil [alıntı @tartismalar]",
+      "mc": "penaltı değil [alıntı @tartismalar]",
+      "dc": "VAR müdahalesi yerinde; penaltı ve Savic'e sarı kart doğru",
+      "hak": "B. Yıldırım, S. Demirel, Clattenburg: penaltı + VAR müdahalesi doğru [alıntı @tartismalar]",
+      "sources": {
+        "fa": "https://x.com/Tartismalar/status/2132218658042863650",
+        "dab": "https://x.com/dabitnel/status/2132162968188227653",
+        "bg": "https://x.com/Tartismalar/status/2132218658042863650",
+        "mc": "https://x.com/Tartismalar/status/2132218658042863650",
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/saviolo-kirmizi-gormeliydi-2648061",
+        "hak": "https://x.com/Tartismalar/status/2132218658042863650"
+      },
+      "source_dates": {
+        "fa": "2026-12-13",
+        "dab": "2026-12-13",
+        "bg": "2026-12-13",
+        "mc": "2026-12-13",
+        "dc": "2026-12-14",
+        "hak": "2026-12-13"
+      }
+    },
+    {
+      "minute": "49'",
+      "desc": "Fabinho'nun kayarak, ayağı kalkık müdahalesi; sarı kart",
+      "dc": "sarı kart doğru",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/saviolo-kirmizi-gormeliydi-2648061"
+      },
+      "source_dates": {
+        "dc": "2026-12-14"
+      }
+    },
+    {
+      "minute": "62'",
+      "desc": "Semedo ortasında Onana'nın topu yumruklaması, İrfan Can yerde; devam",
+      "dc": "müdahale topa, penaltı gerekmezdi",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/saviolo-kirmizi-gormeliydi-2648061"
+      },
+      "source_dates": {
+        "dc": "2026-12-14"
+      }
+    },
+    {
+      "minute": "67'",
+      "desc": "Brown'ın hızlı hücuma çıkan Saviolo'ya faulü; sarı kart",
+      "dc": "doğru sarı kart",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/saviolo-kirmizi-gormeliydi-2648061"
+      },
+      "source_dates": {
+        "dc": "2026-12-14"
+      }
+    },
+    {
+      "minute": "70'",
+      "desc": "Greenwood'un orta yuvarlakta Saviolo'ya faulü; sarı kart",
+      "dc": "doğru sarı kart",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/saviolo-kirmizi-gormeliydi-2648061"
+      },
+      "source_dates": {
+        "dc": "2026-12-14"
+      }
+    },
+    {
+      "minute": "74'",
+      "desc": "Archie Brown, Saviolo'nun kendisine tükürdüğünü işaret etti; VAR müdahale etmedi",
+      "dab": "Saviolo net şekilde tükürmüş; VAR neden müdahale etmedi, akıl alır gibi değil",
+      "dc": "görüntülerde tükürdüğü açıkça görülüyor; VAR devreye girmeli, Saviolo kırmızı görmeliydi",
+      "sources": {
+        "dab": "https://x.com/dabitnel/status/2132202808082657316",
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/saviolo-kirmizi-gormeliydi-2648061"
+      },
+      "source_dates": {
+        "dab": "2026-12-13",
+        "dc": "2026-12-14"
+      }
+    },
+    {
+      "minute": "85'",
+      "desc": "Guendouzi'nin Muçi'nin yüzüne kontrolsüz teması; faul çalınmadı",
+      "dc": "sarı karttı; faul dahi çalınmadı",
+      "sources": {
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/saviolo-kirmizi-gormeliydi-2648061"
+      },
+      "source_dates": {
+        "dc": "2026-12-14"
+      }
+    }
+  ]
+}
