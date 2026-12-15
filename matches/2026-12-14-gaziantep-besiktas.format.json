@@ -1,0 +1,51 @@
+{
+  "matches": [
+    {
+      "title": "Gaziantep FK – Beşiktaş (14 Ara) 1-3",
+      "items": [
+        {
+          "minute": "73'",
+          "desc": "BJK'nin 1. golü öncesi Vlahovic'in kaleci Ataberk'e teması (top kaleciden kaçtı); gol geçerli",
+          "mc": "el teması var ama eylem yok; devam ve gol kararı doğru",
+          "dc": "faulü gerektiren müdahale yok, gol kararı doğru",
+          "sources": {
+            "mc": "https://x.com/aspor/status/2132566262433694151",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648156"
+          },
+          "source_dates": {
+            "mc": "2026-12-14",
+            "dc": "2026-12-15"
+          }
+        },
+        {
+          "minute": "–",
+          "desc": "Sorescu'nun topsuz alanda İlhan Fakılı'nın bileğine basması; faul verilmedi",
+          "dab": "borderline: ayaktaki şekil bozukluğu kırmızıyı, güç transferi olmaması sarıyı destekler; faul bile vermemek desteklenemez",
+          "bg": "net kırmızı kart olmalıydı [alıntı @tartismalar]",
+          "dc": "net sarı kartlık ihlal, es geçildi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2132565326663704686",
+            "bg": "https://x.com/Tartismalar/status/2132589613512606198",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648156"
+          },
+          "source_dates": {
+            "dab": "2026-12-14",
+            "bg": "2026-12-15",
+            "dc": "2026-12-15"
+          }
+        },
+        {
+          "minute": "–",
+          "desc": "Arda'nın Vlahovic'i çekerek umut vaat eden atağı önlemesi; faul verildi, kart yok",
+          "dc": "net sarı kartlık, kart çıkmalıydı",
+          "sources": {
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648156"
+          },
+          "source_dates": {
+            "dc": "2026-12-15"
+          }
+        }
+      ]
+    }
+  ]
+}

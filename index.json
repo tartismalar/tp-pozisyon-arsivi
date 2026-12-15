@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:15:00+03:00",
+  "updated_at": "2026-12-15T10:00:00+03:00",
   "matches": [
     {
       "id": "2026-10-30-konyaspor-galatasaray",
@@ -150,6 +150,12 @@
       "date": "2026-12-13",
       "title": "Fenerbahçe – Trabzonspor (13 Ara) 3-1",
       "file": "matches/2026-12-13-fenerbahce-trabzonspor.json"
+    },
+    {
+      "id": "2026-12-14-gaziantep-besiktas",
+      "date": "2026-12-14",
+      "title": "Gaziantep FK – Beşiktaş (14 Ara)",
+      "file": "matches/2026-12-14-gaziantep-besiktas.json"
     }
   ],
   "commentators": {
