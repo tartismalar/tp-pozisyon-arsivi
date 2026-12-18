@@ -1,0 +1,197 @@
+{
+  "lig": "super-lig",
+  "sezon": "2026-27",
+  "hafta": 16,
+  "guncelleme": "2026-12-18T12:15:00+03:00",
+  "maclar": [
+    {
+      "tarih": "2026-12-18",
+      "saat": "20:00",
+      "ev": "Kasımpaşa",
+      "dep": "Fenerbahçe",
+      "hakem": "Ozan Ergün",
+      "yardimcilar": [
+        "Mehmet Kısal",
+        "Kerem Ersoy"
+      ],
+      "dorduncu": "Muhammet Ali Metoğlu",
+      "var": "Steven Campbell McLean",
+      "avar": "Abdullah Bora Özkara",
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": "https://x.com/MHK_Resmi/status/2133850729446281562",
+        "avar": "https://x.com/MHK_Resmi/status/2133850729446281562"
+      }
+    },
+    {
+      "tarih": "2026-12-18",
+      "saat": "20:00",
+      "ev": "Amedspor",
+      "dep": "Göztepe",
+      "hakem": "Oğuzhan Çakır",
+      "yardimcilar": [
+        "Samet Çavuş",
+        "Murat Temel"
+      ],
+      "dorduncu": "Turgut Doman",
+      "var": "Özgür Yankaya",
+      "avar": "Mustafa Savranlar",
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": "https://x.com/MHK_Resmi/status/2133850729446281562",
+        "avar": "https://x.com/MHK_Resmi/status/2133850729446281562"
+      }
+    },
+    {
+      "tarih": "2026-12-19",
+      "saat": "13:30",
+      "ev": "Konyaspor",
+      "dep": "Eyüpspor",
+      "hakem": "Yiğit Arslan",
+      "yardimcilar": [
+        "Erkan Akbulut",
+        "İbrahim Ethem Potuk"
+      ],
+      "dorduncu": "Ömer Faruk Turtay",
+      "var": null,
+      "avar": null,
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": null,
+        "avar": null
+      }
+    },
+    {
+      "tarih": "2026-12-19",
+      "saat": "16:00",
+      "ev": "Başakşehir",
+      "dep": "Erzurumspor",
+      "hakem": "Ömer Tolga Güldibi",
+      "yardimcilar": [
+        "Osman Gökhan Bilir",
+        "Candaş Elbil"
+      ],
+      "dorduncu": "Reşat Onur Coşkunses",
+      "var": null,
+      "avar": null,
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": null,
+        "avar": null
+      }
+    },
+    {
+      "tarih": "2026-12-19",
+      "saat": "19:00",
+      "ev": "Galatasaray",
+      "dep": "Alanyaspor",
+      "hakem": "Atilla Karaoğlan",
+      "yardimcilar": [
+        "Ceyhun Sesigüzel",
+        "Murat Altan"
+      ],
+      "dorduncu": "Gürcan Hasova",
+      "var": null,
+      "avar": null,
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": null,
+        "avar": null
+      }
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "13:30",
+      "ev": "Gençlerbirliği",
+      "dep": "Çorum FK",
+      "hakem": "Ümit Öztürk",
+      "yardimcilar": [
+        "Samet Çiçek",
+        "Murat Şener"
+      ],
+      "dorduncu": "Alpaslan Şen",
+      "var": null,
+      "avar": null,
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": null,
+        "avar": null
+      }
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "16:00",
+      "ev": "Samsunspor",
+      "dep": "Gaziantep FK",
+      "hakem": "Çağdaş Altay",
+      "yardimcilar": [
+        "Mehmet Salih Mazlum",
+        "Kerem İlitangil"
+      ],
+      "dorduncu": "Adnan Deniz Kayatepe",
+      "var": null,
+      "avar": null,
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": null,
+        "avar": null
+      }
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "19:00",
+      "ev": "Beşiktaş",
+      "dep": "Rizespor",
+      "hakem": "Batuhan Kolak",
+      "yardimcilar": [
+        "Bahtiyar Birinci",
+        "Ogün Kamacı"
+      ],
+      "dorduncu": "Fatih Tokail",
+      "var": null,
+      "avar": null,
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": null,
+        "avar": null
+      }
+    },
+    {
+      "tarih": "2026-12-21",
+      "saat": "20:00",
+      "ev": "Trabzonspor",
+      "dep": "Kocaelispor",
+      "hakem": "Halil Umut Meler",
+      "yardimcilar": [
+        "Murat Tuğberk Curbay",
+        "Furkan Ürün"
+      ],
+      "dorduncu": "Direnç Tonusluoğlu",
+      "var": null,
+      "avar": null,
+      "kaynaklar": {
+        "hakem": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "yardimcilar": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "dorduncu": "https://x.com/MHK_Resmi/status/2133487427843219726",
+        "var": null,
+        "avar": null
+      }
+    }
+  ]
+}
