@@ -1,0 +1,115 @@
+{
+  "matches": [
+    {
+      "title": "Kasımpaşa – Fenerbahçe (18 Ara) 0-0",
+      "items": [
+        {
+          "minute": "12'",
+          "desc": "Fenerbahçe'nin iptal edilen golü (Greenwood ofsayt)",
+          "mc": "Greenwood çıkışta açık ofsayt, iptal doğru",
+          "sources": {
+            "mc": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok"
+          },
+          "source_dates": {
+            "mc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "27'",
+          "desc": "Greenwood'un Hajradinovic'i tutarak durdurması; sarı kart",
+          "mc": "sarı kart doğru",
+          "dc": "sarı kart doğru",
+          "sources": {
+            "mc": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648710"
+          },
+          "source_dates": {
+            "mc": "2026-12-19",
+            "dc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "37'",
+          "desc": "Kasımpaşa ceza sahasında Skriniar–Ayberk Karapo mücadelesi; Fenerbahçe penaltı bekledi, oyun devam etti",
+          "dab": "karşılıklı tutma ve sarılma mevcut, oyun devam eder; Ayberk bırakmasına rağmen Skriniar kündeye getirmiş, faul verilecekse defans lehine",
+          "bg": "karşılıklı çekme ve tutma var, devam kararı doğru; penaltı yok",
+          "mc": "penaltı olmaz, sarılmayı Skriniar yapıyor",
+          "dc": "karşılıklı çekme söz konusu, devam kararı yerinde",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2133990902385291516",
+            "bg": "https://www.instagram.com/gri.bnl/reel/DhGo1J1R4tq/",
+            "mc": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648710"
+          },
+          "source_dates": {
+            "dab": "2026-12-18",
+            "bg": "2026-12-18",
+            "mc": "2026-12-19",
+            "dc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "–",
+          "desc": "Kante'nin Benedyczak'a sert girişi; kart çıkmadı",
+          "bg": "kırmızı olmaz, sarı kart olmalıydı; hakem Kante'ye sarıyı atladı",
+          "sources": {
+            "bg": "https://www.instagram.com/gri.bnl/reel/DhGo1J1R4tq/"
+          },
+          "source_dates": {
+            "bg": "2026-12-18"
+          }
+        },
+        {
+          "minute": "68'",
+          "desc": "Aut kararına itiraz eden Benedyczak'a sarı kart",
+          "mc": "aut kararı doğru, Benedyczak'ın itirazdan gördüğü sarı kart doğru",
+          "dc": "sarı kart doğru",
+          "sources": {
+            "mc": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648710"
+          },
+          "source_dates": {
+            "mc": "2026-12-19",
+            "dc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "72'",
+          "desc": "Kasımpaşalı Diarra'ya, Oğuz'la yaşadığı faul pozisyonu sonrası gösterilen sarı kart",
+          "bg": "faulü Oğuz yaptı, Diarra'ya sarı kart verilmesi hatalı",
+          "dc": "sarı kart hatalıydı",
+          "sources": {
+            "bg": "https://www.instagram.com/gri.bnl/reel/DhGo1J1R4tq/",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648710"
+          },
+          "source_dates": {
+            "bg": "2026-12-18",
+            "dc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "81'",
+          "desc": "Kasımpaşa ceza sahasında Oppong–Mendes mücadelesi; Fenerbahçe penaltı bekledi, devam",
+          "bg": "penaltı yok, Mendes'in Oppong'u tam manasıyla tutup çekmediği görüşünde",
+          "sources": {
+            "bg": "https://www.instagram.com/gri.bnl/reel/DhGo1J1R4tq/"
+          },
+          "source_dates": {
+            "bg": "2026-12-18"
+          }
+        },
+        {
+          "minute": "83'",
+          "desc": "Kasımpaşa ceza sahasında Ake–Ayberk mücadelesi; Fenerbahçe penaltı bekledi, devam",
+          "bg": "penaltı yok, Ake kendini çok rahat bırakıyor",
+          "sources": {
+            "bg": "https://www.instagram.com/gri.bnl/reel/DhGo1J1R4tq/"
+          },
+          "source_dates": {
+            "bg": "2026-12-18"
+          }
+        }
+      ]
+    }
+  ]
+}

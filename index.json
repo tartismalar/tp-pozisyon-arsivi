@@ -156,6 +156,12 @@
       "date": "2026-12-14",
       "title": "Gaziantep FK – Beşiktaş (14 Ara)",
       "file": "matches/2026-12-14-gaziantep-besiktas.json"
+    },
+    {
+      "id": "2026-12-18-kasimpasa-fenerbahce",
+      "date": "2026-12-18",
+      "title": "Kasımpaşa – Fenerbahçe (18 Ara) 0-0",
+      "file": "matches/2026-12-18-kasimpasa-fenerbahce.json"
     }
   ],
   "commentators": {
