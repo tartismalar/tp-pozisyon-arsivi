@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "title": "Galatasaray – Alanyaspor (19 Ara) 1-1",
+      "items": [
+        {
+          "minute": "1'",
+          "desc": "Abdülkerim Bardakcı – Meschack ikili mücadelesi; karşılıklı çekme, oyun devam etti / korner",
+          "mc": "karşılıklı çekme var; oyunun devamı ve sonrasında korner doğru",
+          "dc": "karşılıklı çekmede devam kararı doğru",
+          "sources": {
+            "mc": "https://www.sabah.com.tr/yazarlar/spor/mustafa-culcu/2026/12/20/karaoglan-iyiydi",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/skora-etki-etmedi-2648819"
+          },
+          "source_dates": {
+            "mc": "2026-12-20",
+            "dc": "2026-12-20"
+          }
+        },
+        {
+          "minute": "16'",
+          "desc": "Alanyasporlu oyuncunun Batrakov'un ayağına basması; hakem oyunu devam ettirdi",
+          "mc": "faul ve sarı kart olmalıydı, hakem oynattı",
+          "sources": {
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=748"
+          },
+          "source_dates": {
+            "mc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "İlk yarı",
+          "desc": "Topsuz alanda Sallai'nin faulü; 4. hakemin uyarısıyla sarı kart",
+          "mc": "topsuz alanda çekme/tutma var, 4. hakemin uyarısıyla çıkan sarı kart doğru",
+          "sources": {
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=0"
+          },
+          "source_dates": {
+            "mc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "İlk yarı",
+          "desc": "Maestro'nun faulü sonrası gördüğü sarı kart",
+          "mc": "balans sarısı, sadece faul yeterliydi",
+          "sources": {
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=96"
+          },
+          "source_dates": {
+            "mc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "İlk yarı",
+          "desc": "Orta sahada Makouta'nın Torreira'ya faulü; sarı kart çıkmadı",
+          "mc": "sarı kart olmalıydı",
+          "sources": {
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=140"
+          },
+          "source_dates": {
+            "mc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "İlk yarı",
+          "desc": "Sarı kartlı Sallai – Enes [A] mücadelesi; faul verildi, ikinci sarı çıkmadı",
+          "mc": "sarısı olmasa sarı kart çıkardı ama ikinci sarı ağır kalır, hakemin hoşgörüsü",
+          "sources": {
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=220"
+          },
+          "source_dates": {
+            "mc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "İlk yarı",
+          "desc": "Torreira'nın faul beklentisiyle kendisini yere atması",
+          "dab": "kendisini yere attığı pozisyon sarı kart olmalıydı",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2134327938921214459"
+          },
+          "source_dates": {
+            "dab": "2026-12-19"
+          }
+        },
+        {
+          "minute": "45+1'",
+          "desc": "Alanyaspor ceza sahasında Hadergjonaj – Barış Alper mücadelesi; Galatasaray penaltı bekledi, oyun devam etti",
+          "dab": "fiziksel mücadele var ama açık bir itme ya da kolların piston şeklinde kullanımı yok; devam doğru karar",
+          "bg": "temas var ama etkili itme, çekme, tutma yok; penaltıya gerek yok, devam doğru",
+          "mc": "temas var ama tam piston/yüklenme yok, Barış kendini ileri atıyor; penaltı olmaz, VAR çağırmaz",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2134362250354045035",
+            "bg": "https://www.instagram.com/gri.bnl/reel/DhJN3BhRVU0/",
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=308"
+          },
+          "source_dates": {
+            "dab": "2026-12-19",
+            "bg": "2026-12-19",
+            "mc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "76-77'",
+          "desc": "Serbest vuruş öncesi ceza sahasında Aliti'nin Sallai'yi itmesi (top oyunda değil)",
+          "dab": "topsuz alan ihlalinden dolayı Aliti sarı kart görmeliydi, hakem vermedi",
+          "bg": "top oyunda olsa %100 penaltıydı, itme net faul; top oyunda olmadığı için penaltı yok ama Aliti sarı kart almalıydı",
+          "dc": "top oyunda olmadığı için penaltıdan söz edilemez; yer alma mücadelesinde Sallai'yi iten Aliti sarı kart görmeliydi",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2134351653277139165",
+            "bg": "https://www.instagram.com/gri.bnl/reel/DhJN3BhRVU0/",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/skora-etki-etmedi-2648819"
+          },
+          "source_dates": {
+            "dab": "2026-12-19",
+            "bg": "2026-12-19",
+            "dc": "2026-12-20"
+          }
+        },
+        {
+          "minute": "78'",
+          "desc": "Aliti'nin Barış Alper'i düşürmesi; sarı kart",
+          "mc": "sarı kart doğru",
+          "dc": "Aliti gecikmeli olarak sarı kartını gördü",
+          "sources": {
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=548",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/skora-etki-etmedi-2648819"
+          },
+          "source_dates": {
+            "mc": "2026-12-19",
+            "dc": "2026-12-20"
+          }
+        },
+        {
+          "minute": "80'",
+          "desc": "Orta çizgi gerisinde Abdülkerim – Sedrik [A] mücadelesi; çekme, sarı kart çıkmadı",
+          "mc": "beyazlı bırakıyor ama Abdülkerim çekmeye devam edip oyundan düşürüyor; sarı kart olmalıydı",
+          "sources": {
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=530"
+          },
+          "source_dates": {
+            "mc": "2026-12-19"
+          }
+        },
+        {
+          "minute": "89-90'",
+          "desc": "Alanyaspor'un kornerden attığı beraberlik golü; ofsayt itirazı, gol verildi",
+          "dab": "ofsayt ihlali yok, gol nizami; gol verilmesi doğru karar",
+          "bg": "ofsayt yok; oyuncu sabit duruyor, Uğurcan topu net görüyor, top yanından geçmiyor; kesinlikle gol",
+          "mc": "oyuncunun topa, rakibe müdahalesi ve kalecinin görüşünü perdelemesi yok; kaleci topu takip ediyor, gol temiz",
+          "dc": "ofsayt için topa kafayla vurulduğu an değerlendirilmeli; Makouta kafayla indirdiğinde Uğurcan'ın önündeki oyuncunun oyuna, rakibe ve görüşe etkisi yok, gol temiz",
+          "sources": {
+            "dab": "https://x.com/dabitnel/status/2134345928425251252",
+            "bg": "https://www.instagram.com/gri.bnl/reel/DhJN3BhRVU0/",
+            "mc": "https://www.youtube.com/watch?v=FJqKx7lYbfE&t=675",
+            "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/skora-etki-etmedi-2648819"
+          },
+          "source_dates": {
+            "dab": "2026-12-19",
+            "bg": "2026-12-19",
+            "mc": "2026-12-19",
+            "dc": "2026-12-20"
+          }
+        }
+      ]
+    }
+  ]
+}
