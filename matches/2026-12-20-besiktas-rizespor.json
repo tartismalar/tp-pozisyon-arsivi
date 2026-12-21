@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-20-besiktas-rizespor",
+  "date": "2026-12-20",
+  "home": "Beşiktaş",
+  "away": "Çaykur Rizespor",
+  "referee": "Batuhan Kolak",
+  "title": "Beşiktaş – Çaykur Rizespor (20 Ara) 3-0",
+  "updated_at": "2026-12-21T09:56:00+03:00",
+  "items": [
+    {
+      "minute": "12'",
+      "desc": "Gennaro Borrelli'ye çıkan sarı kart (ve 19'da Emirhan Topçu'ya sarı çıkmaması)",
+      "mc": "12'de Borrelli'ye çıkan sarı doğru; kural adaleti açısından 19'da Emirhan'a da sarı çıkmalıydı",
+      "sources": {
+        "mc": "https://www.sabah.com.tr/yazarlar/spor/mustafa-culcu/2026/12/21/cizgini-bozma-kolak"
+      },
+      "source_dates": {
+        "mc": "2026-12-21"
+      }
+    },
+    {
+      "minute": "32'",
+      "desc": "Taylan Antalyalı'nın ortasında Junior Olaitan'a çarpan topta elle oynama / penaltı beklentisi",
+      "mc": "elle oynama yok (kollar savunma/koruma içgüdüsüyle kapalı, genişleme/bariyer yok); devam kararı doğru [A]",
+      "sources": {
+        "mc": "https://www.youtube.com/watch?v=KTwOfTIpHBM&t=0"
+      },
+      "source_dates": {
+        "mc": "2026-12-20"
+      }
+    },
+    {
+      "minute": "45+1'",
+      "desc": "Orkun Kökçü – Taylan Antalyalı mücadelesi (hakem devam dedi, itiraz eden Taylan'a sarı kart çıktı; 58'de Emre Can – Murillo benzer pozisyonuna faul çalındı)",
+      "fa": "Orkun'un Taylan'a arkadan şarjını oynatıp 58'de Murillo'ya yapılan aynı pozisyona faul çaldı; \"ya ikisini de çal ya ikisini de oynat\" (standart tutarsızlığı) [A]",
+      "bg": "Taylan'a yapılan fauldü; itirazında haklı olsa da \"hadi lan\" diyerek gelmesi sarı kartla geçiştirilemezdi (kırmızı kart gerekirdi)",
+      "mc": "Orkun'un Taylan'a arkadan yüklenmesi net faul ve umut vaat eden atağı engellemeden sarı olmalıydı; itiraz eden Taylan'a sarı doğru ama devam eden itirazda ikinci sarıdan atılmalıydı; 58'de aynı faulün çalınmasıyla faul adaleti şaştı",
+      "sources": {
+        "fa": "https://www.instagram.com/firataydinus/reel/DhLqoEHqnVA/",
+        "bg": "https://www.instagram.com/gri.bnl/reel/DhLuzLFRye8/",
+        "mc": "https://www.youtube.com/watch?v=KTwOfTIpHBM&t=108"
+      },
+      "source_dates": {
+        "fa": "2026-12-20",
+        "bg": "2026-12-20",
+        "mc": "2026-12-20"
+      }
+    },
+    {
+      "minute": "50'",
+      "desc": "Beşiktaş'ın 2. golü (Junior Olaitan) öncesi faul / elle oynama iddiası",
+      "fa": "ikinci golden önce el yok, top oyuncunun karnına geliyor",
+      "bg": "ne faul var ne de el var; topla beraber rakibe temas var ama faulü gerektirmez, gol temiz",
+      "mc": "ikinci gol öncesi faul yok, gol temiz",
+      "sources": {
+        "fa": "https://www.instagram.com/firataydinus/reel/DhL0CAGBhuu/",
+        "bg": "https://www.instagram.com/gri.bnl/reel/DhLuzLFRye8/",
+        "mc": "https://www.sabah.com.tr/yazarlar/spor/mustafa-culcu/2026/12/21/cizgini-bozma-kolak"
+      },
+      "source_dates": {
+        "fa": "2026-12-20",
+        "bg": "2026-12-20",
+        "mc": "2026-12-21"
+      }
+    },
+    {
+      "minute": "62'",
+      "desc": "Gennaro Borrelli – Emirhan Topçu ikili mücadelesi (hakem Borrelli'ye faul çaldı)",
+      "fa": "ilk teması ve çekmeyi Borrelli yapıyor ve avantajı sağlıyor, ardından Emirhan'ın müdahalesi var; karar doğru",
+      "bg": "böyle bir pozisyonda faul çalınmaz (inanılmaz karar); çalınmasaydı Borrelli kaleciyle karşı karşıyaydı",
+      "sources": {
+        "fa": "https://www.instagram.com/firataydinus/reel/DhLqOPASBJ7/",
+        "bg": "https://www.instagram.com/gri.bnl/reel/DhLuzLFRye8/"
+      },
+      "source_dates": {
+        "fa": "2026-12-20",
+        "bg": "2026-12-20"
+      }
+    },
+    {
+      "minute": "68'",
+      "desc": "Dusan Vlahovic – Tayyip Talha Sanuç mücadelesi (Beşiktaş penaltı bekledi, hakem devam dedi)",
+      "fa": "Talha normal şekilde pozisyonunu alıyor, Vlahovic geçerken Talha'ya temas ediyor; devam kararı doğru",
+      "dab": "ihlal olarak değerlendirilebilecek bir temas görünmüyor; devam kararı doğru",
+      "bg": "Tayyip Talha'nın ayakları sabit, Vlahovic dönerken ona temas edip düşüyor; devam kararı doğru",
+      "mc": "penaltı beklentisi haksız, devam kararı doğru",
+      "sources": {
+        "fa": "https://www.instagram.com/firataydinus/reel/DhLwvcnJIyY/",
+        "dab": "https://x.com/dabitnel/status/2134705990553800910",
+        "bg": "https://www.instagram.com/gri.bnl/reel/DhLuzLFRye8/",
+        "mc": "https://www.youtube.com/watch?v=KTwOfTIpHBM&t=458"
+      },
+      "source_dates": {
+        "fa": "2026-12-20",
+        "dab": "2026-12-20",
+        "bg": "2026-12-20",
+        "mc": "2026-12-20"
+      }
+    },
+    {
+      "minute": "69'",
+      "desc": "Dusan Vlahovic'in 4. hakem Fatih Tokail'in yanına giderek VAR monitörünü işaret etmesi (kart çıkmadı)",
+      "fa": "4. hakem Fatih Tokail bunu hakeme bildirmek zorundaydı, hakem Batuhan Kolak da gördüyse sarı kartla değerlendirmek zorundaydı",
+      "mc": "net sarı kart çıkmalıydı; 4. hakem Fatih Tokail ve hakem idare edip yuttular",
+      "sources": {
+        "fa": "https://www.instagram.com/firataydinus/reel/DhLvNwuhcld/",
+        "mc": "https://www.youtube.com/watch?v=KTwOfTIpHBM&t=466"
+      },
+      "source_dates": {
+        "fa": "2026-12-20",
+        "mc": "2026-12-20"
+      }
+    }
+  ]
+}
