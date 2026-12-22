@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-21-trabzonspor-kocaelispor",
+  "date": "2026-12-21",
+  "home": "Trabzonspor",
+  "away": "Kocaelispor",
+  "referee": "Halil Umut Meler",
+  "title": "Trabzonspor – Kocaelispor (21 Ara) 0-1",
+  "updated_at": "2026-12-22T09:50:00+03:00",
+  "items": [
+    {
+      "minute": "11'",
+      "desc": "Aral Şimşir – Uğur Kaan mücadelesinde Trabzonspor penaltı beklentisi",
+      "mc": "aşağıdan müdahale yok, yukarıdan sağ elle temas penaltı verecek düzeyde eyleme dönüşmemiş; temas olduğu için aldatmadan sarı kart olmaz ama penaltı da yok, devam kararı doğru",
+      "dc": "müdahale çok basitti; hakemin devam kararı yerindeydi (yazıda 12' olarak anıyor)",
+      "sources": {
+        "mc": "https://www.youtube.com/watch?v=rkJVbJN5cfM&t=37",
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/herhangi-bir-ihlal-yok-2649087"
+      },
+      "source_dates": {
+        "mc": "2026-12-21",
+        "dc": "2026-12-22"
+      }
+    },
+    {
+      "minute": "88'–89'",
+      "desc": "Ceza sahası içinde Tobias Gulliksen'e çarpan topta elle oynama / penaltı beklentisi",
+      "mc": "top göğsünden/karın bölgesinden sekiyor, ele temas yok; penaltı değil, devam kararı doğru",
+      "sources": {
+        "mc": "https://www.youtube.com/watch?v=rkJVbJN5cfM&t=131"
+      },
+      "source_dates": {
+        "mc": "2026-12-21"
+      }
+    },
+    {
+      "minute": "90+5'",
+      "desc": "Kocaelispor'un galibiyet golü öncesi top kazanımı ve uzatma bitiş düdüğü",
+      "fa": "90+4'te 'son bir atak' işareti yaptı, Trabzonspor topu kaptırınca Kocaelispor az adamla yakaladı; Meler oynattı ve 90+5'te gol geldi, bir türlü maçı bitiremedi [A]",
+      "dc": "Kocaelispor'un golünden önce topu kazandıkları pozisyonda herhangi bir ihlal yoktu; oyunu devam ettirmesi ve gol kararı doğruydu",
+      "sources": {
+        "fa": "https://www.instagram.com/reel/DhOY3jyNb-4/",
+        "dc": "https://www.fanatik.com.tr/yazarlar/deniz-coban/herhangi-bir-ihlal-yok-2649087"
+      },
+      "source_dates": {
+        "fa": "2026-12-21",
+        "dc": "2026-12-22"
+      }
+    }
+  ]
+}
